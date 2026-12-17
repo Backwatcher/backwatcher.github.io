@@ -15,7 +15,7 @@
 (function(){var d=document.documentElement,t=null,o=null;try{t=localStorage.getItem('theme');o=localStorage.getItem('os')}catch(e){}
 d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?'mac':'windows')})();
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -23,6 +23,7 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
 <linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5aa0ff"/><stop offset="1" stop-color="#2472ee"/></linearGradient>
 <symbol id="marks" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><path d="M41 30h18v36l-9-8-9 8z" fill="#ffc928"/></symbol>
 <symbol id="watch" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><path d="M49 45v21L32 55.500z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M68 45v21L51 55.500z" fill="#ffc928" stroke="#ffc928" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="reader" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/></symbol>
 <symbol id="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
 </defs></svg>
 
@@ -30,13 +31,15 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
   <a class="keep" href="#backmarks" aria-label="Backmarks"><svg class="logo"><use href="#marks"/></svg><span>Backmarks</span></a>
   <a class="keep" href="#backwatch" aria-label="Backwatch"><svg class="logo"><use href="#watch"/></svg><span>Backwatch</span></a>
   <a href="#features">Features</a>
+  <a class="mid" href="faq-backmarks.html">FAQ</a>
+  <a class="mid" href="guide-backmarks.html">User guide</a>
   <a href="#prices">Prices</a>
   <span class="sp"></span>
   <button class="theme" id="theme" aria-label="Switch between dark and light">
     <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg>
     <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg>
   </button>
-  <a class="btn go sm" href="#prices">Download</a>
+  <a class="btn y sm" href="#prices">Try it free</a>
 </header>
 
 <main>
@@ -46,12 +49,12 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
     <p class="lead">I had 147,000 of them. So I built Backmarks. It sorts your bookmarks into folders, finds the duplicates, and sends everything back to your browser, organized your way.</p>
     <div>
       <div class="cta">
-        <a class="btn go" data-for="windows" href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe"><svg><use href="#dl"/></svg>Download for Windows</a>
-        <a class="btn" data-for="windows" href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg">Download for Mac</a>
-        <a class="btn go" data-for="mac" href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg"><svg><use href="#dl"/></svg>Download for Mac</a>
-        <a class="btn" data-for="mac" href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe">Download for Windows</a>
+        <a class="btn y" data-for="windows" href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe"><svg><use href="#dl"/></svg>Download free for Windows</a>
+        <a class="btn yo" data-for="windows" href="https://backmarks.gumroad.com/l/backmarks-windows">Buy now, $19.95</a>
+        <a class="btn y" data-for="mac" href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg"><svg><use href="#dl"/></svg>Download free for Mac</a>
+        <a class="btn yo" data-for="mac" href="https://backmarks.gumroad.com/l/backmarks">Buy now, $19.95</a>
       </div>
-      <p class="fine">Free to try. $19.95 once. No subscription.</p>
+      <p class="fine">Pay once, no subscription. <a data-for="windows" href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg">Get it for Mac</a><a data-for="mac" href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe">Get it for Windows</a></p>
     </div>
   </div>
   <div class="stage" id="stage">
@@ -144,6 +147,7 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
     <li><div><h3>The first time, tell your Mac it's OK.</h3><p>If macOS says it can't check the app, open System Settings, then <b>Privacy &amp; Security</b>, and click <b>Open Anyway</b>.</p></div></li>
     <li><div><h3>Click Import bookmarks.</h3><p>Tick your browsers and watch everything sort itself. After this, Backmarks updates itself.</p></div></li>
   </ol>
+  <p class="more">Stuck on a step? The <a href="faq-backmarks.html">questions page</a> and the <a href="guide-backmarks.html">user guide</a> have the answer.</p>
 </div></section>
 
 <section id="backwatch" class="bw"><div class="wrap">
@@ -152,8 +156,9 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
       <svg class="logo" width="66" height="66"><use href="#watch"/></svg>
       <h2>Your YouTube history is a junk drawer. <em>Backwatch turns it into a library.</em></h2>
       <p class="lead">Every video you've watched, sorted into folders by topic and channel, on your own Mac.</p>
-      <div class="cta"><a class="btn go" href="https://github.com/Backwatcher/backwatch-releases/releases/latest/download/Backwatch-Mac.dmg"><svg><use href="#dl"/></svg>Download for Mac</a><a class="btn" href="https://backwatcher.gumroad.com/l/backwatch">Buy, $14.99</a></div>
+      <div class="cta"><a class="btn y" href="https://github.com/Backwatcher/backwatch-releases/releases/latest/download/Backwatch-Mac.dmg"><svg><use href="#dl"/></svg>Download free for Mac</a><a class="btn yo" href="https://backwatcher.gumroad.com/l/backwatch">Buy now, $14.99</a></div>
       <p class="fine">Free to try with your newest 50 videos. Windows version coming soon.</p>
+      <p class="fine"><a href="faq-backwatch.html">Backwatch questions</a> &nbsp; <a href="guide-backwatch.html">Backwatch user guide</a></p>
     </div>
     <div class="pics"><img class="bwpic" loading="lazy" src="img/bw-2-main-window.jpg" alt="Backwatch showing all videos" width="1600" height="1187"><img class="bwpic b2" loading="lazy" src="img/bw-5-your-story.jpg" alt="Backwatch Your Story with top channels" width="1600" height="1187"></div>
   </div>
@@ -174,6 +179,19 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
     <li><b>Built for big histories</b>Tested on more than 57,000 videos.</li>
     <li><b>Private</b>It uses the history file Google gives you. It never asks for your Google password.</li>
   </ul>
+</div></section>
+
+<section id="backreader" class="snug"><div class="wrap br">
+  <div class="txt">
+    <svg class="logo" width="66" height="66"><use href="#reader"/></svg>
+    <h2>Backreader is next.</h2>
+    <p class="lead">The third app in the family. It's coming later, so there's nothing to download yet. This is a sketch of its main window.</p>
+  </div>
+  <div class="win sketch" role="img" aria-label="A sketch of the Backreader main window: folders on the left, a list on the right">
+    <div class="bar"><svg class="logo"><use href="#reader"/></svg><strong>Backreader</strong><span class="find"></span><span class="pill"></span></div>
+    <ul class="side"><li class=on><i></i><b style="width:62%"></b></li><li><i></i><b style="width:48%"></b></li><li><i></i><b style="width:70%"></b></li><li><i></i><b style="width:40%"></b></li><li><i></i><b style="width:56%"></b></li><li><i></i><b style="width:66%"></b></li><li><i></i><b style="width:44%"></b></li><li><i></i><b style="width:58%"></b></li><li><i></i><b style="width:38%"></b></li></ul>
+    <ul class="rows"><li><i></i><span><b style="width:58%"></b><b style="width:32%"></b></span><em></em></li><li><i></i><span><b style="width:72%"></b><b style="width:40%"></b></span><em></em></li><li><i></i><span><b style="width:44%"></b><b style="width:24%"></b></span><em></em></li><li><i></i><span><b style="width:66%"></b><b style="width:36%"></b></span><em></em></li><li><i></i><span><b style="width:52%"></b><b style="width:29%"></b></span><em></em></li><li><i></i><span><b style="width:76%"></b><b style="width:42%"></b></span><em></em></li></ul>
+  </div>
 </div></section>
 
 <section id="prices"><div class="wrap">
@@ -204,7 +222,7 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
 </nav>
 <div class="wrap foot">
   <div><b>Private by design</b><p>No account. No cloud. Your bookmarks and history stay on your computer.</p><p class="legal">Pictures show made-up examples. Backwatch is an independent app, not affiliated with, endorsed by or sponsored by YouTube or Google.</p></div>
-  <div class="ln"><b>Questions?</b><a href="mailto:support.backmarks@gmail.com">support.backmarks@gmail.com</a><a href="mailto:support.backwatch@gmail.com">support.backwatch@gmail.com</a></div>
+  <div class="ln"><b>Questions?</b><a href="faq-backmarks.html">Backmarks FAQ</a><a href="faq-backwatch.html">Backwatch FAQ</a><a href="guide-backmarks.html">Backmarks user guide</a><a href="guide-backwatch.html">Backwatch user guide</a><a href="mailto:support.backmarks@gmail.com">support.backmarks@gmail.com</a><a href="mailto:support.backwatch@gmail.com">support.backwatch@gmail.com</a></div>
 </div></footer>
 <script src="site.js"></script>
 </body>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-os="windows">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backwatch user guide</title>
+<meta name="description" content="The complete Backwatch user guide for Mac, step by step with pictures.">
+<link rel="icon" href="img/icon.png">
+<link rel="canonical" href="https://backwatcher.github.io/guide-backwatch.html">
+<meta property="og:title" content="Backwatch user guide">
+<meta property="og:description" content="The complete Backwatch user guide for Mac, step by step with pictures.">
+<meta property="og:image" content="https://backwatcher.github.io/img/win-all.png">
+<script>
+(function(){var d=document.documentElement,t=null,o=null;try{t=localStorage.getItem('theme');o=localStorage.getItem('os')}catch(e){}
+d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?'mac':'windows')})();
+</script>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body class="page guide">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a3042"/><stop offset="1" stop-color="#12151d"/></linearGradient>
+<linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5aa0ff"/><stop offset="1" stop-color="#2472ee"/></linearGradient>
+<symbol id="marks" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><path d="M41 30h18v36l-9-8-9 8z" fill="#ffc928"/></symbol>
+<symbol id="watch" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><path d="M49 45v21L32 55.500z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M68 45v21L51 55.500z" fill="#ffc928" stroke="#ffc928" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="reader" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/></symbol>
+<symbol id="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
+</defs></svg>
+<header class="nav">
+  <a class="keep" href="./#backmarks" aria-label="Backmarks"><svg class="logo"><use href="#marks"/></svg><span>Backmarks</span></a>
+  <a class="keep" href="./#backwatch" aria-label="Backwatch"><svg class="logo"><use href="#watch"/></svg><span>Backwatch</span></a>
+  <a href="./#features">Features</a>
+  <a class="mid" href="faq-backwatch.html">FAQ</a>
+  <a class="mid on" href="guide-backwatch.html">User guide</a>
+  <a href="./#prices">Prices</a>
+  <span class="sp"></span>
+  <button class="theme" id="theme" aria-label="Switch between dark and light">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg>
+  </button>
+  <a class="btn y sm" href="./#prices">Try it free</a>
+</header>
+<main class="wrap">
+  <div class="top">
+    <nav class="both" aria-label="Choose the app"><a href="guide-backmarks.html"><svg class="logo"><use href="#marks"/></svg>Backmarks</a><a href="guide-backwatch.html" aria-current=page><svg class="logo"><use href="#watch"/></svg>Backwatch</a></nav>
+    <h1>Backwatch user guide</h1>
+    <p class="lead">Everything Backwatch does, step by step, with pictures.</p>
+    <div class="cta"><a class="btn y" href="https://github.com/Backwatcher/backwatch-releases/releases/latest/download/Backwatch-Mac.dmg"><svg><use href="#dl"/></svg>Download free for Mac</a><a class="btn yo" href="https://backwatcher.gumroad.com/l/backwatch">Buy now, $14.99</a></div>
+    
+  </div>
+<div class="cols"><details class="toc book" id="toc" open><summary>Contents</summary><ol><li><a href="#b1">Welcome</a></li><li><a href="#b2">Will it work for me?</a></li><li><a href="#b3">Install Backwatch</a></li><li><a href="#b4">Updating Backwatch</a></li><li><a href="#b5">Get your history from Google</a></li><li><a href="#b6">Import your history</a></li><li><a href="#b7">The main window</a></li><li><a href="#b8">Folders</a></li><li><a href="#b9">Watching a video</a></li><li><a href="#b10">Search and filters</a></li><li><a href="#b11">Moving videos into folders</a></li><li><a href="#b12">Needs review</a></li><li><a href="#b13">Making and changing folders</a></li><li><a href="#b14">The video menu</a></li><li><a href="#b15">Selecting, moving and deleting</a></li><li><a href="#b16">Your Story, Liked videos, Search history, Playlists and more</a></li><li><a href="#b17">Export</a></li><li><a href="#b18">Settings</a></li><li><a href="#b19">Backups</a></li><li><a href="#b20">Free preview and unlocking</a></li><li><a href="#b21">Keyboard shortcuts</a></li><li><a href="#b22">If something goes wrong</a></li><li><a href="#b23">Your data on this Mac</a></li><li><a href="#b24">Getting help</a></li></ol></details><article class="book"><p class="soft ver">Backwatch for Mac, version 0.9.250. The pictures use made-up videos and channels.</p><h2 id="b1">1. Welcome</h2>
+<p>Backwatch™ takes the YouTube history Google keeps for you and sorts every video into folders, like files on your computer: by topic (Music, Cars, Food &amp; Recipes and more), and by channel inside each topic. Then you can browse it, search it, and keep it for good.</p>
+<div class="note"><b>Private by design.</b> Your history stays on your computer. Nothing is uploaded, there's no account and no cloud. Backwatch never asks for your Google password and never contacts YouTube by itself. YouTube is only involved when you click a video to watch it. The one thing Backwatch does online is check for a newer version, about once a day (you can turn that off in Settings). It sends nothing about your library.</div>
+<p><b>Prefer to watch?</b> The download includes a video, <b>Backwatch Video.mp4</b>, that walks through installing and using Backwatch.</p>
+<h2 id="b2">2. Will it work for me?</h2>
+<p>Backwatch organizes the history <b>Google already keeps for you</b>. It can only show what Google saved.</p>
+<div class="note"><b>It works for you if</b> you watch YouTube while signed in to your Google account, and YouTube history is turned on (it is, unless you turned it off).</div>
+<div class="note"><b>You'll have little or nothing to import if</b> you watch without signing in, you turned YouTube history off, or your account deletes history automatically (newer accounts may delete it after 3 years). Backwatch can't recover what Google no longer has.</div>
+<div class="tb"><table><tr><th>Your Mac</th><td>macOS 12 or newer. Tested on Intel Macs. Built to run on Apple-chip Macs (M1 and later) too, but not yet tried on one, so start with the free preview: if it opens and runs, the full version will too.</td></tr><tr><th>Languages</th><td>Tested with Google files in English, Spanish and Russian. Russian and Spanish videos in a mostly English library get their own folders, Русский and Español.</td></tr><tr><th>Windows</th><td>Coming soon.</td></tr></table></div>
+<h2 id="b3">3. Install Backwatch</h2>
+<p>Download Backwatch from the Backwatch website. You get one file, <b>Backwatch-…-Mac.dmg</b>. It's the full app: it shows your newest 50 videos until you enter a serial number.</p>
+<ol class="gsteps"><li><h4>Open the download</h4>
+<p>Double-click the <b>.dmg</b> file in your Downloads folder. A window opens with the steps printed on it.</p>
+<figure><img loading="lazy" src="img/guide/bw-02.jpg" alt="The Backwatch installer window"><figcaption>The installer window. Drag the Backwatch icon onto the Applications folder.</figcaption></figure>
+</li><li><h4>Drag Backwatch into Applications</h4>
+<p>Drag the Backwatch icon onto the Applications folder in that window. Not onto your Desktop: apps kept there can have trouble opening, especially if your Desktop syncs to iCloud.</p>
+</li><li><h4>Try to open it, then click Done</h4>
+<p>Open your Applications folder and double-click Backwatch. Your Mac says it couldn't verify Backwatch. That's normal for apps not sold through the App Store. Click <b>Done</b>. <b>Don't</b> click Move to Trash.</p>
+<figure><img loading="lazy" src="img/guide/bw-03.jpg" alt="Backwatch Not Opened"><figcaption>Click <b>Done</b>, not Move to Trash.</figcaption></figure>
+</li><li><h4>Click "Open Anyway"</h4>
+<p>Click the Apple menu → <b>System Settings</b> → <b>Privacy &amp; Security</b>. Scroll down to <b>Security</b>. Next to "Backwatch was blocked to protect your Mac", click <b>Open Anyway</b>. Leave "Allow applications from" as it is.</p>
+<figure><img loading="lazy" src="img/guide/bw-04.jpg" alt="Privacy &amp; Security with Open Anyway"><figcaption>System Settings → Privacy &amp; Security. Click <b>Open Anyway</b>.</figcaption></figure>
+</li><li><h4>Confirm</h4>
+<p>Your Mac asks once more. Click <b>Open Anyway</b>, then enter your Mac's password or use Touch ID. Backwatch opens.</p>
+<figure><img loading="lazy" src="img/guide/bw-05.jpg" alt="Open Backwatch? Open Anyway"><figcaption>Click <b>Open Anyway</b> and confirm with your password or Touch ID.</figcaption></figure>
+</li></ol>
+<div class="note"><b>Handy shortcuts.</b> While Backwatch is open, right-click its icon in the Dock and choose <b>Options → Keep in Dock</b>. For a Desktop shortcut, hold <kbd>⌥ Option</kbd> + <kbd>⌘ Command</kbd> and drag Backwatch from Applications to the Desktop (this makes a shortcut, not a copy).</div>
+<p><b>Every update needs this again.</b> Each new version of Backwatch is blocked the first time you open it, just like the first install. Repeat steps 3 to 5 (Done, then Open Anyway) after every update. See <a href="#b4">Updating Backwatch</a>.</p>
+<h2 id="b4">4. Updating Backwatch</h2>
+<p>About once a day Backwatch checks whether there's a newer version. When there is, a card at the top says <b>Backwatch 0.9.x is ready</b>: click <b>Download</b> to open the download page in your browser, or <b>Not now</b> to hide it until the next version. Backwatch never downloads or installs anything by itself. <b>Settings → Check for updates automatically</b> turns this off, and <b>Check now</b> checks right away.</p>
+<ol class="gsteps"><li><h4>Download the new version</h4>
+<p>from the Backwatch website, open it, and drag Backwatch into Applications. Choose <b>Replace</b> when your Mac asks.</p>
+</li><li><h4>Unblock it again</h4>
+<p>Your Mac blocks every new version once. Open Backwatch, click <b>Done</b>, then go to <b>System Settings → Privacy &amp; Security → Open Anyway</b> and confirm, exactly like steps 3 to 5 of <a href="#b3">Install Backwatch</a>.</p>
+</li><li><h4>That's it</h4>
+<p>Your videos, folders, rules, notes and serial number are all kept. The first time a new version opens, it may sort your library again so you get its improvements. You'll see <b>Sorting your library…</b> for a moment.</p>
+</li></ol>
+<div class="note">If you chose your own backup location, your Mac may ask you to choose it again after an update (Settings → Backups → Choose location).</div>
+<h2 id="b5">5. Get your history from Google</h2>
+<p>Google's free <b>Google Takeout</b> service makes a copy of your history for you. It's about two minutes of clicks in your web browser, then a wait for Google's email. Backwatch walks you through it: click <b>Show me how</b> on the welcome screen, or the <b>?</b> button at the top of the window.</p>
+<h3>Why Google Takeout?</h3>
+<ul><li><b>It's Google's own, official way</b> to download a copy of your own data. YouTube doesn't let any app read your watch history, so Takeout is the only complete, allowed way to get it out.</li><li><b>You stay in control.</b> You ask Google for the copy, in your own browser, signed in to your own account. Google packs it up and emails you a link. Backwatch never signs in to your account, never visits YouTube for you, and only reads the file you hand it.</li><li><b>It's free</b> and you can do it as often as you like.</li></ul>
+<h3>The web address</h3>
+<p>Backwatch's <b>Open Google Takeout</b> button opens this shortcut, which ticks exactly the two items Backwatch needs:</p>
+<p><a href="https://takeout.google.com/settings/takeout/custom/youtube,my_activity">takeout.google.com/settings/takeout/custom/youtube,my_activity</a></p>
+<p>You can also type the main address, <kbd>takeout.google.com</kbd>, into your browser and tick the items yourself (step 1 below explains how). Takeout is always on <b>google.com</b>. If a page with any other address claims to be Google Takeout, close it.</p>
+<h3>Do I have to sign in?</h3>
+<p><b>Often, no.</b> If Gmail or YouTube opens straight into your account without asking for a password, Google already remembers you in that browser. It keeps a small saved sign-in (called a cookie) on your Mac, and the same Google account covers Gmail, YouTube and Google Takeout. So Takeout opens straight away too.</p>
+<ul><li><b>Google may still ask you to confirm it's you</b>, with your password or a tap on your phone, before it shows or sends your data. That's a normal safety check, because this is your personal data. It can also ask again when you download the file.</li><li><b>You'll be asked to sign in</b> if you use a different browser than usual (each browser keeps its own sign-in), a private window, or if you signed out.</li><li><b>Signing in only ever happens on Google's own page</b> (the address starts with <kbd>accounts.google.com</kbd>), in your browser. Backwatch never sees it.</li><li><b>Have more than one Google account?</b> Check the profile picture at the top right of the Takeout page. It must be the account you watch YouTube with. Click it to switch.</li></ul>
+<h3>Why these choices?</h3>
+<div class="tb"><table><tr><th>Choice</th><th>Why</th></tr><tr><td><b>My Activity → YouTube</b></td><td>This is where Google keeps your full watch history, with the date and time of every watch. It usually reaches further back than YouTube's own history file, and it still works when that file comes out empty, which happens.</td></tr><tr><td><b>Only YouTube inside My Activity</b></td><td>My Activity also records your Google searches, Maps, Chrome and more. Backwatch doesn't need any of it, so leave it out: your file stays smaller and that information stays private.</td></tr><tr><td><b>YouTube → subscriptions and playlists</b></td><td>The channels you follow, for Backwatch's Subscriptions page, and your playlists (Watch later is one of them), for its Playlists. Leaving everything else out stops Google from packing videos you've uploaded, which can make the file huge.</td></tr><tr><td><b>Send download link via email</b></td><td>The simplest choice: Google emails you a link when the file is ready, and nothing goes to any other service.</td></tr><tr><td><b>Export once, .zip</b></td><td>One file, made once. Backwatch reads the .zip directly; you don't need to open it.</td></tr><tr><td><b>The wait</b></td><td>Google gathers your data on its own computers. A big history takes longer. Most people get the email the same day.</td></tr></table></div>
+<h3>Step by step</h3>
+<p>The pictures below are Google's real pages (shown in dark mode). Your browser may look lighter, and Google's list of products may be longer or shorter, but the buttons are the same.</p>
+<figure><img loading="lazy" src="img/guide/bw-06.jpg" alt="Bring in your YouTube history"><figcaption>In Backwatch, click <b>Show me how</b> (or the <b>?</b> button), then <b>Let's start</b>. Already have your file? Click <b>I already have my file</b>.</figcaption></figure>
+<ol class="gsteps"><li><h4>Open Google Takeout</h4>
+<p>Click <b>Open Google Takeout</b> in Backwatch. Google Takeout opens in your browser (the address changes to <kbd>takeout.google.com</kbd>, which is normal). Scroll past any earlier exports to <b>Create a new export</b>: it should say <b>2 of … selected</b>, meaning only <b>My Activity</b> and <b>YouTube and YouTube Music</b> are ticked. If you're already signed in to Google in that browser, it opens straight away; if not, sign in on Google's page. Then go to step 2.</p>
+<figure><img loading="lazy" src="img/guide/bw-07.jpg" alt="2 of 65 selected"><figcaption>Opened from Backwatch: only 2 items ticked (the total, here 65, can differ for you).</figcaption></figure>
+</li></ol>
+<div class="note"><b>The manual way</b> (if it says something other than 2 selected, or you typed <kbd>takeout.google.com</kbd> yourself): Google Takeout opens on its home page. Under <b>Create a new export</b>, almost everything is ticked (for example "64 of 66 selected"). Click <b>Deselect all</b>. Then tick <b>My Activity</b> (about halfway down the list) and <b>YouTube and YouTube Music</b> (the very last item). The counter should say <b>2 of … selected</b>.</div>
+<figure><img loading="lazy" src="img/guide/bw-08.jpg" alt="Google Takeout home"><figcaption>Google Takeout's home page.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-09.jpg" alt="Deselect all"><figcaption>Everything is ticked at first: click <b>Deselect all</b>.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-10.jpg" alt="My Activity ticked"><figcaption>Tick <b>My Activity</b>.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-11.jpg" alt="YouTube and YouTube Music ticked"><figcaption>Scroll to the bottom and tick <b>YouTube and YouTube Music</b>.</figcaption></figure>
+<ol class="gsteps" start=2><li><h4>My Activity: YouTube only</h4>
+<p>In the <b>My Activity</b> row, click the button that says <b>All activity data included</b>. A window lists every Google product. Click <b>Deselect all</b> at the top, scroll to the very bottom of that window, tick <b>YouTube</b>, then click <b>OK</b>. This is where Backwatch gets your watch history, so don't skip it.</p>
+<figure><img loading="lazy" src="img/guide/bw-12.jpg" alt="My Activity content options"><figcaption>Everything ticked: click <b>Deselect all</b>.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-13.jpg" alt="Nothing ticked"><figcaption>Nothing ticked. Scroll down.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-14.jpg" alt="Only YouTube ticked"><figcaption>Tick only <b>YouTube</b>, then <b>OK</b>.</figcaption></figure>
+</li></ol>
+<div class="note">Leave <b>Multiple formats</b> as it is. Backwatch reads Google's standard format.</div>
+<ol class="gsteps" start=3><li><h4>YouTube: subscriptions and playlists</h4>
+<p>In the <b>YouTube and YouTube Music</b> row, click <b>All YouTube data included</b>. Click <b>Deselect all</b>, tick <b>subscriptions</b> and <b>playlists</b>, then click <b>OK</b>. That adds the channels you follow and your playlists without packing up videos you've uploaded.</p>
+<figure><img loading="lazy" src="img/guide/bw-15.jpg" alt="YouTube content options"><figcaption>Everything ticked: click <b>Deselect all</b>.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-16.jpg" alt="Only subscriptions ticked"><figcaption>Tick <b>subscriptions</b> (shown here) and also <b>playlists</b> in the same list, then <b>OK</b>.</figcaption></figure>
+</li><li><h4>Next step, then Create export</h4>
+<p>Click <b>Next step</b> at the bottom of the list. On the next part of the page, check: <b>Send download link via email</b>, <b>Export once</b>, file type <b>.zip</b>, file size <b>2 GB</b> (the standard). Then click <b>Create export</b>. Back in Backwatch, click <b>I've created my export</b>.</p>
+<figure><img loading="lazy" src="img/guide/bw-17.jpg" alt="Next step"><figcaption>Click <b>Next step</b>.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-18.jpg" alt="Choose file type, frequency and destination"><figcaption>Send download link via email, Export once, .zip.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-19.jpg" alt="Create export"><figcaption>Then click <b>Create export</b> at the bottom.</figcaption></figure>
+</li><li><h4>Wait for Google's email</h4>
+<p>Most people get it the same day, but it can take hours or days. Backwatch's welcome screen says "Waiting for Google's email" meanwhile. The email comes from Google and says your data is ready to download.</p>
+</li><li><h4>Download the file</h4>
+<p>In the email, click the download button. Google's page opens; click <b>Download</b>. Google may ask for your password again first: that's its normal safety check. The file lands in your <b>Downloads</b> folder and is named like <b>takeout-20261110T183000Z-001.zip</b>. You have one week to download it; if the link expires, just do these steps again. Then go to <a href="#b6">Import your history</a>.</p>
+</li></ol>
+<div class="note"><b>Check the email is really from Google</b> before clicking (the sender ends in <b>@google.com</b>). Don't forward it: the link leads to your personal data.</div>
+<div class="note"><b>Keep your history forever:</b> on Google's last page you can choose <b>Export every 2 months for 1 year</b> instead of once. Import each new file and Backwatch keeps everything, even what Google later deletes. Backwatch also reminds you when it's been a while (Settings → <b>Get a new history file from Google</b> opens these steps any time).</div>
+<h2 id="b6">6. Import your history</h2>
+<p>The first time you open Backwatch, your library is empty and the welcome screen shows two buttons: <b>Show me how</b> (the Google Takeout steps) and <b>Import my Takeout file</b>.</p>
+<figure><img loading="lazy" src="img/guide/bw-20.jpg" alt="The welcome screen"><figcaption>The welcome screen, before your first import.</figcaption></figure>
+<ol class="gsteps"><li><h4>Click Import</h4>
+<p>Click <b>Import my Takeout file</b> on the welcome screen, or the blue <b>Import</b> button at the top right any time later, or press <kbd>⌘ I</kbd>.</p>
+</li><li><h4>Choose the file Google sent</h4>
+<p>Your Mac's file window opens. Click <b>Downloads</b> on its left side, click the file whose name starts with <b>takeout-</b> and ends in <b>.zip</b> (for example <b>takeout-20261110T183000Z-001.zip</b>), then click <b>Open</b>. You don't need to unzip it first. Google may split a big export into several zips (…-001.zip, …-002.zip): hold <kbd>⌘ Command</kbd> and click each one to choose them all at once. If your Mac already unzipped it into a <b>Takeout</b> folder, choose the history file inside instead.</p>
+</li><li><h4>Wait a moment</h4>
+<p>A small window shows the progress. Even a big history (50,000+ videos) takes about a minute. Backwatch reads the file, skips Google's ads, and sorts every video into folders by itself.</p>
+</li><li><h4>Read the summary, then click OK</h4>
+<p>Backwatch tells you what it found: how many new videos, how many it already had, the total number of watches, your subscriptions, liked videos, YouTube searches and playlists, and the dates your history covers.</p>
+<figure><img loading="lazy" src="img/guide/bw-21.jpg" alt="Import finished"><figcaption>The summary after importing a made-up example file (2,884 videos).</figcaption></figure>
+</li><li><h4>Your first backup happens by itself</h4>
+<p>After your very first import you'll briefly see <b>Initial backup in progress</b>. Backwatch saves a copy of your new library so it's protected from the start. Later, a reminder like the one below appears when it's time for a new backup: click <b>Back up now</b>.</p>
+<figure><img loading="lazy" src="img/guide/bw-22.jpg" alt="The library right after importing"><figcaption>Right after importing: every video sorted into folders on the left. (This example library has no backup yet, so it shows the reminder.)</figcaption></figure>
+</li></ol>
+<div class="note"><b>Import again any time</b> with a newer file. Nothing is doubled, videos you placed yourself stay where you put them, and your history keeps growing. If one file in the download is damaged, Backwatch skips it, tells you which one, and imports everything else.</div>
+<div class="note"><b>Liked videos, Search history and Playlists</b> come from the same Google file. If you used an older version of Backwatch, import your Google file once more to fill them in. You won't get duplicates.</div>
+<h2 id="b7">7. The main window</h2>
+<p>The pictures of Backwatch in this guide show <b>Dark</b> mode. In Light mode everything is in the same place, just on a light background (Settings → Appearance).</p>
+<figure><span class="pins"><img loading="lazy" src="img/guide/bw-23.jpg" alt="The main window"><i style="left:59.2%;top:7.1%">1</i><i style="left:73.9%;top:12.9%">2</i><i style="left:77.0%;top:12.9%">3</i><i style="left:80.1%;top:12.9%">4</i><i style="left:85.8%;top:12.9%">5</i><i style="left:94.5%;top:12.9%">6</i><i style="left:11.0%;top:18.1%">7</i><i style="left:9.4%;top:72.7%">8</i><i style="left:12.5%;top:77.2%">9</i><i style="left:15.6%;top:77.2%">10</i><i style="left:60.3%;top:29.9%">11</i><i style="left:16.0%;top:96.6%">12</i><i style="left:76.3%;top:98.8%">13</i></span><figcaption>Folders on the left, videos on the right.</figcaption></figure>
+<div class="tb"><table><tr><td><b>1 Search</b></td><td>Search every title, channel and note, or type a date. See <a href="#b10">Search and filters</a>.</td></tr><tr><td><b>2 ?</b></td><td>The step-by-step Google Takeout guide.</td></tr><tr><td><b>3 Filters</b></td><td>Narrow the list by date, topic, rewatched videos or Shorts.</td></tr><tr><td><b>4 Settings</b></td><td>Appearance, folder colors, your rules, backups and more.</td></tr><tr><td><b>5 Import</b></td><td>Bring in a Google Takeout file.</td></tr><tr><td><b>6 Sort button</b></td><td>Tells you whether your library is sorted, by its color. Green "Sorted": nothing is waiting (clicking it just says so). Blue "Sorting…", blinking: Backwatch is sorting (after an import, or when you open a new version); it can't be clicked until it's done. Red "Re-sort": a sort would now improve your folders (after an import, a rule change, or when your moves would re-file enough other videos). Click it and it turns blue, then green. If you leave it red for 10 minutes, Backwatch re-sorts by itself the next time you're not using the mouse or keyboard for a few seconds.</td></tr><tr><td><b>7 Library</b></td><td>All videos, Needs review, Your Story, On This Day, Favorites, Liked videos, Search history, Playlists, Shorts, No longer on YouTube and Subscriptions. A row appears once it has something to show.</td></tr><tr><td><b>8 Topics</b></td><td>Your topic folders. Click the arrow beside one to see the folders inside it.</td></tr><tr><td><b>9 Order of folders</b></td><td>A to Z, most recently watched first, oldest watched first, or My order (see below).</td></tr><tr><td><b>10 New folder</b></td><td>Make your own top-level folder.</td></tr><tr><td><b>11 Videos</b></td><td>Click a video to watch it. Each row shows the title, channel, folder and the date you last watched it, plus "Watched 5×" if you watched it more than once, a ★ for favorites and your note. The ⋮⋮ handle on the right is for dragging.</td></tr><tr><td><b>12 Privacy</b></td><td>A reminder that your history stays on this computer.</td></tr><tr><td><b>13 Counts</b></td><td>How many videos and channels (or folders) are on screen right now.</td></tr></table></div>
+<p><b>Back:</b> once you open a folder, a search or any other page, a <b>Back</b> button appears under the search box. It takes you back one screen at a time. Clicking in the folder list works too.</p>
+<p><b>Put the list in your own order:</b> drag any row of the Library list onto another Library row, or any topic folder onto another topic, and it takes that row's place. Dragging a topic switches <b>Order of folders</b> to <b>My order</b>; choose A to Z there to go back, and My order is kept for next time. Folders inside a topic stay A to Z. Your order is remembered by your Mac, even if you restore or replace your library.</p>
+<p><b>Bring the dates closer to the titles:</b> in folders and lists, a faint blue line runs down just left of the <b>Last watched</b> dates. Drag it left to remove the empty space between titles and dates; double-click it to fill the window again. The orange scroll bar always stays at the window's right edge. (All videos has no line.)</p>
+<p><b>Window size:</b> Backwatch opens where and as big as you last left it.</p>
+<p><b>Counts at the bottom:</b> a thin bar along the bottom of the window shows what's on screen, for example <b>1,234 Videos | 56 Channels</b> in a list, or <b>12 Folders</b> in Folders view.</p>
+<p><b>No half rows:</b> when you stop scrolling, lists settle on whole rows, so the bottom row is never cut off by the window's edge.</p>
+<p><b>Make the folder pane wider or narrower:</b> drag the line between the two sides. Double-click the line to put it back. <b>Sort the videos</b> by clicking the <b>Last watched</b> heading (newest or oldest first).</p>
+<h2 id="b8">8. Folders</h2>
+<h3>Topic folders and channel folders</h3>
+<p>Backwatch makes a folder for each topic it finds in your history: Music, Cars, Food &amp; Recipes, Travel &amp; Culture, How-to &amp; DIY, Tech &amp; PC Repair and many more. A topic only appears once it has videos. Inside each topic, every channel with 3 or more videos gets its own folder; smaller ones share <b>Other channels</b>. Videos whose channel Google didn't name share an <b>Unknown channels</b> folder. Any "how to" or "DIY" video goes in <b>How-to &amp; DIY</b>, under its channel.</p>
+<figure><img loading="lazy" src="img/guide/bw-24.jpg" alt="Folder tiles"><figcaption>Click a topic to see its channel folders as tiles. The arrow beside it in the left pane shows the same folders. Green lights mark folders with videos new today. Drag a channel's tile onto a folder on the left to move the whole channel.</figcaption></figure>
+<h3>Folders or List</h3>
+<p>The <b>Folders / List</b> switch at the top right of a folder flips between folder tiles and a plain list of every video in it. Each folder remembers your choice. Inside a channel folder, <b>Back to …</b> takes you up one level (or press <kbd>⌘ [</kbd>).</p>
+<figure><img loading="lazy" src="img/guide/bw-25.jpg" alt="A channel folder"><figcaption>A channel folder in List view.</figcaption></figure>
+<h3>Special folders</h3>
+<div class="tb"><table><tr><td><b>Reactions</b></td><td>Reaction videos, split into Music and Movies &amp; TV, each with folders per channel.</td></tr><tr><td><b>Shorts</b></td><td>Every YouTube Short, in one place (in the Library list on the left).</td></tr><tr><td><b>No longer on YouTube</b></td><td>Videos Google listed with only a link and no title, which usually means YouTube removed them. Click one to check: a few may still be online. Delete all clears the folder, and those videos stay gone on later imports.</td></tr><tr><td><b>Needs review</b></td><td>Videos Backwatch wasn't sure about. See <a href="#b12">Needs review</a>.</td></tr><tr><td><b>Scams and Alerts</b></td><td>Scams, scammers and scam-baiters, fraud, rip-offs, phishing, Ponzi schemes, shrinkflation, hidden fees, counterfeits, consumer alerts and product recalls.</td></tr><tr><td><b>Русский, Español</b></td><td>Russian or Spanish videos in a mostly English library, with topic folders in that language. In Русский, the English button at the top shows titles, channels and folders in English (see below).</td></tr></table></div>
+<figure><img loading="lazy" src="img/guide/bw-26.jpg" alt="Reactions folder"><figcaption>Reactions, with its Music and Movies &amp; TV folders.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-27.jpg" alt="No longer on YouTube"><figcaption>No longer on YouTube, with <b>Delete all</b> at the top.</figcaption></figure>
+<h3>Russian videos in English</h3>
+<p>Open <b>Русский</b> (or any folder inside it) and click <b>English</b> at the top. Russian titles, channel names and folder names show in English; hover over a video to see the Russian. Click <b>English</b> again for the Russian. Your folders, rules and channel names stay in Russian underneath, so nothing else changes.</p>
+<p>Your Mac does the translating itself, with Apple's built-in translator (macOS 15 Sequoia or later). The first time, Backwatch asks before your Mac downloads Russian and English from Apple, a one-time download. Your titles are never sent anywhere. On older Macs, or until the download is done, Backwatch shows the Russian in Latin letters instead ("Privet" for "Привет"), so it can at least be read.</p>
+<h3>The little lights</h3>
+<p>Small round lights beside folders tell you where to look:</p>
+<div class="tb"><table><tr><td><b>● Green</b></td><td>New today: the folder (or channel folder) holds videos your import added today. In a list, each new video's round icon has a green dot too. Green goes out tomorrow.</td></tr><tr><td><b>● Yellow</b></td><td>Needs review has videos waiting for you.</td></tr><tr><td><b>● Red</b></td><td>No longer on YouTube has videos.</td></tr></table></div>
+<p>Hover over a light to see what it means, like "3 new today" or "54 to review". Only videos that are really new to your library count as new; ones an import just updated don't.</p>
+<h3>Order of folders</h3>
+<p>The sort button beside <b>Topics</b> puts every folder in A to Z order (the standard), most recently watched first, or oldest watched first. Backwatch remembers your choice.</p>
+<figure><img loading="lazy" src="img/guide/bw-28.jpg" alt="Order of folders"></figure>
+<h2 id="b9">9. Watching a video</h2>
+<p><b>Click any video.</b> It opens on YouTube in your web browser. If the video has a note with a time in it, like "good part at 4:12", click the note to open the video right at that moment.</p>
+<h2 id="b10">10. Search and filters</h2>
+<h3>Search by words</h3>
+<p>Click the search box (or press <kbd>⌘ F</kbd>) and type. Backwatch searches every title, channel name and note in your whole library, and ignores capital letters and accents (<i>cafe</i> finds <i>Café</i>). Singular and plural count as the same word: <i>recipes</i> also finds <i>recipe</i>, and <i>puppy</i> finds <i>puppies</i>. Click the <b>×</b> or press <kbd>Esc</kbd> to clear it.</p>
+<figure><img loading="lazy" src="img/guide/bw-29.jpg" alt="Searching"><figcaption>Searching for "focaccia".</figcaption></figure>
+<h3>Search by date</h3>
+<p>Type a date instead of words to see what you watched that day, in the order you watched it. These all work: <b>Nov 7, 2026</b> · <b>11/7/26</b> · <b>2026-11-07</b> · <b>Nov 7</b> · <b>yesterday</b> · <b>today</b> · <b>Nov 2026</b> (a whole month).</p>
+<figure><img loading="lazy" src="img/guide/bw-30.jpg" alt="Searching by date"><figcaption>Everything watched on Nov 20, 2026.</figcaption></figure>
+<div class="note">Backwatch keeps each video's most recent watch, so a video you watched again later shows under the later date.</div>
+<h3>Filters</h3>
+<p>Click the <b>Filters</b> button (the sliders) to narrow any list: a <b>date</b> range, one <b>topic</b>, <b>Rewatched</b> videos only, and <b>Shorts</b> (include, hide, or only Shorts). Filters work together with search and folders. <b>Clear filters</b> turns them all off.</p>
+<figure><img loading="lazy" src="img/guide/bw-31.jpg" alt="Filters"><figcaption>The Rewatched filter is on.</figcaption></figure>
+<h2 id="b11">11. Moving videos into folders</h2>
+<p>Backwatch sorts everything by itself, but you're always in charge. There are several ways to put a video, or a whole channel, where you want it. Every one of them has <b>Undo</b>, and your choices are never undone by later imports.</p>
+<h3>Way 1: Drag a video onto a folder</h3>
+<p>Press on a video (anywhere on its row, or the ⋮⋮ handle), drag it onto a folder in the <b>left pane</b>, and let go. A message confirms the move, with <b>Undo</b>.</p>
+<div class="note"><b>Need a folder that's inside another one?</b> Hold the video over the closed folder for a second and it opens, so you can drop it on the folder inside. You can also drop a video right on a folder that only holds other folders (like <b>Русский</b>): it goes there, under a folder named for its channel. Folders only take drops in the left pane, not the tiles on the right.</div>
+<figure><img loading="lazy" src="img/guide/bw-32.jpg" alt="A video moved by dragging"><figcaption>After dragging a video onto <b>Home &amp; Renovation</b>: the message at the bottom offers <b>Always put … here</b> and <b>Undo</b>.</figcaption></figure>
+<h3>Way 2: "Always put this channel here"</h3>
+<p>Right after you drag a video, the message at the bottom offers <b>Always put [channel] here</b>. Click it and every video from that channel moves to the same folder, now and in every future import. This makes a <b>rule</b>, which you can see and remove in <b>Settings → Your rules</b>.</p>
+<figure><img loading="lazy" src="img/guide/bw-33.jpg" alt="Always put here"><figcaption>"Got it: Odd Little Channel always goes in Home &amp; Renovation (13 more videos moved)."</figcaption></figure>
+<h3>Way 3: File a whole channel from Needs review</h3>
+<p>In <b>Needs review</b>, each channel has <b>File in [best guess]</b> (one click accepts Backwatch's suggestion) and <b>Choose folder</b> (pick any folder from a list). Both move all of that channel's videos and make a rule for the future. See <a href="#b12">Needs review</a>.</p>
+<h3>Way 4: "Looks right" or "Choose folder" on one video</h3>
+<p>In Needs review's List view, a video with a best guess has a <b>✓ Looks right</b> button. Click it to keep just that video in the suggested folder. Every video there also has <b>Choose folder</b>: click it, pick any folder from the list, and only that video moves (with <b>Undo</b> and <b>Always put [channel] here</b>). In a narrow window it's a small folder icon.</p>
+<h3>Way 5: Drag a whole channel</h3>
+<p>Drag a channel instead of a single video: a channel row in Needs review (By channel), a channel's folder tile, or a channel folder in the left pane. Drop it on any folder on the left. All of that channel's videos move there, a rule is saved so its future videos follow, and <b>Undo</b> puts everything back. Dropping a channel on the folder it's already in does nothing.</p>
+<h3>Way 6: Move many videos at once</h3>
+<p>Search for a topic (for example <i>elvis</i>), tick the videos you want, or tick the box in the heading to tick them all, then click <b>Move</b> (beside Delete and Cancel) and pick a folder. Videos already in that folder stay where they are and the message says how many, so nothing is copied or moved twice. Each moved video's channel shows as its own folder inside the one you picked. If they all came from one channel, the message also offers <b>Always put [channel] here</b>. <b>Undo</b> puts them all back.</p>
+<h3>Way 7: Drag all the videos you ticked</h3>
+<p>Tick several videos (or tick them all), then drag any one of the ticked videos onto a folder on the left: all the ticked videos go there together, and one <b>Undo</b> puts them all back.</p>
+<h3>Backwatch learns from you</h3>
+<p>Every channel you file and every video you move teaches Backwatch which words go with which folder. Backwatch doesn't re-sort the whole library after every move (that would slow you down). Instead, after every 10 videos you move, once you pause, it quietly tries a sort in the background without changing anything, and counts how many other videos it would re-file. Only when that's worth it (25 or more videos, more on big libraries) does the button turn red <b>Re-sort</b>, so moving a big batch that teaches nothing new leaves it green. Click it and Backwatch learns from your moves: the message then says how many more videos left Needs review. Learning only changes videos Backwatch was unsure of, never ones you placed yourself, and a word only teaches a folder when it shows up more in the videos you moved than elsewhere, so everyday words can't pull unrelated videos along.</p>
+<p><b>Sister channels:</b> when a channel has only a video or two and nothing in the titles gives a clue, Backwatch looks for a sister channel with the same name apart from an ending like Television, Shorts, Clips, News or Official. For example, a video from <b>Sony Pictures Television</b> goes where <b>Sony Pictures Entertainment</b> is, and <b>Mat Armstrong Shorts</b> follows <b>Mat Armstrong</b>. It only does this when the sister channels agree on one folder.</p>
+<h3>Changed your mind?</h3>
+<ul><li><b>Undo</b> in the message at the bottom puts things back right away.</li><li>Drag the video somewhere else at any time.</li><li><b>Settings → Your rules</b> lists every "always put this channel here" choice, with a button to remove one. Removing a rule doesn't move any videos by itself; click <b>Re-sort</b> to sort them again.</li></ul>
+<h2 id="b12">12. Needs review</h2>
+<p>When Backwatch isn't sure where a video belongs, it puts it in <b>Needs review</b> instead of guessing wrong. Most libraries start with some here, because many titles carry no clues. It opens grouped <b>By channel</b>, A to Z, so a few clicks clear a lot. Drag a channel row onto a folder on the left to file the whole channel.</p>
+<figure><img loading="lazy" src="img/guide/bw-34.jpg" alt="Needs review by channel"><figcaption>Each channel has <b>File in …</b> (Backwatch's best guess) and <b>Choose folder</b>.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-35.jpg" alt="Choose folder"><figcaption><b>Choose folder</b> lists every folder you can file the channel in.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-36.jpg" alt="Filed"><figcaption>"Filed 22 videos from Blue Hour Tapes in Music", with <b>Undo</b>.</figcaption></figure>
+<h3>Quick sort</h3>
+<p>The fastest way through a long Needs review. Click <b>Quick sort</b> at the top: Backwatch shows one channel at a time, biggest first, with a few of its titles, and you file it with one key.</p>
+<figure><img loading="lazy" src="img/guide/bw-37.jpg" alt="Quick sort"><figcaption>Quick sort: one channel at a time.</figcaption></figure>
+<div class="tb"><table><tr><td><kbd>Enter</kbd></td><td>File the channel in Backwatch's guess.</td></tr><tr><td><kbd>1</kbd> <b>to</b> <kbd>9</kbd></td><td>File it in one of your nine biggest folders (the numbered buttons). Any other folder can be clicked.</td></tr><tr><td><kbd>S</kbd></td><td>Skip this channel for now.</td></tr><tr><td><kbd>Z</kbd></td><td>Take back the last one.</td></tr><tr><td><kbd>Esc</kbd> <b>or Done</b></td><td>Close. Your choices count toward the next Re-sort, when Backwatch learns from them.</td></tr></table></div>
+<p>Each choice also saves a rule, so that channel's future videos go to the same folder.</p>
+<p>Switch to <b>List</b> at the top to see every video one by one. A video shows its best guess ("Not sure. Best guess: Travel &amp; Culture") with a <b>Looks right</b> button, or "Not sure where this goes" when Backwatch has no idea. Every one has <b>Choose folder</b> to file it with a click, or drag it onto a folder on the left.</p>
+<figure><img loading="lazy" src="img/guide/bw-38.jpg" alt="Needs review list"><figcaption>Needs review in List view.</figcaption></figure>
+<h2 id="b13">13. Making and changing folders</h2>
+<h3>Make a new folder</h3>
+<p>Click the <b>new folder</b> button beside <b>Topics</b>, type a name and click <b>Save</b>. To put a folder inside another, right-click the outer one and choose <b>New subfolder</b>. Then drag videos into it.</p>
+<figure><img loading="lazy" src="img/guide/bw-39.jpg" alt="New folder"></figure>
+<h3>Right-click a folder</h3>
+<p>Right-click (or Control-click) any folder in the left pane:</p>
+<div class="tb"><table><tr><td><b>Rename</b></td><td>Give it a new name. Rules and future sorting follow the new name.</td></tr><tr><td><b>New subfolder</b></td><td>Make a folder inside this one.</td></tr><tr><td><b>Folder color</b></td><td>Pick one of 9 colors. Each folder has its own color: coloring a folder doesn't change the folders inside it.</td></tr><tr><td><b>Export</b></td><td>Save the folder's videos as a spreadsheet or a web page (see <a href="#b17">Export</a>).</td></tr><tr><td><b>Delete</b></td><td>Backwatch asks whether to delete the videos too, or keep them in Needs review. There's Undo either way. Backwatch remembers a deleted topic and won't refill it.</td></tr></table></div>
+<figure><img loading="lazy" src="img/guide/bw-40.jpg" alt="Folder menu"><figcaption>The folder menu.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-41.jpg" alt="Folder color"><figcaption>Folder color. <b>Use default</b> goes back to the standard color.</figcaption></figure>
+<div class="note">Channel folders only have <b>Folder color</b>. <b>Shorts</b> and <b>No longer on YouTube</b> can't be renamed or deleted, because Backwatch relies on them. All folder colors can be reset in <b>Settings → Folder colors</b>.</div>
+<h2 id="b14">14. The video menu</h2>
+<p>Right-click (or Control-click) any video:</p>
+<div class="tb"><table><tr><td><b>Watch on YouTube</b></td><td>Same as clicking the video.</td></tr><tr><td><b>Search the web</b></td><td>Opens a Google search for the video in your browser, for example to find a re-upload of a removed video. It only happens when you choose it.</td></tr><tr><td><b>Add to Favorites</b></td><td>Stars the video and adds it to Favorites in the Library list. Choose it again to remove it.</td></tr><tr><td><b>Add note</b></td><td>Write anything. Include a time like 4:12 and clicking the note opens the video at that moment. Notes show under the title and are searchable.</td></tr><tr><td><b>Select</b></td><td>Ticks the video, ready for deleting several at once.</td></tr><tr><td><b>Delete from Backwatch</b></td><td>Removes it from Backwatch only. YouTube is never touched.</td></tr></table></div>
+<figure><img loading="lazy" src="img/guide/bw-42.jpg" alt="Video menu"></figure>
+<figure><img loading="lazy" src="img/guide/bw-43.jpg" alt="Adding a note"><figcaption>Adding a note with a time in it.</figcaption></figure>
+<h2 id="b15">15. Selecting, moving and deleting</h2>
+<p>Every video row has a <b>tickbox</b>. Tick the videos you want (or the box in the heading for all of them, or <kbd>⌘ A</kbd>), then click <b>Move</b> to put them all in one folder (see Way 6 in "Moving videos into folders") or <b>Delete</b> to remove them. Backwatch asks before deleting, and both have <b>Undo</b>. <b>Cancel</b> (or <kbd>Esc</kbd>) unticks everything. In a narrow window Move and Delete are small icons; hover to see which is which.</p>
+<figure><img loading="lazy" src="img/guide/bw-44.jpg" alt="Ticked videos"><figcaption>3 selected, with <b>Move</b>, <b>Delete</b> and <b>Cancel</b>.</figcaption></figure>
+<div class="note"><b>Deleting never touches YouTube.</b> Deleted videos stay deleted when you import a newer Google file, unless you turn on <b>Bring back deleted videos when I import</b> in Settings. <b>Stop skipping them</b> there forgets the deleted list.</div>
+<div class="note"><b>Duplicates?</b> Settings → <b>Check for duplicates</b> counts your videos and confirms each YouTube video is in your library only once (importing the same file again never makes copies; a rewatch just adds to the video's count). It also lists titles that appear more than once from the same channel: those are different videos on YouTube, like re-uploads or repeated Shorts. Click one to see them all, then tick and delete any you don't want.</div>
+<figure><img loading="lazy" src="img/guide/bw-45.jpg" alt="Check for duplicates"><figcaption>Check for duplicates: no copies, and titles that appear more than once from the same channel.</figcaption></figure>
+<h2 id="b16">16. Your Story, Liked videos, Search history, Playlists and more</h2>
+<h3>Your Story</h3>
+<p>Your viewing in numbers, worked out on your computer: total watches, rewatched videos, Shorts, liked videos, searches and your top searches, top channels and topics (click one to see its videos), your most rewatched videos, the hour and day you watch most, and year by year. Backwatch counts videos and watches, never "time spent", because Google doesn't record how long you watched.</p>
+<figure><img loading="lazy" src="img/guide/bw-46.jpg" alt="Your Story"></figure>
+<figure><img loading="lazy" src="img/guide/bw-47.jpg" alt="Your Story charts"><figcaption>Busiest hour and day. Hover over a bar to see its number.</figcaption></figure>
+<h3>On This Day</h3>
+<p>What you watched on today's date in past years.</p>
+<figure><img loading="lazy" src="img/guide/bw-48.jpg" alt="On This Day"></figure>
+<h3>Favorites</h3>
+<p>Every video you starred. It appears in the Library list once you have one.</p>
+<figure><img loading="lazy" src="img/guide/bw-49.jpg" alt="Favorites"></figure>
+<h3>Liked videos</h3>
+<p>Every video you pressed Like on, according to Google's file. Each has a small thumbs-up beside its title everywhere in Backwatch. A liked video that isn't in your watch history (you watched it before your history begins, or with history paused) is added to your library, dated by the day you liked it.</p>
+<figure><img loading="lazy" src="img/guide/bw-50.jpg" alt="Liked videos"><figcaption>Liked videos. The faint blue line beside the dates can be dragged left.</figcaption></figure>
+<h3>Search history</h3>
+<p>What you searched YouTube for. <b>Searched most</b> shows the searches you repeated; drag the short orange line under it down to see more of them. Type in <b>Filter your searches</b> to narrow the list. Click any search to look for it in your library; the small arrow at the end of a row runs it again on YouTube, in your browser.</p>
+<figure><img loading="lazy" src="img/guide/bw-51.jpg" alt="Search history"></figure>
+<p>A YouTube search is rarely a video's exact title, so Backwatch looks for videos with every word, in any order. If none has them all, it shows the closest ones and says so.</p>
+<figure><img loading="lazy" src="img/guide/bw-52.jpg" alt="Closest matches"><figcaption>"No video has every word of … Closest: 19 videos". <b>Back</b> returns to Search history.</figcaption></figure>
+<div class="note">Your searches stay on your computer like everything else. <b>Remove search history</b> deletes them all from Backwatch and stops saving them; <b>Settings → Save my YouTube searches when I import</b> turns it back on. Nothing changes on YouTube or in your Google account.</div>
+<h3>Playlists</h3>
+<p>Your YouTube playlists, with Watch later among them. Click <b>Playlists</b> to open the list, then a playlist. Google's file gives only each video's link and the date you added it, so Backwatch shows the videos that are also in your watch history. A line above the list says how many aren't, and <b>Show them</b> lists those as links you can click to open on YouTube.</p>
+<figure><img loading="lazy" src="img/guide/bw-53.jpg" alt="A playlist"><figcaption>The Watch later playlist.</figcaption></figure>
+<h3>Shorts</h3>
+<figure><img loading="lazy" src="img/guide/bw-54.jpg" alt="Shorts"></figure>
+<h3>Subscriptions</h3>
+<p>Every channel you subscribe to, A to Z, with how many of its videos are in your library. Click one to open the channel on YouTube. The search box filters the list.</p>
+<figure><img loading="lazy" src="img/guide/bw-55.jpg" alt="Subscriptions"></figure>
+<h2 id="b17">17. Export</h2>
+<p>Right-click any folder (or <b>All videos</b>) and choose <b>Export as spreadsheet</b> (a .csv file that opens in Numbers, Excel or Google Sheets) or <b>Export as web page</b> (opens in any browser, with clickable links). Choose where to save it. Export is part of the full version.</p>
+<h2 id="b18">18. Settings</h2>
+<p>Click the gear button at the top (or press <kbd>⌘ ,</kbd>).</p>
+<figure><img loading="lazy" src="img/guide/bw-56.jpg" alt="Settings"></figure>
+<div class="tb"><table><tr><td><b>Appearance</b></td><td>Match system, Light or Dark.</td></tr><tr><td><b>Buy Backwatch / Enter serial / Licensed to</b></td><td>Buy a serial, unlock the full version, or see who it's licensed to.</td></tr><tr><td><b>Get a new history file from Google</b></td><td>Opens the Google Takeout steps.</td></tr><tr><td><b>Open the user guide</b></td><td>Opens this guide.</td></tr><tr><td><b>Check for updates automatically</b></td><td>On: about once a day Backwatch asks GitHub for the newest version number (nothing about your library is sent). Check now checks right away.</td></tr><tr><td><b>Save my YouTube searches when I import</b></td><td>On: your searches show under Search history. Off: they aren't saved.</td></tr><tr><td><b>Bring back deleted videos when I import</b></td><td>Off: videos you delete stay deleted. On: a new Google file brings them back.</td></tr><tr><td><b>Check for duplicates</b></td><td>Confirms each YouTube video is in your library once, and lists titles that appear more than once from the same channel (different videos on YouTube). Click one to see them.</td></tr><tr><td><b>Import history</b></td><td>Every import: when, which files, and how many videos were new or updated. Imports that didn't work are listed with the reason. Copy for support copies the list for an email.</td></tr><tr><td><b>Folder colors</b></td><td>A default color for all folders, a color for each topic, and Reset all colors.</td></tr><tr><td><b>Your rules</b></td><td>Every "always put this channel here" choice, with an × to remove one.</td></tr><tr><td><b>Keyboard shortcuts</b></td><td>The list in Keyboard shortcuts.</td></tr><tr><td><b>Backups</b></td><td>See <a href="#b19">Backups</a>.</td></tr><tr><td><b>About Backwatch</b></td><td>Version, license, Contact support.</td></tr></table></div>
+<figure><img loading="lazy" src="img/guide/bw-57.jpg" alt="Import history"><figcaption>Import history: each import, its file, and how many videos were new.</figcaption></figure>
+<figure><img loading="lazy" src="img/guide/bw-58.jpg" alt="Your rules"><figcaption>Your rules. Removing one doesn't move videos; click <b>Re-sort</b> afterwards.</figcaption></figure>
+<h2 id="b19">19. Backups</h2>
+<p>A backup is a complete copy of your library: every video, folder, rule, note and favorite. Your library exists only on this Mac, so backups are your safety net if the Mac breaks, is lost, or something goes wrong.</p>
+<figure><img loading="lazy" src="img/guide/bw-59.jpg" alt="Settings, Backups"><figcaption>Settings → Backups: when your last backup was, where backups go, and your saved backups with their dates and sizes.</figcaption></figure>
+<h3>How to make a backup</h3>
+<ol class="gsteps"><li><h4>Open Settings</h4>
+<p>Click the gear button at the top of the window, or press <kbd>⌘ ,</kbd>.</p>
+</li><li><h4>Scroll down to Backups</h4>
+<p>It shows when you last backed up and where backups are saved.</p>
+</li><li><h4>Choose where backups go (recommended, once)</h4>
+<p>Click <b>Choose location</b> and pick a folder on a USB stick or external drive, so a copy survives even if this Mac doesn't. Backwatch remembers your choice. Skip this and backups stay in Backwatch's own folder on this Mac.</p>
+</li><li><h4>Click Back up now</h4>
+<p>Backwatch saves the copy and adds it to the list, with its date and number of videos. It keeps your 3 newest backups; if you already have 3, it asks before replacing the oldest.</p>
+</li></ol>
+<div class="note">If your backup drive isn't plugged in, Backwatch tells you and doesn't save anywhere else. Plug it in and try again, or click <b>Use the standard location</b> to go back to Backwatch's own folder. After a Backwatch update, your Mac may ask you to choose the location again.</div>
+<h3>How to restore a backup</h3>
+<p>Restoring puts your library back exactly as it was when that backup was made.</p>
+<ol class="gsteps"><li><h4>Open Settings → Backups</h4>
+<p>Find the backup you want by its date and number of videos.</p>
+</li><li><h4>Click Restore</h4>
+<p>Backwatch asks first: "Go back to [date]? Your library will be replaced by the videos, folders and rules saved in this backup. Anything added since then will be gone. Your preferences, like folder colors, stay as they are."</p>
+</li><li><h4>Click Restore again to confirm</h4>
+<p>Your library goes back to that day, and a message says <b>Library restored</b>. Backwatch then sorts it once, so it matches this version of Backwatch.</p>
+</li><li><h4>Changed your mind? Click Undo</h4>
+<p>in that message. Backwatch saved your library just before restoring, so Undo brings it back.</p>
+</li></ol>
+<div class="note"><b>On a new Mac:</b> install Backwatch, open Settings → Backups → <b>Choose location</b>, pick the folder on your USB stick that holds your backups, and click <b>Restore</b> on the newest one. Then enter your serial again.</div>
+<p><b>Also:</b> the trash-can button deletes a backup (it asks first), and <b>Backup log</b> lists every backup, restore and delete. If Backwatch ever finds your library file damaged, it says so when it opens and offers to <b>restore your latest backup</b>; the damaged file is kept, not deleted.</p>
+<p><b>⚠ Never move, rename, edit or delete Backwatch's files by hand.</b> If you go looking in your Mac's folders, you may find Backwatch's library file (<b>history.db</b>) and its backups (files named like <b>backup-1794244906070.db</b>), inside Backwatch's own folder or the backup folder you chose. Leave them exactly where they are, with exactly those names.</p>
+<ul><li><b>Renaming or moving a backup</b> makes it disappear from Backwatch's list: Backwatch finds backups by their exact names.</li><li><b>Moving, deleting or editing history.db</b>, especially while Backwatch is open, can damage or erase your whole library.</li><li><b>Opening these files in other programs</b> can change them. They aren't meant to be read directly.</li></ul>
+<p>Do everything from <b>Settings → Backups</b>. The only safe thing to do by hand is to <b>copy</b> (not move) a whole backup file to another drive as an extra copy, keeping its name.</p>
+<h2 id="b20">20. Free preview and unlocking</h2>
+<p>The free preview is the full app. It shows your <b>newest 50 videos</b> with real folders and counts, and all of Your Story, so you can see what Backwatch does with your history before you pay. Export and deleting videos are part of the full version.</p>
+<figure><img loading="lazy" src="img/guide/bw-60.jpg" alt="Free preview bar"><figcaption>The bar at the top shows how many videos the free preview is showing, with <b>Unlock for $14.99</b> and <b>Enter serial</b>.</figcaption></figure>
+<ol class="gsteps"><li><h4>Buy a serial</h4>
+<p>Click <b>Unlock for $14.99</b> in the bar at the top (or <b>Buy Backwatch</b> in Settings). It opens the Backwatch page on Gumroad. $14.99, one time, no subscription. Your serial arrives by email and starts with <b>BACKWATCH-</b>. The buy buttons disappear once you've entered it.</p>
+</li><li><h4>Enter it</h4>
+<p>Click <b>Enter serial</b> (top right of the bar, or in Settings), paste it, and click <b>Unlock</b>. It works offline, and Settings shows who it's licensed to. Your serial stays when you update.</p>
+<figure><img loading="lazy" src="img/guide/bw-61.jpg" alt="Enter your serial"></figure>
+</li></ol>
+<h2 id="b21">21. Keyboard shortcuts</h2>
+<div class="tb"><table><tr><th>Keys</th><th>What it does</th></tr><tr><td><kbd>⌘ F</kbd></td><td>Search</td></tr><tr><td><kbd>⌘ I</kbd></td><td>Import</td></tr><tr><td><kbd>⌘ ,</kbd></td><td>Settings</td></tr><tr><td><kbd>⌘ [</kbd></td><td>Back up one folder</td></tr><tr><td><kbd>⌘ A</kbd></td><td>Select all videos</td></tr><tr><td><kbd>Delete</kbd></td><td>Delete selected videos</td></tr><tr><td><kbd>Esc</kbd></td><td>Cancel selecting or clear search</td></tr><tr><td>In Quick sort</td><td><kbd>Enter</kbd> file in the guess · <kbd>1</kbd> – <kbd>9</kbd> pick a folder · <kbd>S</kbd> skip · <kbd>Z</kbd> take back</td></tr></table></div>
+<h2 id="b22">22. If something goes wrong</h2>
+<div class="tb"><table><tr><th>What you see</th><th>What to do</th></tr><tr><td>Your Mac won't open Backwatch after an update</td><td>That's expected: every new version must be unblocked once. Click Done, then System Settings → Privacy &amp; Security → Open Anyway. Your library is safe.</td></tr><tr><td>Backwatch bounces in the Dock but never opens, after you've allowed it</td><td>Rare: macOS sometimes gets stuck checking a newly downloaded app. Quit it if you can, restart your Mac, and open Backwatch again. Your library is safe. The first time a new version opens, give it a minute: it re- sorts your library once.</td></tr><tr><td>"No watch history" after importing</td><td>Google's export sometimes leaves the history file out (you can check archive_browser.html inside the zip). If My Activity was ticked, import the same zip again; otherwise make a new export with My Activity → YouTube included.</td></tr><tr><td>Imported, but almost nothing shows</td><td>Check you chose the file starting "takeout-", and see <a href="#b2">Will it work for me?</a></td></tr><tr><td>An import seems to have added too many (or too few) videos</td><td>Open Settings → Import history to see each import, its files and how many were new. If you use two copies of Backwatch, each keeps its own library. Copy for support and email it if something looks wrong.</td></tr><tr><td>Many videos in Needs review</td><td>Normal at first. File the biggest channels; Backwatch learns from each one.</td></tr><tr><td>A video is in the wrong folder</td><td>Drag it to the right one, and click Always put … here to fix the whole channel.</td></tr><tr><td>"Sorting your library…" at the top</td><td>Backwatch is sorting in the background after a big change. Keep using the app; it disappears when it's done.</td></tr><tr><td>"Backwatch couldn't open your library"</td><td>Click Restore my backup if it's offered. If not, email support. Nothing was deleted.</td></tr><tr><td>Backups can't be saved</td><td>If you chose your own location, plug that drive in, or choose the location again (your Mac may ask after an update).</td></tr></table></div>
+<h2 id="b23">23. Your data on this Mac</h2>
+<div class="tb"><table><tr><td><b>Where it lives</b></td><td>Your library is one file on this Mac, inside Backwatch's own private folder. Nothing is stored anywhere else unless you make a backup. Don't move, rename or delete it (see the warning in Backups).</td></tr><tr><td><b>The Google file</b></td><td>After importing, Backwatch doesn't need the .zip anymore. Keep it as an extra copy somewhere safe, or delete it. Never send it to anyone.</td></tr><tr><td><b>Moving to a new Mac</b></td><td>On the old Mac: Settings → Backups → Choose location, pick a USB stick, then Back up now. On the new Mac: install Backwatch, then Settings → Backups → Choose location, pick the same folder on the USB stick, and click Restore on the backup. Enter your serial again (keep the email it came in).</td></tr><tr><td><b>Removing Backwatch</b></td><td>Drag Backwatch from Applications to the Trash. That removes the app, but not your library, so it's still there if you reinstall. To erase your library too, make sure you don't need it (or have a backup), then delete Backwatch's folder inside your home folder's Library → Containers (in Finder, hold <kbd>⌥ Option</kbd> and choose Go → Library, then open Containers). Finder shows it as Backwatch or as a name ending in youtubeOrganizer. This can't be undone.</td></tr></table></div>
+<h2 id="b24">24. Getting help</h2>
+<p><b>This guide is built into Backwatch:</b> choose <b>Help → Backwatch User Guide</b> in the menu bar, or <b>Settings → Open the user guide</b>. It opens in your Mac's PDF viewer (usually Preview, or your web browser), where you can search it with <kbd>⌘ F</kbd>. The same guide is also a separate file, <b>Backwatch User Guide.pdf</b>, in the download, so you can keep it, print it, or read it before installing.</p>
+<p>Email <b>support.backwatch@gmail.com</b>, or in Backwatch open <b>Settings → About Backwatch → Contact support</b> (also in the <b>Help</b> menu). That opens your email app with your Backwatch version filled in. It never includes your history.</p>
+<figure><img loading="lazy" src="img/guide/bw-62.jpg" alt="About Backwatch"></figure>
+<p>Backwatch™ · Your history stays on this device. Nothing is uploaded. The app only checks for updates. Not affiliated with, endorsed by or sponsored by YouTube or Google. © 2026 Backwatch. All rights reserved.</p>
+</article></div>
+</main>
+<footer>
+<nav class="wrap social" aria-label="Backmarks on other sites">
+  <h2>Find Backmarks here too.</h2>
+  <div class="icons">
+    <a href="https://backmarks.substack.com/p/so-many-bookmarks-and-i-couldnt-find" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg></span>Substack</a>
+    <a href="https://medium.com/@support.backmarks/so-many-bookmarks-and-i-couldnt-find-jack-so-i-built-backmarks-for-windows-70c7819664a5" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"/></svg></span>Medium</a>
+    <a href="https://youtu.be/zOYflX9JTjc" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>YouTube</a>
+    <a href="https://www.facebook.com/reel/1665244554539400" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span>Facebook</a>
+    <a href="https://x.com/backmarks_app/status/2133411534097522826" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></span>X</a>
+    <a href="https://www.tiktok.com/@backmarks_app/video/7720118477297569055" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span>TikTok</a>
+    <a href="https://www.pinterest.com/backmarksapp/_created/" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg></span>Pinterest</a>
+    <a href="https://www.producthunt.com/products/backmarks" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.604 8.4h-3.405V12h3.405c.995 0 1.801-.806 1.801-1.801 0-.993-.805-1.799-1.801-1.799zM12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm1.604 14.4h-3.405V18H7.801V6h5.804c2.319 0 4.2 1.88 4.2 4.199 0 2.321-1.881 4.201-4.201 4.201z"/></svg></span>Product Hunt</a>
+    <a href="https://github.com/Backwatcher/backmarks-windows" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>GitHub</a>
+  </div>
+</nav>
+<div class="wrap foot">
+  <div><b>Private by design</b><p>No account. No cloud. Your bookmarks and history stay on your computer.</p><p class="legal">Pictures show made-up examples. Backwatch is an independent app, not affiliated with, endorsed by or sponsored by YouTube or Google.</p></div>
+  <div class="ln"><b>Questions?</b><a href="faq-backmarks.html">Backmarks FAQ</a><a href="faq-backwatch.html">Backwatch FAQ</a><a href="guide-backmarks.html">Backmarks user guide</a><a href="guide-backwatch.html">Backwatch user guide</a><a href="mailto:support.backmarks@gmail.com">support.backmarks@gmail.com</a><a href="mailto:support.backwatch@gmail.com">support.backwatch@gmail.com</a></div>
+</div></footer>
+<script src="page.js"></script>
+</body>
+</html>

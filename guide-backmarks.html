@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-os="windows">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backmarks user guide</title>
+<meta name="description" content="The complete Backmarks user guide for Windows and Mac, step by step with pictures.">
+<link rel="icon" href="img/icon.png">
+<link rel="canonical" href="https://backwatcher.github.io/guide-backmarks.html">
+<meta property="og:title" content="Backmarks user guide">
+<meta property="og:description" content="The complete Backmarks user guide for Windows and Mac, step by step with pictures.">
+<meta property="og:image" content="https://backwatcher.github.io/img/win-all.png">
+<script>
+(function(){var d=document.documentElement,t=null,o=null;try{t=localStorage.getItem('theme');o=localStorage.getItem('os')}catch(e){}
+d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?'mac':'windows')})();
+</script>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body class="page guide">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a3042"/><stop offset="1" stop-color="#12151d"/></linearGradient>
+<linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5aa0ff"/><stop offset="1" stop-color="#2472ee"/></linearGradient>
+<symbol id="marks" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><path d="M41 30h18v36l-9-8-9 8z" fill="#ffc928"/></symbol>
+<symbol id="watch" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><path d="M49 45v21L32 55.500z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M68 45v21L51 55.500z" fill="#ffc928" stroke="#ffc928" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="reader" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/></symbol>
+<symbol id="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
+</defs></svg>
+<header class="nav">
+  <a class="keep" href="./#backmarks" aria-label="Backmarks"><svg class="logo"><use href="#marks"/></svg><span>Backmarks</span></a>
+  <a class="keep" href="./#backwatch" aria-label="Backwatch"><svg class="logo"><use href="#watch"/></svg><span>Backwatch</span></a>
+  <a href="./#features">Features</a>
+  <a class="mid" href="faq-backmarks.html">FAQ</a>
+  <a class="mid on" href="guide-backmarks.html">User guide</a>
+  <a href="./#prices">Prices</a>
+  <span class="sp"></span>
+  <button class="theme" id="theme" aria-label="Switch between dark and light">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg>
+  </button>
+  <a class="btn y sm" href="./#prices">Try it free</a>
+</header>
+<main class="wrap">
+  <div class="top">
+    <nav class="both" aria-label="Choose the app"><a href="guide-backmarks.html" aria-current=page><svg class="logo"><use href="#marks"/></svg>Backmarks</a><a href="guide-backwatch.html"><svg class="logo"><use href="#watch"/></svg>Backwatch</a></nav>
+    <h1>Backmarks user guide</h1>
+    <p class="lead">Everything Backmarks does, step by step, with pictures.</p>
+    <div class="cta"><a class="btn y" data-for="windows" href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe"><svg><use href="#dl"/></svg>Download free for Windows</a><a class="btn yo" data-for="windows" href="https://backmarks.gumroad.com/l/backmarks-windows">Buy now, $19.95</a><a class="btn y" data-for="mac" href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg"><svg><use href="#dl"/></svg>Download free for Mac</a><a class="btn yo" data-for="mac" href="https://backmarks.gumroad.com/l/backmarks">Buy now, $19.95</a></div>
+    <div class="seg" role="group" aria-label="Show the Windows or Mac version"><button data-os="windows">Windows</button><button data-os="mac">Mac</button></div>
+  </div>
+<div class="cols"><details class="toc book" id="toc" open><summary>Contents</summary><ol data-for="windows"><li><a href="#w1">Before you start: a few words explained</a></li><li><a href="#w2">Installing and opening Backmarks</a></li><li><a href="#w3">Updates</a></li><li><a href="#w4">The Backmarks window</a></li><li><a href="#w5">Bringing in your bookmarks (Import)</a></li><li><a href="#w6">How Backmarks sorts your bookmarks</a></li><li><a href="#w7">Suggestions: the learning sorter</a></li><li><a href="#w8">Folders and topics</a></li><li><a href="#w9">Moving things around, and Undo</a></li><li><a href="#w10">Your own rules</a></li><li><a href="#w11">Finding a bookmark: Search and Quick find</a></li><li><a href="#w12">The pages in the left list</a></li><li><a href="#w13">Bookmark health</a></li><li><a href="#w14">Duplicates (Dupes)</a></li><li><a href="#w15">Dead links and the Dead folder</a></li><li><a href="#w16">History, Searches and Visit often</a></li><li><a href="#w17">Your Story and On This Day</a></li><li><a href="#w18">Favorites, tags, notes and reminders</a></li><li><a href="#w19">Private folders (passwords)</a></li><li><a href="#w20">Offline copies</a></li><li><a href="#w21">Sharing a folder</a></li><li><a href="#w22">Sending your bookmarks back to your browser</a></li><li><a href="#w23">Backups: your safety net</a></li><li><a href="#w24">Settings</a></li><li><a href="#w25">Free preview and the full version</a></li><li><a href="#w26">Privacy</a></li><li><a href="#w27">Keyboard and mouse shortcuts</a></li><li><a href="#w28">Problems and questions</a></li></ol><ol data-for="mac"><li><a href="#m1">Before you start: a few words explained</a></li><li><a href="#m2">Installing and opening Backmarks</a></li><li><a href="#m3">Updates</a></li><li><a href="#m4">The Backmarks window</a></li><li><a href="#m5">Bringing in your bookmarks (Import)</a></li><li><a href="#m6">How Backmarks sorts your bookmarks</a></li><li><a href="#m7">Suggestions: the learning sorter</a></li><li><a href="#m8">Folders and topics</a></li><li><a href="#m9">Moving things around, and Undo</a></li><li><a href="#m10">Your own rules</a></li><li><a href="#m11">Finding a bookmark: Search and Quick find</a></li><li><a href="#m12">The pages in the left list</a></li><li><a href="#m13">Bookmark health</a></li><li><a href="#m14">Duplicates (Dupes)</a></li><li><a href="#m15">Dead links and the Dead folder</a></li><li><a href="#m16">History, Searches and Visit often</a></li><li><a href="#m17">Your Story and On This Day</a></li><li><a href="#m18">Favorites, tags, notes and reminders</a></li><li><a href="#m19">Private folders (passwords)</a></li><li><a href="#m20">Offline copies</a></li><li><a href="#m21">Sharing a folder</a></li><li><a href="#m22">Sending your bookmarks back to your browser</a></li><li><a href="#m23">Backups: your safety net</a></li><li><a href="#m24">Settings</a></li><li><a href="#m25">Free preview and the full version</a></li><li><a href="#m26">Privacy</a></li><li><a href="#m27">Keyboard and mouse shortcuts</a></li><li><a href="#m28">Problems and questions</a></li></ol></details><article class="book"><div data-for="windows"><p class="soft ver">Backmarks for Windows, version 0.32.4. All pictures use made-up bookmarks.</p><div class="redcover">BEFORE YOU IMPORT OR SEND ANYTHING:<br>BACK UP YOUR BROWSER'S BOOKMARKS FIRST!<small>Save a copy from each browser yourself, using the browser's own Export. <a href="#w5">Chapter 5</a> shows exactly where to click.</small></div><h2 id="w1">1. Before you start: a few words explained</h2>
+<p>You don't need to know anything about computers to use Backmarks. These are the only words worth knowing:</p>
+<div class="tb"><table>
+<tr><th>Word</th><th>What it means</th></tr>
+<tr><td><b>Browser</b></td><td>The program you use to visit websites: Google Chrome, Microsoft Edge or Firefox.</td></tr>
+<tr><td><b>Bookmark</b></td><td>A website you saved so you can find it again. Some browsers call them "favorites".</td></tr>
+<tr><td><b>Folder</b></td><td>A box that holds bookmarks, like a folder in a filing cabinet. A folder can hold smaller folders (called <b>subfolders</b>).</td></tr>
+<tr><td><b>Bookmarks bar</b></td><td>The row of bookmarks just under the address bar at the top of your browser.</td></tr>
+<tr><td><b>History</b></td><td>The list of websites you visited, day by day. Your browser keeps it by itself.</td></tr>
+<tr><td><b>Import</b></td><td>Bringing your bookmarks <i>into</i> Backmarks. Importing only copies them: your browser stays exactly as it is.</td></tr>
+<tr><td><b>Sync</b></td><td>When your browser copies your bookmarks to your other devices (phone, other computers) through your Google, Microsoft or Firefox account.</td></tr>
+<tr><td><b>Duplicate (dupe)</b></td><td>A second copy of the same bookmark (same name, same website address).</td></tr>
+<tr><td><b>Right-click</b></td><td>Clicking with the right side of your mouse. On a touchpad, click with two fingers or in its bottom right corner. A small menu opens.</td></tr>
+<tr><td><b>Drag</b></td><td>Press and hold the mouse button on something, move it somewhere else, then let go.</td></tr>
+<tr><td><b>Tick box</b></td><td>The small square at the left of a row. Click it to put a check mark in it.</td></tr>
+<tr><td><b>Ctrl</b></td><td>The <span class="key">Ctrl</span> key, at the bottom left of the keyboard. <span class="key">Ctrl+Z</span> means: hold Ctrl and press Z.</td></tr>
+</table></div>
+<div class="note">Nothing you do in Backmarks can harm your browser. Backmarks only reads your browser, unless you choose <b>Send to browsers</b> yourself (<a href="#w22">chapter 22</a>), and even then it makes a backup first.</div>
+
+<h2 id="w2">2. Installing and opening Backmarks</h2>
+<h3>Install it</h3>
+<ol>
+  <li>Find the file you downloaded, called <b>Backmarks-Windows</b> followed by a version number and <b>Setup</b>. It's usually in your <b>Downloads</b> folder. Double-click it.</li>
+  <li><b>Windows protected your PC?</b> Backmarks is new and not yet known to Windows, so Windows may show a blue box that says "Windows protected your PC", with only a <b>Don't run</b> button. Click the small <b>More info</b> link under the text. The app's name and a <b>Run anyway</b> button appear. Click <b>Run anyway</b> and the installer starts. This happens once.</li>
+  <li>The installer opens. Click <b>Install</b>. No administrator password is needed: Backmarks is installed just for you.</li>
+  <li>At the end, leave <b>Open Backmarks now</b> ticked and click <b>Finish</b>.</li>
+</ol>
+<p>From now on, open Backmarks from the <b>Start</b> menu, like any other program. Backmarks works on Windows 10 and Windows 11 (64-bit).</p>
+<h3>Quick start: the 4 things most people do</h3>
+<ol>
+  <li>Click <b>Import bookmarks</b> (top right), tick your browser, and click <b>Import</b>. Your bookmarks come in and get sorted into folders.</li>
+  <li>Look through the folders on the left. If something is in the wrong folder, drag it to the right one.</li>
+  <li>Open <b>Needs review</b> (bookmarks Backmarks wasn't sure about) and <b>Dupes</b> (extra copies) and tidy them.</li>
+  <li>When you like how it looks, click <b>Send to browsers</b> to put the organized bookmarks back into your browser (full version).</li>
+</ol>
+<img class="shot" loading="lazy" src="img/guide/w-w-all-bookmarks.png" style="width:74%">
+
+<h2 id="w3">3. Updates</h2>
+<p>Backmarks keeps itself up to date. You don't need to download anything by hand.</p>
+<ol>
+  <li>When Backmarks opens, and every 6 hours while it stays open, it asks the Backmarks download page whether there's a newer version. Only the version number is checked. Nothing about your bookmarks is sent.</li>
+  <li>If there is a new version, Backmarks downloads it quietly in the background. You can keep working.</li>
+  <li>When the download is ready, a message appears: <b>"Backmarks will close and open again by itself in 30 seconds."</b> It shows what's new.</li>
+  <li>Click <b>Restart now</b> to do it right away, or simply wait: after 30 seconds Backmarks saves everything, closes, and opens again with the new version.</li>
+  <li>Busy? Click <b>Later</b>. Backmarks asks again the next time it checks.</li>
+</ol>
+<div class="note">Your bookmarks, folders, passwords and settings are never touched by an update. They're kept in Backmarks' own folder, not inside the app.<br>
+Backmarks never restarts while it's in the middle of importing, sending or scanning. It waits until that's finished.</div>
+<ul>
+  <li><b>No internet?</b> Nothing happens and nothing shows. Backmarks tries again later.</li>
+  <li><b>Want to check right now?</b> Click the gear (Settings) and then <b>Check now</b>. Backmarks shows that it's checking, then tells you: you have the newest version, a newer one is downloading, or it couldn't check because there's no internet.</li>
+  <li><b>Don't want updates?</b> In Settings, untick <b>Check for updates automatically</b>.</li>
+</ul>
+
+<h2 id="w4">4. The Backmarks window</h2>
+<p>Here is what you see, from top to bottom:</p>
+<div class="tb"><table>
+<tr><th>Part</th><th>What it does</th></tr>
+<tr><td>Bar at the very top (free preview only)</td><td>Shows <b>Buy now · $19.95</b> and <b>Enter serial</b>. It goes away once you've unlocked the full version.</td></tr>
+<tr><td>Search box</td><td>Type any word to find a bookmark or a website you visited (<a href="#w11">chapter 11</a>).</td></tr>
+<tr><td>Curved arrow (Undo)</td><td>Takes back the last thing you did. You can also press <span class="key">Ctrl+Z</span>.</td></tr>
+<tr><td>Bookmark with a + (Add bookmark)</td><td>Add a bookmark by hand: paste a website address, give it a name if you like.</td></tr>
+<tr><td>? (Help)</td><td>A short help box, with a button that opens this guide.</td></tr>
+<tr><td>Gear (Settings)</td><td>Appearance, updates, backups, your serial and more (<a href="#w24">chapter 24</a>).</td></tr>
+<tr><td>Import bookmarks</td><td>Brings in your bookmarks and history (<a href="#w5">chapter 5</a>). It pulses while it's working.</td></tr>
+<tr><td>Send to browsers</td><td>Puts your organized bookmarks back into your browser (<a href="#w22">chapter 22</a>).</td></tr>
+<tr><td>Line under the toolbar</td><td>How many bookmarks you have, how many are hidden in private (locked) folders, and how many duplicates.</td></tr>
+<tr><td>Big orange number</td><td>At the top of All bookmarks: how many duplicates you have. Click <b>Review dupes</b> to see them.</td></tr>
+<tr><td>Two folders beside it</td><td>Made from your oldest bookmarks, so you can take a trip down memory lane. Click one to open it.</td></tr>
+<tr><td>Left list</td><td>All the pages and folders. Click one to open it on the right.</td></tr>
+<tr><td>Bottom right</td><td>Counts for what you're looking at (bookmarks, websites, visits).</td></tr>
+<tr><td>Colored lights</td><td><b>Green</b>: new today. <b>Yellow</b>: needs a look (Needs review, a reminder is due). <b>Red</b>: links that no longer work.</td></tr>
+<tr><td>Blue message bar (bottom)</td><td>Tells you what just happened, often with an <b>Undo</b> button. It disappears after 6 seconds.</td></tr>
+</table></div>
+
+<h2 id="w5">5. Bringing in your bookmarks (Import)</h2>
+<div class="redbox">
+<p class="big">STOP: BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p>
+<p>Before you import into Backmarks or send anything back, save a copy of each browser's bookmarks <b>yourself</b>, using the browser's own <b>Export</b>. Backmarks also makes its own backups, but this copy is yours, made by the browser, and every browser can read it back. Keep it somewhere safe, for example on a USB stick.</p>
+<p class="mid">Chrome (also Brave, Opera, Vivaldi, Arc)</p>
+<ol><li>In Chrome press <span class="key">Ctrl+Shift+O</span>. The bookmarks page opens.</li><li>Click the three dots <b>⋮</b> at the top right <b>of the page</b> (not Chrome's own ⋮ above it).</li><li>Click <b>Export bookmarks</b>.</li><li>A save window opens. Choose a place, for example your Desktop, and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Bookmarks page, top right</div><span>Search bookmarks</span><span class="click">⋮  (click here)</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Sort by name</span><span>Add new bookmark</span><span>Add new folder</span><span>Import bookmarks</span><span class="click">Export bookmarks</span></div><div class="arrow">→</div><div class="mw"><div class="t">Save window</div><span>File name: bookmarks_12_10_26.html</span><span>Folder: Desktop</span><span class="click">Save</span></div></div>
+<p class="mid">Firefox</p>
+<ol><li>Press <span class="key">Ctrl+Shift+O</span>. The Library window opens.</li><li>Click <b>Import and Backup</b> (the arrows button at the top).</li><li>Click <b>Export Bookmarks to HTML…</b>, choose a place and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Library window, top</div><span>Organize</span><span class="click">Import and Backup ⇅</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Backup…</span><span>Restore ›</span><span>Import Bookmarks from HTML…</span><span class="click">Export Bookmarks to HTML…</span></div></div>
+<p class="mid">Edge</p>
+<ol><li>Press <span class="key">Ctrl+Shift+O</span>. Favorites opens.</li><li>Click the three dots <b>⋯</b> at the top right of the Favorites page.</li><li>Click <b>Export favorites</b>, choose a place and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Favorites page, top right</div><span>Search favorites</span><span class="click">⋯  (click here)</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Import favorites</span><span class="click">Export favorites</span></div></div>
+<p class="mid">WAIT UNTIL THE FILE IS FINISHED</p>
+<p>With thousands of bookmarks, the file is <b>not</b> written in an instant. It can take a minute or more. Open the folder where you saved it, in File Explorer, click <b>View › Details</b>, and watch the <b>Size</b> column. While the size keeps changing, the file is still being written. Only when the size stays the same for about 10 seconds is the backup finished. Don't move, open or close anything before that.</p>
+<p class="small" style="font-size:9pt;color:#555">The menus above are drawn pictures, as of December 2026 (Chrome on Windows). Browsers move their menus now and then; look for the word "Export".</p>
+</div>
+
+<p>The first time you open Backmarks it's empty and shows a Welcome page. Importing <b>copies</b> your bookmarks and your browsing history into Backmarks. Your browser is not changed in any way.</p>
+<h3>Step by step</h3>
+<ol>
+  <li>Click <b>Import bookmarks</b> at the top right.</li>
+  <li>A list of the browsers on your computer appears. Nothing is ticked yet. Tick the ones you want, for example <b>Chrome</b>.<br>On Windows, Backmarks has been tested with Chrome. Edge, Firefox, Brave, Opera and Vivaldi also appear if you have them, but they haven't been fully tested on Windows yet.</li>
+  <li>Click <b>Import</b>.</li>
+  <li>If your browser has several people (profiles), for example "Work" and "Home", Backmarks asks which ones to bring in. Tick them and continue.</li>
+  <li><b>Merge or keep separate?</b> Backmarks asks this for each browser:
+    <ul>
+      <li><b>Merge</b> (most people): the bookmarks join your one big library. If the same bookmark is in two browsers, you keep one, and the extra copy goes to Dupes.</li>
+      <li><b>Keep separate</b>: that browser gets its own folder at the top of the left list, for example "Edge".</li>
+    </ul>
+  </li>
+  <li><b>Import fresh or only new?</b> You only see this if you imported that browser before:
+    <ul>
+      <li><b>Only new</b>: brings in just the bookmarks you added to the browser since last time.</li>
+      <li><b>Import fresh</b>: also brings back bookmarks you deleted in Backmarks.</li>
+    </ul>
+    Either way, everything you already organized in Backmarks stays where you put it.</li>
+  <li>When it's done, the <b>Import finished</b> box tells you, for each browser, how many bookmarks it has, how many came in, and how many were already there.</li>
+</ol>
+<img class="shot" loading="lazy" src="img/guide/w-w-import-picker.png" style="width:74%">
+<div class="note">Before every import, Backmarks makes a backup (<a href="#w23">chapter 23</a>), so you can always go back.<br>
+Your history is kept forever in Backmarks. (Chrome itself throws away history older than about 90 days.)</div>
+<h3>Import from a file</h3>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Before this step, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of <a href="#w5">chapter 5</a></b>.</p></div>
+
+<p>Did you save your bookmarks in a file, or use a service like Pocket, Raindrop or Pinboard? Click <b>Import bookmarks</b>, then <b>Import from a file…</b>, and choose the file. It can be a bookmarks file you exported from a browser, even years ago, or one you made with <b>Export bookmarks…</b> (<a href="#w23">chapter 23</a>). Backmarks reads bookmark files from every browser (HTML), Pocket (CSV or HTML), Raindrop (CSV or HTML) and Pinboard (JSON or HTML). Dates, tags and notes in the file are kept. Your folders in the file stay as they were, inside one folder named after where it came from, for example "Pocket", or "Imported" for a browser's file. Bookmarks you already have (same name and same link) aren't added twice.</p>
+<h3>The date on each bookmark</h3>
+<ul>
+  <li>The date you see is the day you first saved the bookmark. Moving it, sorting it or sending it back never changes that date.</li>
+  <li>Chrome, Edge and Firefox remember that date themselves.</li>
+  <li>If no date exists anywhere, it shows <b>Unknown</b>. Backmarks never invents a date and never uses today's date instead.</li>
+</ul>
+
+<h2 id="w6">6. How Backmarks sorts your bookmarks</h2>
+<p><b>Your own folders stay yours.</b> If you made a folder in your browser, say "Recipes", it comes in exactly as it is, with everything inside it. Backmarks doesn't move things out of your folders, except when you give it a rule yourself (<a href="#w10">chapter 10</a>).</p>
+<p><b>Loose bookmarks</b> (ones not in any folder) are put into <b>topics</b>. Backmarks tries these, one after another:</p>
+<ol>
+  <li><b>Your rules</b>, for example "always put this website in Garden".</li>
+  <li><b>About 400 well-known websites.</b> For example, a shopping website goes to Online Shopping, a bank's website to Banking &amp; Money.</li>
+  <li><b>What the address says.</b> Government websites, schools, patient portals, maps. A Google search is judged by what you searched for.</li>
+  <li><b>Words</b> in the bookmark's name and address.</li>
+  <li><b>The learning sorter</b> (<a href="#w7">chapter 7</a>), only when it's very sure.</li>
+  <li>Anything still unclear waits in <b>Needs review</b> for you to decide.</li>
+</ol>
+<h3>The topics</h3>
+<p>AI &amp; Online Business, Banking &amp; Money (private, locked), Cars, Education &amp; Learning, Email &amp; Accounts, Entertainment, Food &amp; Recipes, Government &amp; Services, Health &amp; Medical, Home &amp; DIY, Insurance, Jobs &amp; Work, News &amp; Weather, Online Shopping, Photos &amp; Design, Restricted (adult websites, private, locked), Social Media, Software Licenses &amp; Purchases, Tech &amp; Software, Travel &amp; Maps.</p>
+<p>A topic only appears when something is in it. You can also make your own topics (<a href="#w8">chapter 8</a>).</p>
+<h3>Re-scan: sort again</h3>
+<ol>
+  <li>Click <b>Needs review</b> in the left list.</li>
+  <li>Click the blue <b>Re-scan</b> button at the top left.</li>
+  <li>Backmarks looks through everything again. It only moves bookmarks in Needs review, bookmarks it put in the wrong place earlier, and bookmarks that match your rules.</li>
+  <li>A box shows what was taken from which folder and put where.</li>
+</ol>
+<p>Changed your mind? Press <span class="key">Ctrl+Z</span> and everything goes back.</p>
+<div class="note"><b>Your moves are respected.</b> Any bookmark you move by hand is remembered. Re-scan, Import and rules will never move it again.</div>
+<img class="shot" loading="lazy" src="img/guide/w-w-rescan-finished.png">
+
+<h2 id="w7">7. Suggestions: the learning sorter</h2>
+<p>Backmarks has a small learning helper (a simple kind of AI). It watches how <i>you</i> sort: which websites and which words end up in which of your folders. Then it suggests where other bookmarks should go. It runs entirely on your computer and never sends anything anywhere.</p>
+<ol>
+  <li>Click <b>Suggestions</b> in the left list.</li>
+  <li>Click <b>Find suggestions</b>.</li>
+  <li>Each row shows a bookmark, where it is now, the folder it suggests, and how sure it is (for example 94%).</li>
+  <li>Click <b>Accept</b> to move it, or <b>Skip</b> to leave it where it is.</li>
+  <li>Many good suggestions? Click <b>Accept the sure ones (90%+)</b> to accept all the confident ones at once.</li>
+</ol>
+<ul>
+  <li>It looks at bookmarks in Needs review and in "catch-all" folders such as "Unsorted".</li>
+  <li>A folder named after a website (for example "Wikipedia") only ever gets that website's bookmarks.</li>
+  <li>It never moves anything into or out of a private (locked) folder.</li>
+  <li>Every Accept teaches it a little more.</li>
+</ul>
+<div class="note">How good is it? In our tests, when it says 90% or more, it picks the right folder about 9 times out of 10. That's why it asks you first.</div>
+<img class="shot" loading="lazy" src="img/guide/w-w-suggestions.png">
+
+<h2 id="w8">8. Folders and topics</h2>
+<p>All folders are in one list on the left, under <b>Topics</b>, from A to Z: Backmarks' topics and your own folders together. The Bookmarks bar is always at the top.</p>
+<ul>
+  <li><b>Open a folder:</b> click it. To go back, click the blue <b>Back</b> button at the top left.</li>
+  <li><b>See its smaller folders:</b> click the small arrow beside a folder's name.</li>
+  <li><b>Folders or List?</b> At the top right of a folder page there's a switch:
+    <ul><li><b>Folders</b> shows a square tile for each smaller folder, and for each website that has 2 or more bookmarks in it. The bookmarks that aren't in a smaller folder are listed below the tiles.</li>
+    <li><b>List</b> shows every bookmark in the folder, in one long list.</li></ul></li>
+  <li><b>Make a new folder:</b> click the small folder icon with a + next to the word <b>Topics</b>, type a name, and press Enter. It appears in its A-to-Z place and opens.</li>
+  <li><b>Put the list in your own order:</b> drag a folder above another one.</li>
+</ul>
+<img class="shot" loading="lazy" src="img/guide/w-w-topic-tiles.png">
+
+<h2 id="w9">9. Moving things around, and Undo</h2>
+<h3>Move one bookmark</h3>
+<p>Drag it onto a folder in the left list, or onto a folder tile. The folder lights up when you're over it. Let go.</p>
+<h3>Move many bookmarks at once</h3>
+<ol>
+  <li>Click the tick box at the left of each bookmark you want. To tick every bookmark on the page, click the tick box in the heading at the top of the list.</li>
+  <li>Drag any one of the ticked bookmarks onto a folder. They all go together.</li>
+</ol>
+<p>The blue bar tells you exactly what happened, for example "12 moved to Recipes (3 were already there)".</p>
+<p>After you move bookmarks from one website, the blue bar offers <b>Always put (website) here</b>. Click it, and from now on every bookmark from that website goes to that folder.</p>
+<h3>Move a folder</h3>
+<ul>
+  <li>Drag a folder <b>onto</b> another folder: it goes inside it.</li>
+  <li>Drag it onto the <b>top edge</b> of a folder (a blue line appears): it goes just above it.</li>
+  <li>Drag it onto the word <b>Topics</b>: it becomes a main folder.</li>
+</ul>
+<h3>The right-click menu</h3>
+<div class="tb"><table>
+<tr><th>Right-click a bookmark to…</th><th>Right-click a folder to…</th></tr>
+<tr><td>Open it in your browser<br>Add to / Remove from Favorites<br>Save a copy offline<br>Check if this link works<br>Remind me… / Done<br>Tags and note…<br>Rename…<br>Delete</td>
+<td>Make a new folder inside it<br>Rename… / Delete…<br>Share as… (web page, PDF, spreadsheet)<br>Save copies of all offline<br>Check links in this folder<br>Lock now / Change password… / Remove lock…</td></tr>
+</table></div>
+<img class="shot" loading="lazy" src="img/guide/w-w-bookmark-menu.png">
+<h3>Undo</h3>
+<p>Made a mistake? Click the curved arrow at the top, or press <span class="key">Ctrl+Z</span>. You can go back up to 50 steps: moves, deletes, renames, new folders, locks, Re-scan and more.</p>
+
+<h2 id="w10">10. Your own rules</h2>
+<div class="tb"><table>
+<tr><th>Rule</th><th>What it does</th><th>How to make it</th></tr>
+<tr><td>Always put this website here</td><td>Every bookmark from that website goes to that folder, now and in future imports.</td><td>Move a few bookmarks from one website into a folder. In the blue bar, click <b>Always put (website) here</b>. Example: gardenexample.com always goes to "Garden Club".</td></tr>
+<tr><td>Your hand moves</td><td>A bookmark you moved yourself is never moved again.</td><td>Nothing to do. It's automatic.</td></tr>
+<tr><td>Folders named after a website</td><td>A folder like "Wikipedia" keeps only Wikipedia bookmarks. Others are sorted elsewhere.</td><td>Automatic.</td></tr>
+<tr><td>Adult websites</td><td>Go to the private, locked Restricted folder.</td><td>Automatic.</td></tr>
+</table></div>
+<p>Your rules always win over Backmarks' own sorting.</p>
+
+<h2 id="w11">11. Finding a bookmark: Search and Quick find</h2>
+<h3>Search</h3>
+<ol>
+  <li>Click the search box at the top.</li>
+  <li>Type any word you remember: part of the name, the website, a tag or a note. Several words in any order work too, for example <i>pie apple</i>.</li>
+  <li>Bookmarks show first, then the websites you visited (history).</li>
+  <li>Click a result to open it in your browser. You can also tick results and drag them to a folder, or delete them.</li>
+</ol>
+<p>To clear the search, click the small x at the right of the search box.</p>
+<h3>Quick find, from any app</h3>
+<p>Working in another app and need a bookmark fast? Press <span class="key">Ctrl+Shift+B</span>. A small search window pops up. Type a few letters, use the up and down arrow keys to choose, press <span class="key">Enter</span> to open it. <span class="key">Esc</span> closes it. Inside Backmarks you can also press <span class="key">Ctrl+K</span>.</p>
+<img class="shot" loading="lazy" src="img/guide/w-w-quick-find.png">
+<div class="note">Bookmarks in a private (locked) folder never show up in search while that folder is locked.</div>
+
+<h2 id="w12">12. The pages in the left list</h2>
+<div class="tb"><table>
+<tr><th>Page</th><th>What you find there</th></tr>
+<tr><td>All bookmarks</td><td>Every bookmark, newest first. Click the <b>Added</b> heading to see the oldest first. (Duplicates, dead links and private folders aren't shown here.)</td></tr>
+<tr><td>Your Story</td><td>Fun charts about your bookmarks and browsing (<a href="#w17">chapter 17</a>).</td></tr>
+<tr><td>Bookmark health</td><td>A score for your collection and what to fix (<a href="#w13">chapter 13</a>).</td></tr>
+<tr><td>Suggestions</td><td>The learning sorter (<a href="#w7">chapter 7</a>).</td></tr>
+<tr><td>On This Day</td><td>Bookmarks you saved on today's date in earlier years.</td></tr>
+<tr><td>Reminders</td><td>Bookmarks you asked to be reminded about. A yellow light means one is due.</td></tr>
+<tr><td>Favorites</td><td>The bookmarks you marked as favorites.</td></tr>
+<tr><td>Needs review</td><td>Bookmarks Backmarks couldn't sort yet. Has the Re-scan button.</td></tr>
+<tr><td>Dead folder</td><td>Links whose websites are gone (<a href="#w15">chapter 15</a>).</td></tr>
+<tr><td>History</td><td>Every website you visited, day by day (<a href="#w16">chapter 16</a>).</td></tr>
+<tr><td>Searches</td><td>What you searched for on Google, Bing or DuckDuckGo, most searched first.</td></tr>
+<tr><td>Visit often</td><td>Websites you visit a lot but never bookmarked, with an <b>Add bookmark</b> button.</td></tr>
+<tr><td>Not visited in 1 year</td><td>Old bookmarks you haven't opened in a year. (It needs a full year of history first.)</td></tr>
+<tr><td>Dupes</td><td>Extra copies (<a href="#w14">chapter 14</a>).</td></tr>
+<tr><td>Tags</td><td>One row for each tag you've used.</td></tr>
+</table></div>
+
+<h2 id="w13">13. Bookmark health</h2>
+<p>One score for your whole collection: how many bookmarks have nothing to fix. Each problem has its own button: <b>Re-scan</b> for Needs review, <b>Review dupes</b>, <b>See dead links</b>, and <b>Review</b> for bookmarks you haven't opened in a year.</p>
+<img class="shot" loading="lazy" src="img/guide/w-w-health.png">
+
+<h2 id="w14">14. Duplicates (Dupes)</h2>
+<p>A duplicate is a second copy of the same bookmark: same name and same website address. Many people have thousands without knowing it.</p>
+<h3>What Backmarks does with them</h3>
+<p>One copy stays in its folder. The extra copies go to <b>Dupes</b>, sorted into one folder per website.</p>
+<p><i>Example:</i> you saved a spaghetti recipe from allrecipes.com twice in Cooking › Recipes. One copy stays in Cooking › Recipes. The other goes to Dupes › allrecipes.</p>
+<p><b>Which copy stays?</b> The one in a folder you made, or on the Bookmarks bar. If there are several, the newest one stays.</p>
+<h3>What you can do</h3>
+<ul>
+  <li><b>Delete them:</b> open Dupes, tick the ones you don't need (or tick the heading box for all), and press <b>Delete</b>. Undo brings them back.</li>
+  <li><b>Keep one after all:</b> drag it into any folder. It becomes a normal bookmark again.</li>
+  <li><b>Re-check:</b> looks for duplicates again from scratch and tells you what changed.</li>
+  <li><b>Don't want duplicates at all?</b> Settings › untick <b>Import duplicates</b>. Future imports then leave them out.</li>
+</ul>
+<p>Duplicates are never sent back to your browser.</p>
+<img class="shot" loading="lazy" src="img/guide/w-w-dupes.png">
+
+<h2 id="w15">15. Dead links and the Dead folder</h2>
+<p>Over the years, websites close and pages disappear. Backmarks can find those "dead" links for you.</p>
+<h3>Check all your links</h3>
+<ol>
+  <li>Click <b>Dead folder</b> in the left list.</li>
+  <li>Click <b>Check links</b>. Backmarks asks first, because it has to visit each website once (this needs internet).</li>
+  <li>It counts as it goes. You can click <b>Stop</b> at any time and keep what was found.</li>
+</ol>
+<p>A link is called dead only when the website is gone or the page says "not found". Slow websites count as working, so a good link is never thrown out by mistake. For your privacy, banking, health, email and license websites, and anything in a private folder, are never checked by this button.</p>
+<h3>Check just a few</h3>
+<ul>
+  <li><b>One link:</b> right-click it › <b>Check if this link works</b>. The answer shows at the bottom: works, dead, or couldn't tell.</li>
+  <li><b>Several:</b> tick them, right-click one › <b>Check if these links work</b>.</li>
+  <li><b>A whole folder:</b> right-click it in the left list › <b>Check links in this folder</b>.</li>
+</ul>
+<h3>Clean up</h3>
+<p>Dead links move to the <b>Dead folder</b> (right under Needs review). Open it, tick the box at the top to select them all, and press <b>Delete</b>. Undo brings them back. Dead links are never sent back to your browser.</p>
+
+<h2 id="w16">16. History, Searches and Visit often</h2>
+<ul>
+  <li><b>History</b> shows every website you visited, day by day, from all your browsers. Each visit has a small label saying which browser. Click the browser buttons at the top to see just one browser.</li>
+  <li><b>Newest first / Oldest first</b> switches the order.</li>
+  <li><b>Folders | List:</b> Folders shows one tile per website with the number of visits. Click a tile to see that website's visits.</li>
+  <li><b>Click a visit</b> to open that page again.</li>
+  <li><b>Delete visits from Backmarks:</b> tick the visits (or the box next to a day to tick the whole day) and click <b>Delete from Backmarks</b>. Your browser's own history isn't touched, and deleted visits don't come back with the next import. Undo works.</li>
+  <li><b>Searches</b> shows what you searched for, most searched first. Click one to find related bookmarks.</li>
+  <li><b>Visit often</b> lists websites you go to a lot but never bookmarked. Click <b>Add bookmark</b> to save one.</li>
+</ul>
+<img class="shot" loading="lazy" src="img/guide/w-w-history.png">
+<img class="shot" loading="lazy" src="img/guide/w-w-searches.png">
+
+<h2 id="w17">17. Your Story and On This Day</h2>
+<p><b>Your Story</b> is a page of charts about you: how many bookmarks and websites you have, the websites you visit most, what you looked at this time last year, your favorite topics, what you search for, the hour and day you browse most, how many bookmarks you added each year, and your very first bookmarks. Click a website to find it in Backmarks. Click a search to open it in your browser.</p>
+<p><b>Go back in time.</b> At the top, choose <b>All time</b>, <b>1</b>, <b>5</b>, <b>10</b>, <b>20</b> or <b>30 years</b>. Click <b>Year…</b> for any full year, <b>Month…</b> for any month, <b>Pick a date…</b> for one day, or <b>Pick dates…</b> for any start and end date, up to 30 years back. The charts change to what you picked. Browsers only keep recent history (Chrome keeps about 90 days), so older dates show your bookmarks only, including the searches you bookmarked. Backmarks keeps the history you import, so this fills in over time.</p>
+<p><b>On This Day</b> shows the bookmarks you saved on today's date in earlier years.</p>
+<img class="shot" loading="lazy" src="img/guide/w-w-your-story.png">
+
+<h2 id="w18">18. Favorites, tags, notes and reminders</h2>
+<ul>
+  <li><b>Favorites:</b> right-click a bookmark › <b>Add to Favorites</b>. A Favorites page appears in the left list.</li>
+  <li><b>Tags:</b> a tag is a label you choose, like "birthday" or "taxes". Right-click a bookmark › <b>Tags and note…</b>. Type tags separated by commas, for example <i>birthday, picnic</i>. Tick several bookmarks first to tag them all at once. Your tags appear in the left list, and search finds them.</li>
+  <li><b>Notes:</b> in the same box, write anything you want to remember about the bookmark. Search finds notes too.</li>
+  <li><b>Reminders:</b> right-click › <b>Remind me…</b> and pick tomorrow, in 3 days, next week, next month, or a date. The Reminders page lists them and shows a yellow light when one is due. Right-click › <b>Done</b> when you've dealt with it.</li>
+</ul>
+<img class="shot" loading="lazy" src="img/guide/w-w-reminders.png">
+
+<h2 id="w19">19. Private folders (passwords)</h2>
+<p>You can put a password on any folder, so its bookmarks stay hidden from anyone using your computer.</p>
+<ol>
+  <li>Right-click a folder › <b>Lock now</b>.</li>
+  <li>The first time, Backmarks asks you to choose a password. Type it twice.</li>
+</ol>
+<ul>
+  <li><b>Banking &amp; Money</b> and <b>Restricted</b> are locked from the start. The first time you open one, you choose its password.</li>
+  <li><b>To open a locked folder:</b> click it and type its password, or click <b>Use Windows Hello (face, fingerprint or PIN)</b>.</li>
+  <li><b>While a folder is locked</b>, its bookmarks don't show anywhere: not in All bookmarks, search, Quick find, History, Dupes, Your Story or the counts.</li>
+  <li><b>Once you open it</b>, it stays open until you right-click › <b>Lock now</b> or quit Backmarks.</li>
+  <li>Right-click › <b>Change password…</b> or <b>Remove lock…</b> (it asks for the current password first).</li>
+  <li>A lock follows its folder when you rename or move it.</li>
+</ul>
+<div class="warn"><b>Write your passwords down somewhere safe.</b> Backmarks only keeps a scrambled version, so it can't tell you a forgotten password. If you forget one, use <b>Use Windows Hello (face, fingerprint or PIN)</b> instead.<br>
+Locks only work inside Backmarks. When you send bookmarks to a browser, locked folders arrive there as normal folders.</div>
+<img class="shot" loading="lazy" src="img/guide/w-w-locked-folder.png">
+
+<h2 id="w20">20. Offline copies</h2>
+<p>Afraid a website might disappear? Right-click a bookmark (or several ticked ones, or a whole folder) › <b>Save a copy offline</b>. Backmarks saves the page's text on your computer. Saved bookmarks show a 💾. Right-click › <b>Open saved copy</b> to read it, even without internet, or <b>Delete saved copy</b>. Pictures aren't saved, so copies stay small.</p>
+
+<h2 id="w21">21. Sharing a folder</h2>
+<p>Want to give someone your list of recipes or travel links? Right-click the folder › <b>Share as…</b> and choose:</p>
+<ul>
+  <li><b>Web page</b>: opens in any browser.</li>
+  <li><b>PDF</b>: to print or email, with clickable links.</li>
+  <li><b>Spreadsheet</b>: opens in Excel or Google Sheets.</li>
+</ul>
+<p>The file is saved in your <b>Downloads</b> folder, and a File Explorer window shows it. Nothing is uploaded anywhere. You decide who gets it.</p>
+<img class="shot" loading="lazy" src="img/guide/w-w-share.png">
+
+<h2 id="w22">22. Sending your bookmarks back to your browser</h2>
+<div class="redbox">
+<p class="big">STOP: BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p>
+<p>Before you import into Backmarks or send anything back, save a copy of each browser's bookmarks <b>yourself</b>, using the browser's own <b>Export</b>. Backmarks also makes its own backups, but this copy is yours, made by the browser, and every browser can read it back. Keep it somewhere safe, for example on a USB stick.</p>
+<p class="mid">Chrome (also Brave, Opera, Vivaldi, Arc)</p>
+<ol><li>In Chrome press <span class="key">Ctrl+Shift+O</span>. The bookmarks page opens.</li><li>Click the three dots <b>⋮</b> at the top right <b>of the page</b> (not Chrome's own ⋮ above it).</li><li>Click <b>Export bookmarks</b>.</li><li>A save window opens. Choose a place, for example your Desktop, and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Bookmarks page, top right</div><span>Search bookmarks</span><span class="click">⋮  (click here)</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Sort by name</span><span>Add new bookmark</span><span>Add new folder</span><span>Import bookmarks</span><span class="click">Export bookmarks</span></div><div class="arrow">→</div><div class="mw"><div class="t">Save window</div><span>File name: bookmarks_12_10_26.html</span><span>Folder: Desktop</span><span class="click">Save</span></div></div>
+<p class="mid">Firefox</p>
+<ol><li>Press <span class="key">Ctrl+Shift+O</span>. The Library window opens.</li><li>Click <b>Import and Backup</b> (the arrows button at the top).</li><li>Click <b>Export Bookmarks to HTML…</b>, choose a place and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Library window, top</div><span>Organize</span><span class="click">Import and Backup ⇅</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Backup…</span><span>Restore ›</span><span>Import Bookmarks from HTML…</span><span class="click">Export Bookmarks to HTML…</span></div></div>
+<p class="mid">Edge</p>
+<ol><li>Press <span class="key">Ctrl+Shift+O</span>. Favorites opens.</li><li>Click the three dots <b>⋯</b> at the top right of the Favorites page.</li><li>Click <b>Export favorites</b>, choose a place and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Favorites page, top right</div><span>Search favorites</span><span class="click">⋯  (click here)</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Import favorites</span><span class="click">Export favorites</span></div></div>
+<p class="mid">WAIT UNTIL THE FILE IS FINISHED</p>
+<p>With thousands of bookmarks, the file is <b>not</b> written in an instant. It can take a minute or more. Open the folder where you saved it, in File Explorer, click <b>View › Details</b>, and watch the <b>Size</b> column. While the size keeps changing, the file is still being written. Only when the size stays the same for about 10 seconds is the backup finished. Don't move, open or close anything before that.</p>
+<p class="small" style="font-size:9pt;color:#555">The menus above are drawn pictures, as of December 2026 (Chrome on Windows). Browsers move their menus now and then; look for the word "Export".</p>
+</div>
+
+<p>Once your bookmarks are organized the way you like, you can put them back into your browser. Your folders, smaller folders and the original dates all go along. Duplicates and dead links are left out. This needs the full version.</p>
+<h3>Step 1: choose the browser</h3>
+<ol>
+  <li>Click <b>Send to browsers</b> at the top right.</li>
+  <li>Tick the browser (or several) and click <b>Next</b>.</li>
+  <li><b>Merge or keep separate?</b> <b>Merge</b> sends your whole collection. <b>Keep separate</b> sends only the bookmarks that came from that browser.<br>If the browser has bookmarks Backmarks doesn't have yet, a warning tells you. Click Cancel and import that browser first, so nothing gets lost.<br>When Merge is the only choice and nothing would be left out, Backmarks skips this question.</li>
+</ol>
+<img class="shot" loading="lazy" src="img/guide/w-w-send-picker.png">
+<h3>Step 2: choose how they go back</h3>
+<p>Backmarks asks: <b>"How should your bookmarks go back into (browser)?"</b> Whatever you choose, it backs up the browser's bookmarks first.</p>
+<div class="tb"><table>
+<tr><th>Choice</th><th>What happens</th><th>Good for</th></tr>
+<tr><td><b>Put them in a Backmarks folder</b> (chosen for you)</td><td>Your organized bookmarks arrive in <b>one new folder called "Backmarks"</b>. Everything already in your browser stays exactly as it is.</td><td>Trying it out safely. Nothing is deleted.</td></tr>
+<tr><td><b>Add only what's missing</b></td><td>Only bookmarks your browser doesn't have yet are added, into a "Backmarks" folder. Nothing in the browser is changed or removed.</td><td>Topping up a browser you already keep tidy.</td></tr>
+<tr><td><b>Replace everything</b> (cleanest)</td><td>Your browser ends up with exactly what you organized in Backmarks, nothing else.</td><td>A clean start, the same everywhere.</td></tr>
+</table></div>
+<h3>For "Backmarks folder" and "Add only what's missing"</h3>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Before this step, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of this chapter</b>.</p></div>
+
+<p>Backmarks makes a file in your <b>Downloads</b> folder called "Backmarks for (browser)" and checks every name, website address and date in it. Then you import that file into your browser. The window shows the exact steps for your browser. In Chrome:</p>
+<ol>
+  <li>In Chrome, press <span class="key">Ctrl+Shift+O</span>. The Bookmark Manager opens.</li>
+  <li>Click the three dots <b>⋮</b> at the top right <b>of the page</b> (not Chrome’s own one above it).</li>
+  <li>Click <b>Import bookmarks</b> and choose the "Backmarks for Chrome" file.</li>
+</ol>
+<p>Your bookmarks arrive in the "Backmarks" folder. You can drag that folder anywhere you like.</p>
+<h3>For "Replace everything" in Chrome</h3>
+<p>Backmarks closes all Chrome windows and opens Chrome again, so save anything you're typing in Chrome first. Your bookmarks arrive in a folder called "Imported" on the bookmarks bar, with their original dates.</p>
+<p><b>If Chrome isn't signed in to a Google account,</b> Backmarks does all of it: backup, old bookmarks out, organized bookmarks in.</p>
+<p><b>If Chrome is signed in to a Google account,</b> you help with two steps, so Google knows it's a real delete and doesn't bring the old bookmarks back:</p>
+<ol>
+  <li>Backmarks makes the backup and opens Chrome. Press <span class="key">Ctrl+Shift+O</span> and <b>delete Chrome's bookmarks</b>: click one in the list, press <span class="key">Ctrl+A</span>, then <span class="key">Delete</span>. Do the same for "Other bookmarks".</li>
+  <li>In Backmarks, click <b>I've deleted them</b>. (Sometimes Backmarks sees it by itself and goes on.) It closes Chrome, puts your organized bookmarks in and opens Chrome again.</li>
+  <li>Press <span class="key">Ctrl+Shift+O</span> in Chrome, click the blue <b>Save in Account</b> button, then <b>Save</b>.</li>
+  <li>Backmarks checks every bookmark and date, and says <b>Finished</b>.</li>
+</ol>
+<div class="note"><b>Some Chrome profiles still use Google's older kind of sync.</b> Replace everything isn't ready for those yet. Backmarks tells you and changes nothing. Choose <b>Put them in a Backmarks folder</b> or <b>Add only what's missing</b> instead.</div>
+<h3>For "Replace everything" in other browsers</h3>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Before this step, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of this chapter</b>.</p></div>
+
+<ol>
+  <li><b>Empty the browser's bookmarks</b> in its own bookmark manager. The window shows exactly how for your browser.</li>
+  <li><b>Import the Backmarks file</b> from your Downloads folder. The window shows the exact menu.</li>
+</ol>
+<p>Using Chrome or Edge on other devices too? An old phone that was offline can bring back old bookmarks. To prevent that, use the browser's <b>Reset sync</b> (in its sync settings) after emptying it.</p>
+<h3>Are the dates kept?</h3>
+<div class="tb"><table>
+<tr><th>Browser</th><th>Original dates</th></tr>
+<tr><td>Chrome</td><td>Kept (tested, both ways).</td></tr>
+<tr><td>Firefox</td><td>Kept (tested).</td></tr>
+<tr><td>Edge</td><td>The dates are in the file. Edge works like Chrome, but this hasn't been tested yet.</td></tr>
+</table></div>
+<p>A bookmark with an Unknown date goes out dated January 1, 2000, so the browser doesn't think it's new.</p>
+
+<h2 id="w23">23. Backups: your safety net</h2>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Backmarks' own backups are good, but also keep your own copy, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of <a href="#w5">chapter 5</a></b>.</p></div>
+
+<ul>
+  <li><b>Automatic backups:</b> before every import and every send, Backmarks saves your whole Backmarks collection plus the browser's own bookmark files. It also saves your collection before you clear your Backmarks library.</li>
+  <li>Up to <b>10 backups</b> are kept. After that, each new one replaces the oldest. See them in Settings › <b>Backups</b>, with the date, the reason and the size.</li>
+  <li><b>Restore in Backmarks:</b> puts that collection back in Backmarks. What you have now is backed up first, so you can change your mind. (It doesn't change your browser.)</li>
+  <li><b>Put back in Chrome:</b> gives Chrome back the bookmarks it had in that backup. What's in Chrome now is backed up first. The steps are the same as for Replace everything in Chrome (<a href="#w22">chapter 22</a>). It isn't ready for Chrome profiles with Google's older kind of sync; Backmarks tells you and changes nothing.</li>
+  <li><b>Delete:</b> the trash can icon removes one backup, any time you like. With a very large collection each backup can take 100 MB or more, so this frees up space.</li>
+  <li><b>Create backup…:</b> saves everything as one small file in a place you choose, such as a USB stick. Good to do now and then.</li>
+  <li><b>Export bookmarks…</b> (full version): saves your organized bookmarks as one file on a USB stick (thumb drive) or in any folder you choose. Any browser can open or import it, even without Backmarks. Your folders, smaller folders and original dates are kept. Backmarks reads the file back and checks every name, link and date.
+    <ul>
+      <li>Click the gear (Settings), then <b>Export bookmarks…</b> › <b>Choose where…</b>, pick the USB stick or a folder, and wait for <b>Bookmarks exported</b>.</li>
+      <li>Locked folders are left out unless you tick <b>Include locked folders</b>. The file has no password, so anyone who opens it can read what's in it.</li>
+      <li>Dupes and dead links are left out. Tags, notes and history aren't in this file; <b>Create backup…</b> saves those.</li>
+    </ul></li>
+  <li><b>Restore Backmarks from a file…:</b> opens such a file and puts that collection back.</li>
+  <li>Backmarks also saves your last change when you quit, and tells you if a save ever fails.</li>
+</ul>
+
+<h2 id="w24">24. Settings</h2>
+<p>Click the gear at the top right.</p>
+<div class="tb"><table>
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td>Appearance</td><td>Match system (the same as Windows), Light, or Dark.</td></tr>
+<tr><td>Check for updates automatically</td><td>On: Backmarks updates itself (<a href="#w3">chapter 3</a>). <b>Check now</b> checks right away and tells you the answer.</td></tr>
+<tr><td>License</td><td>Shows who Backmarks is licensed to, or the free preview with <b>Buy</b> and <b>Enter serial</b>.</td></tr>
+<tr><td>Import duplicates</td><td>On: extra copies go to Dupes. Off: they're left out.</td></tr>
+<tr><td>Send empty folders to browsers</td><td>On (the start): Send to browsers also makes your empty folders in the browser. Off: only folders that hold bookmarks.</td></tr>
+<tr><td>Browsers</td><td>Merge or Separate, for each browser. Choosing Merge moves that browser's own folder into your collection.</td></tr>
+<tr><td>Backups</td><td>Your newest 10 backups, Create backup, Export bookmarks and Restore from a backup file (<a href="#w23">chapter 23</a>).</td></tr>
+<tr><td>Clear Backmarks library…</td><td>Empties Backmarks only, to start over. The bookmarks in your browsers are never touched. Backmarks first makes a backup of your library; if that backup can't be made, nothing is cleared. To get everything back: <b>Backups</b> › <b>Restore in Backmarks</b>. Your settings, passwords, rules and serial are kept.</td></tr>
+</table></div>
+<img class="shot" loading="lazy" src="img/guide/w-w-settings.png">
+
+<h2 id="w25">25. Free preview and the full version</h2>
+<ul>
+  <li><b>Free preview:</b> shows your newest 50 bookmarks, two whole folders made from your oldest bookmarks, your number of duplicates, and your newest 50 history visits. The bar at the top of every page says so. You can try everything this way.</li>
+  <li><b>Full version:</b> $19.95, paid once. No subscription. Click <b>Buy now · $19.95</b> at the top of any page.</li>
+  <li><b>After you buy</b>, your serial arrives by email. It's a long code starting with <b>BACKMARKSWIN-</b>.</li>
+  <li><b>Unlock:</b> click <b>Enter serial</b> at the top (or in Settings › License), paste the serial, and click OK. Everything unlocks right away. No internet is needed for this.</li>
+  <li>Settings › License then says <b>Licensed to</b> and your name.</li>
+</ul>
+
+<h2 id="w26">26. Privacy</h2>
+<ul>
+  <li>No account, no cloud, nothing uploaded. Your bookmarks, history, backups and settings stay in Backmarks' own folder on your computer.</li>
+  <li>Backmarks goes on the internet only for: checking links (when you ask), saving offline copies (when you ask), and checking for updates (only the version number; you can turn it off).</li>
+  <li>Your browsers are only read when you import. They only change when you send bookmarks to them yourself.</li>
+  <li>The learning sorter, Your Story and all the counts are worked out on your computer.</li>
+</ul>
+
+<h2 id="w27">27. Keyboard and mouse shortcuts</h2>
+<div class="tb"><table>
+<tr><th>Press or do</th><th>What happens</th></tr>
+<tr><td><span class="key">Ctrl+Shift+B</span> (in any app)</td><td>Quick find</td></tr>
+<tr><td><span class="key">Ctrl+K</span></td><td>Quick find inside Backmarks</td></tr>
+<tr><td><span class="key">Ctrl+Z</span></td><td>Undo</td></tr>
+<tr><td>↑ ↓, Enter, Esc (in Quick find)</td><td>Choose, open, close</td></tr>
+<tr><td>Right-click (or two-finger click on a touchpad)</td><td>The menu for a bookmark or folder</td></tr>
+<tr><td>Drag onto a folder / onto its top edge / onto Topics</td><td>Inside / just above / main folder</td></tr>
+<tr><td>Click a bookmark or a visit</td><td>Opens it in your browser</td></tr>
+</table></div>
+
+<h2 id="w28">28. Problems and questions</h2>
+<h3>It says there are no new bookmarks, but I want deleted ones back</h3>
+<p>Import that browser again and choose <b>Import fresh</b>.</p>
+<h3>A date says Unknown</h3>
+<p>The browser never had a date for that bookmark.</p>
+<h3>Does it work without internet?</h3>
+<p>Yes. Importing, sorting, searching and sending all work offline. Only checking links, offline copies and updates need internet.</p>
+<h3>Old bookmarks came back in my browser after sending</h3>
+<p>Another device (an old phone or computer) synced them back. Use the browser's <b>Reset sync</b>, then send again with Replace everything.</p>
+<h3>Backmarks says Chrome didn't close</h3>
+<p>In Chrome, click the three dots <b>⋮</b> at the top right › <b>Exit</b>. Then click the button in Backmarks again. Nothing was changed in the meantime.</p>
+<h3>My Chrome tabs didn't come back</h3>
+<p>In Chrome: History (<span class="key">Ctrl+H</span>) › Recently closed lists them. To keep them next time: Chrome Settings › On startup › Continue where you left off.</p>
+<h3>A bookmark is in the wrong folder</h3>
+<p>Drag it where it belongs. Backmarks remembers and won't move it again.</p>
+<h3>How do I uninstall Backmarks?</h3>
+<p>Open Windows <b>Settings</b> › <b>Apps</b> › <b>Installed apps</b>, find Backmarks, click <b>⋯</b> › <b>Uninstall</b>, and click <b>Yes</b> when it asks if you're sure. If Backmarks is open, click <b>OK</b> and it's closed for you. Your library, settings and backups stay on your computer, so they're still there if you install Backmarks again. Your browsers aren't changed.</p>
+<h3>"Windows protected your PC" or a virus warning</h3>
+<p>Backmarks is new, so Windows doesn't know it yet. On the blue box, click the small <b>More info</b> link under the text, then the <b>Run anyway</b> button that appears. Download Backmarks only from its GitHub page. Backmarks is checked with Microsoft Defender before every release.</p>
+<h3>I can't find a bookmark I know I have</h3>
+<p>It may be in a private (locked) folder, in Dupes, or in the Dead folder. The line under the toolbar shows how many are in locked folders.</p>
+<h3>I forgot a folder's password</h3>
+<p>Click <b>Use Windows Hello (face, fingerprint or PIN)</b> on the locked folder instead.</p>
+<h3>Something went wrong after a change</h3>
+<p>Press <span class="key">Ctrl+Z</span>. For bigger problems: Settings › Backups › Restore in Backmarks.</p>
+<h3>Quick find doesn't open from other programs</h3>
+<p>Another app may use <span class="key">Ctrl+Shift+B</span>. <span class="key">Ctrl+K</span> always works inside Backmarks.</p>
+
+
+</div><div data-for="mac"><p class="soft ver">Backmarks for Mac, version 0.31.2. All pictures use made-up bookmarks.</p><div class="redcover">BEFORE YOU IMPORT OR SEND ANYTHING:<br>BACK UP YOUR BROWSER'S BOOKMARKS FIRST!<small>Save a copy from each browser yourself, using the browser's own Export. <a href="#m5">Chapter 5</a> shows exactly where to click.</small></div><h2 id="m1">1. Before you start: a few words explained</h2>
+<p>You don't need to know anything about computers to use Backmarks. These are the only words worth knowing:</p>
+<div class="tb"><table>
+<tr><th>Word</th><th>What it means</th></tr>
+<tr><td><b>Browser</b></td><td>The program you use to visit websites: Safari, Google Chrome, Microsoft Edge or Firefox.</td></tr>
+<tr><td><b>Bookmark</b></td><td>A website you saved so you can find it again. Some browsers call them "favorites".</td></tr>
+<tr><td><b>Folder</b></td><td>A box that holds bookmarks, like a folder in a filing cabinet. A folder can hold smaller folders (called <b>subfolders</b>).</td></tr>
+<tr><td><b>Bookmarks bar</b></td><td>The row of bookmarks just under the address bar at the top of your browser.</td></tr>
+<tr><td><b>History</b></td><td>The list of websites you visited, day by day. Your browser keeps it by itself.</td></tr>
+<tr><td><b>Import</b></td><td>Bringing your bookmarks <i>into</i> Backmarks. Importing only copies them: your browser stays exactly as it is.</td></tr>
+<tr><td><b>Sync</b></td><td>When your browser copies your bookmarks to your other devices (phone, other computers) through your Google, Apple or Firefox account.</td></tr>
+<tr><td><b>Duplicate (dupe)</b></td><td>A second copy of the same bookmark (same name, same website address).</td></tr>
+<tr><td><b>Right-click</b></td><td>Clicking with the right side of your mouse. On a trackpad, click with two fingers. You can also hold the <span class="key">Control</span> key while you click. A small menu opens.</td></tr>
+<tr><td><b>Drag</b></td><td>Press and hold the mouse button on something, move it somewhere else, then let go.</td></tr>
+<tr><td><b>Tick box</b></td><td>The small square at the left of a row. Click it to put a check mark in it.</td></tr>
+<tr><td><b>Cmd</b></td><td>The <span class="key">⌘ Command</span> key, next to the space bar. <span class="key">Cmd+Z</span> means: hold Command and press Z.</td></tr>
+</table></div>
+<div class="note">Nothing you do in Backmarks can harm your browser. Backmarks only reads your browser, unless you choose <b>Send to browsers</b> yourself (<a href="#m22">chapter 22</a>), and even then it makes a backup first.</div>
+
+<h2 id="m2">2. Installing and opening Backmarks</h2>
+<h3>Install it</h3>
+<ol>
+  <li>Find the file you downloaded, called <b>Backmarks-Mac</b> followed by a version number. It's usually in your <b>Downloads</b> folder. Double-click it.</li>
+  <li>A window opens. It shows the Backmarks icon, your <b>Applications</b> folder, a page called <b>1 - START HERE FIRST</b>, this guide and a short video.</li>
+  <li>Drag the Backmarks icon onto the <b>Applications</b> folder in that window. Please don't drag it to your Desktop.</li>
+</ol>
+<h3>Open it the first time</h3>
+<p>Backmarks isn't sold in Apple's App Store, so the first time you open it your Mac stops it, just to be careful. This happens once:</p>
+<ol>
+  <li>Open your <b>Applications</b> folder and double-click <b>Backmarks</b>.</li>
+  <li>Your Mac shows a message saying it can't check the app. Click <b>Done</b>. (Don't click Move to Trash.)</li>
+  <li>Click the Apple menu  at the top left of your screen, then <b>System Settings</b>.</li>
+  <li>Click <b>Privacy &amp; Security</b> in the list on the left.</li>
+  <li>Scroll all the way down. You'll see a line about Backmarks. Click <b>Open Anyway</b>.</li>
+  <li>Type your Mac password (or use Touch ID) if it asks.</li>
+</ol>
+<p>From now on, Backmarks opens normally, like any other app.</p>
+<h3>Quick start: the 4 things most people do</h3>
+<ol>
+  <li>Click <b>Import bookmarks</b> (top right), tick your browser, and click <b>Import</b>. Your bookmarks come in and get sorted into folders.</li>
+  <li>Look through the folders on the left. If something is in the wrong folder, drag it to the right one.</li>
+  <li>Open <b>Needs review</b> (bookmarks Backmarks wasn't sure about) and <b>Dupes</b> (extra copies) and tidy them.</li>
+  <li>When you like how it looks, click <b>Send to browsers</b> to put the organized bookmarks back into your browser (full version).</li>
+</ol>
+<img class="shot" loading="lazy" src="img/guide/m-03-all-bookmarks-sorted.png">
+
+<h2 id="m3">3. Updates</h2>
+<p>Backmarks keeps itself up to date. You don't need to download anything by hand.</p>
+<ol>
+  <li>When Backmarks opens, and every 6 hours while it stays open, it asks the Backmarks download page whether there's a newer version. Only the version number is checked. Nothing about your bookmarks is sent.</li>
+  <li>If there is a new version, Backmarks downloads it quietly in the background. You can keep working.</li>
+  <li>When the download is ready, a message appears: <b>"Backmarks will close and open again by itself in 30 seconds."</b> It shows what's new.</li>
+  <li>Click <b>Restart now</b> to do it right away, or simply wait: after 30 seconds Backmarks saves everything, closes, and opens again with the new version.</li>
+  <li>Busy? Click <b>Later</b>. Backmarks asks again the next time it checks.</li>
+</ol>
+<div class="note">Your bookmarks, folders, passwords and settings are never touched by an update. They're kept in Backmarks' own folder, not inside the app.<br>
+Backmarks never restarts while it's in the middle of importing, sending or scanning. It waits until that's finished.</div>
+<ul>
+  <li><b>No internet?</b> Nothing happens and nothing shows. Backmarks tries again later.</li>
+  <li><b>Want to check right now?</b> Click the gear (Settings) and then <b>Check now</b>.</li>
+  <li><b>Don't want updates?</b> In Settings, untick <b>Check for updates automatically</b>.</li>
+  <li><b>After an update</b>, your Mac may ask you to allow Backmarks to read Safari again (see "Safari doesn't import" in <a href="#m28">chapter 28</a>).</li>
+  <li><b>Very old versions</b> (before 0.29) can't update themselves. Download the newest version once by hand from the Backmarks page.</li>
+</ul>
+
+<h2 id="m4">4. The Backmarks window</h2>
+<p>Here is what you see, from top to bottom:</p>
+<div class="tb"><table>
+<tr><th>Part</th><th>What it does</th></tr>
+<tr><td>Bar at the very top (free preview only)</td><td>Shows <b>Buy now · $19.95</b> and <b>Enter serial</b>. It goes away once you've unlocked the full version.</td></tr>
+<tr><td>Search box</td><td>Type any word to find a bookmark or a website you visited (<a href="#m11">chapter 11</a>).</td></tr>
+<tr><td>Curved arrow (Undo)</td><td>Takes back the last thing you did. You can also press <span class="key">Cmd+Z</span>.</td></tr>
+<tr><td>Bookmark with a + (Add bookmark)</td><td>Add a bookmark by hand: paste a website address, give it a name if you like.</td></tr>
+<tr><td>? (Help)</td><td>A short help box, with a button that opens this guide.</td></tr>
+<tr><td>Gear (Settings)</td><td>Appearance, updates, backups, your serial and more (<a href="#m24">chapter 24</a>).</td></tr>
+<tr><td>Import bookmarks</td><td>Brings in your bookmarks and history (<a href="#m5">chapter 5</a>). It pulses while it's working.</td></tr>
+<tr><td>Send to browsers</td><td>Puts your organized bookmarks back into your browser (<a href="#m22">chapter 22</a>).</td></tr>
+<tr><td>Line under the toolbar</td><td>How many bookmarks you have, how many are hidden in private (locked) folders, and how many duplicates.</td></tr>
+<tr><td>Big orange number</td><td>At the top of All bookmarks: how many duplicates you have. Click <b>Review dupes</b> to see them.</td></tr>
+<tr><td>Two folders beside it</td><td>Made from your oldest bookmarks, so you can take a trip down memory lane. Click one to open it.</td></tr>
+<tr><td>Left list</td><td>All the pages and folders. Click one to open it on the right.</td></tr>
+<tr><td>Bottom right</td><td>Counts for what you're looking at (bookmarks, websites, visits).</td></tr>
+<tr><td>Colored lights</td><td><b>Green</b>: new today. <b>Yellow</b>: needs a look (Needs review, a reminder is due). <b>Red</b>: links that no longer work.</td></tr>
+<tr><td>Blue message bar (bottom)</td><td>Tells you what just happened, often with an <b>Undo</b> button. It disappears after 6 seconds.</td></tr>
+<tr><td>Get Backwatch (bottom of the left list)</td><td>Backwatch is our sister app for your YouTube history. This link opens it if you have it, or its web page if you don't.</td></tr>
+</table></div>
+
+<h2 id="m5">5. Bringing in your bookmarks (Import)</h2>
+<div class="redbox">
+<p class="big">STOP: BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p>
+<p>Before you import into Backmarks or send anything back, save a copy of each browser's bookmarks <b>yourself</b>, using the browser's own <b>Export</b>. Backmarks also makes its own backups, but this copy is yours, made by the browser, and every browser can read it back. Keep it somewhere safe, for example on a USB stick.</p>
+<p class="mid">Chrome (also Brave, Opera, Vivaldi, Arc)</p>
+<ol><li>In Chrome press <span class="key">Cmd+Option+B</span>. The bookmarks page opens.</li><li>Click the three dots <b>⋮</b> at the top right <b>of the page</b> (not Chrome's own ⋮ above it).</li><li>Click <b>Export bookmarks</b>.</li><li>A save window opens. Choose a place, for example your Desktop, and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Bookmarks page, top right</div><span>Search bookmarks</span><span class="click">⋮  (click here)</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Sort by name</span><span>Add new bookmark</span><span>Add new folder</span><span>Import bookmarks</span><span class="click">Export bookmarks</span></div><div class="arrow">→</div><div class="mw"><div class="t">Save window</div><span>Save As: bookmarks_12_10_26.html</span><span>Where: Desktop</span><span class="click">Save</span></div></div>
+<p class="mid">Safari</p>
+<ol><li>In Safari click <b>File</b> in the menu bar at the top of the screen.</li><li>Click <b>Export Browsing Data to File…</b> and tick <b>Bookmarks</b> if Safari asks what to save. (Older Safari: <b>Export</b>, then <b>Bookmarks…</b>)</li><li>Choose a place and save the file.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Menu bar</div><span>Safari</span><span class="click">File</span><span>Edit</span><span>View</span></div><div class="arrow">→</div><div class="mw"><div class="t">File menu</div><span>New Window</span><span>Open File…</span><span class="click">Export Browsing Data to File…</span></div></div>
+<p class="mid">Firefox</p>
+<ol><li>Press <span class="key">Cmd+Shift+O</span>. The Library window opens.</li><li>Click <b>Import and Backup</b> (the arrows button at the top).</li><li>Click <b>Export Bookmarks to HTML…</b>, choose a place and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Library window, top</div><span>Organize</span><span class="click">Import and Backup ⇅</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Backup…</span><span>Restore ›</span><span>Import Bookmarks from HTML…</span><span class="click">Export Bookmarks to HTML…</span></div></div>
+<p class="mid">Edge</p>
+<ol><li>Press <span class="key">Cmd+Shift+O</span>. Favorites opens.</li><li>Click the three dots <b>⋯</b> at the top right of the Favorites page.</li><li>Click <b>Export favorites</b>, choose a place and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Favorites page, top right</div><span>Search favorites</span><span class="click">⋯  (click here)</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Import favorites</span><span class="click">Export favorites</span></div></div>
+<p class="mid">WAIT UNTIL THE FILE IS FINISHED</p>
+<p>With thousands of bookmarks, the file is <b>not</b> written in an instant. It can take a minute or more. Open the folder where you saved it, in a Finder window set to <b>View › as List</b>, and watch the <b>Size</b> column. While the size keeps changing, the file is still being written. Only when the size stays the same for about 10 seconds is the backup finished. Don't move, open or close anything before that.</p>
+<p class="small" style="font-size:9pt;color:#555">The menus above are drawn pictures, as of December 2026 (Chrome 158). Browsers move their menus now and then; look for the word "Export".</p>
+</div>
+
+<p>The first time you open Backmarks it's empty and shows a Welcome page. Importing <b>copies</b> your bookmarks and your browsing history into Backmarks. Your browser is not changed in any way.</p>
+<h3>Step by step</h3>
+<ol>
+  <li>Click <b>Import bookmarks</b> at the top right.</li>
+  <li>A list of the browsers on your Mac appears. Nothing is ticked yet. Tick the ones you want, for example <b>Chrome</b> and <b>Safari</b>.<br>Backmarks works with Safari, Chrome, Edge and Firefox. Brave, Opera, Vivaldi and Arc also appear if you have them, but they haven't been fully tested yet.</li>
+  <li><b>If you ticked Safari:</b> your Mac protects Safari's files, so Backmarks needs your permission once. If it isn't given yet, System Settings opens by itself at <b>Full Disk Access</b>. Turn on the switch next to <b>Backmarks</b> and type your Mac password. The window closes by itself. If Backmarks asks, click <b>Close and reopen</b>.</li>
+  <li>Click <b>Import</b>.</li>
+  <li>If your browser has several people (profiles), for example "Work" and "Home", Backmarks asks which ones to bring in. Tick them and continue.</li>
+  <li><b>Merge or keep separate?</b> Backmarks asks this for each browser:
+    <ul>
+      <li><b>Merge</b> (most people): the bookmarks join your one big library. If the same bookmark is in two browsers, you keep one, and the extra copy goes to Dupes.</li>
+      <li><b>Keep separate</b>: that browser gets its own folder at the top of the left list, for example "Safari".</li>
+    </ul>
+  </li>
+  <li><b>Import fresh or only new?</b> You only see this if you imported that browser before:
+    <ul>
+      <li><b>Only new</b>: brings in just the bookmarks you added to the browser since last time.</li>
+      <li><b>Import fresh</b>: also brings back bookmarks you deleted in Backmarks.</li>
+    </ul>
+    Either way, everything you already organized in Backmarks stays where you put it.</li>
+  <li>When it's done, the <b>Import finished</b> box tells you, for each browser, how many bookmarks it has, how many came in, and how many were already there.</li>
+</ol>
+<img class="shot" loading="lazy" src="img/guide/m-02-import-picker.png">
+<div class="note">Before every import, Backmarks makes a backup (<a href="#m23">chapter 23</a>), so you can always go back.<br>
+Your history is kept forever in Backmarks. (Chrome itself throws away history older than about 90 days.)</div>
+<h3>Import from a file</h3>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Before this step, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of <a href="#m5">chapter 5</a></b>.</p></div>
+
+<p>Did you save your bookmarks in a file, or use a service like Pocket, Raindrop or Pinboard? In the Import window click <b>Or a file</b> and choose the file. Backmarks reads bookmark files from every browser (HTML), Pocket (CSV or HTML), Raindrop (CSV or HTML) and Pinboard (JSON or HTML). Dates, tags and notes in the file are kept. Everything goes into a folder named after where it came from, for example "Pocket".</p>
+<h3>The date on each bookmark</h3>
+<ul>
+  <li>The date you see is the day you first saved the bookmark. Moving it, sorting it or sending it back never changes that date.</li>
+  <li>Chrome, Edge and Firefox remember that date themselves.</li>
+  <li>Safari doesn't show dates. If your Safari bookmarks sync with iCloud, Backmarks finds the day each one reached iCloud on your Mac (no internet needed).</li>
+  <li>If no date exists anywhere, it shows <b>Unknown</b>. Backmarks never invents a date and never uses today's date instead.</li>
+</ul>
+
+<h2 id="m6">6. How Backmarks sorts your bookmarks</h2>
+<p><b>Your own folders stay yours.</b> If you made a folder in your browser, say "Recipes", it comes in exactly as it is, with everything inside it. Backmarks doesn't move things out of your folders, except when you give it a rule yourself (<a href="#m10">chapter 10</a>).</p>
+<p><b>Loose bookmarks</b> (ones not in any folder) are put into <b>topics</b>. Backmarks tries these, one after another:</p>
+<ol>
+  <li><b>Your rules</b>, for example "always put this website in Garden".</li>
+  <li><b>About 400 well-known websites.</b> For example, a shopping website goes to Online Shopping, a bank's website to Banking &amp; Money.</li>
+  <li><b>What the address says.</b> Government websites, schools, patient portals, maps. A Google search is judged by what you searched for.</li>
+  <li><b>Words</b> in the bookmark's name and address.</li>
+  <li><b>The learning sorter</b> (<a href="#m7">chapter 7</a>), only when it's very sure.</li>
+  <li>Anything still unclear waits in <b>Needs review</b> for you to decide.</li>
+</ol>
+<h3>The topics</h3>
+<p>AI &amp; Online Business, Banking &amp; Money (private, locked), Cars, Education &amp; Learning, Email &amp; Accounts, Entertainment, Food &amp; Recipes, Government &amp; Services, Health &amp; Medical, Home &amp; DIY, Insurance, Jobs &amp; Work, News &amp; Weather, Online Shopping, Photos &amp; Design, Restricted (adult websites, private, locked), Social Media, Software Licenses &amp; Purchases, Tech &amp; Software, Travel &amp; Maps.</p>
+<p>A topic only appears when something is in it. You can also make your own topics (<a href="#m8">chapter 8</a>).</p>
+<h3>Re-scan: sort again</h3>
+<ol>
+  <li>Click <b>Needs review</b> in the left list.</li>
+  <li>Click the blue <b>Re-scan</b> button at the top left.</li>
+  <li>Backmarks looks through everything again. It only moves bookmarks in Needs review, bookmarks it put in the wrong place earlier, and bookmarks that match your rules.</li>
+  <li>A box shows what was taken from which folder and put where.</li>
+</ol>
+<p>Changed your mind? Press <span class="key">Cmd+Z</span> and everything goes back.</p>
+<div class="note"><b>Your moves are respected.</b> Any bookmark you move by hand is remembered. Re-scan, Import and rules will never move it again.</div>
+<img class="shot" loading="lazy" src="img/guide/m-02-rescan-finished.png">
+
+<h2 id="m7">7. Suggestions: the learning sorter</h2>
+<p>Backmarks has a small learning helper (a simple kind of AI). It watches how <i>you</i> sort: which websites and which words end up in which of your folders. Then it suggests where other bookmarks should go. It runs entirely on your Mac and never sends anything anywhere.</p>
+<ol>
+  <li>Click <b>Suggestions</b> in the left list.</li>
+  <li>Click <b>Find suggestions</b>.</li>
+  <li>Each row shows a bookmark, where it is now, the folder it suggests, and how sure it is (for example 94%).</li>
+  <li>Click <b>Accept</b> to move it, or <b>Skip</b> to leave it where it is.</li>
+  <li>Many good suggestions? Click <b>Accept the sure ones (90%+)</b> to accept all the confident ones at once.</li>
+</ol>
+<ul>
+  <li>It looks at bookmarks in Needs review and in "catch-all" folders such as "Unsorted".</li>
+  <li>A folder named after a website (for example "Wikipedia") only ever gets that website's bookmarks.</li>
+  <li>It never moves anything into or out of a private (locked) folder.</li>
+  <li>Every Accept teaches it a little more.</li>
+</ul>
+<div class="note">How good is it? In our tests, when it says 90% or more, it picks the right folder about 9 times out of 10. That's why it asks you first.</div>
+<img class="shot" loading="lazy" src="img/guide/m-n-01-suggestions.png">
+
+<h2 id="m8">8. Folders and topics</h2>
+<p>All folders are in one list on the left, under <b>Topics</b>, from A to Z: Backmarks' topics and your own folders together. The Bookmarks bar is always at the top.</p>
+<ul>
+  <li><b>Open a folder:</b> click it. To go back, click the blue <b>Back</b> button at the top left.</li>
+  <li><b>See its smaller folders:</b> click the small arrow beside a folder's name.</li>
+  <li><b>Folders or List?</b> At the top right of a folder page there's a switch:
+    <ul><li><b>Folders</b> shows a square tile for each smaller folder, and for each website that has 2 or more bookmarks in it. The bookmarks that aren't in a smaller folder are listed below the tiles.</li>
+    <li><b>List</b> shows every bookmark in the folder, in one long list.</li></ul></li>
+  <li><b>Make a new folder:</b> click the small folder icon with a + next to the word <b>Topics</b>, type a name, and press Enter. It appears in its A-to-Z place and opens.</li>
+  <li><b>Put the list in your own order:</b> drag a folder above another one.</li>
+</ul>
+<img class="shot" loading="lazy" src="img/guide/m-04-topic-folder-tiles.png">
+
+<h2 id="m9">9. Moving things around, and Undo</h2>
+<h3>Move one bookmark</h3>
+<p>Drag it onto a folder in the left list, or onto a folder tile. The folder lights up when you're over it. Let go.</p>
+<h3>Move many bookmarks at once</h3>
+<ol>
+  <li>Click the tick box at the left of each bookmark you want. To tick every bookmark on the page, click the tick box in the heading at the top of the list.</li>
+  <li>Drag any one of the ticked bookmarks onto a folder. They all go together.</li>
+</ol>
+<p>The blue bar tells you exactly what happened, for example "12 moved to Recipes (3 were already there)".</p>
+<p>After you move bookmarks from one website, the blue bar offers <b>Always put (website) here</b>. Click it, and from now on every bookmark from that website goes to that folder.</p>
+<h3>Move a folder</h3>
+<ul>
+  <li>Drag a folder <b>onto</b> another folder: it goes inside it.</li>
+  <li>Drag it onto the <b>top edge</b> of a folder (a blue line appears): it goes just above it.</li>
+  <li>Drag it onto the word <b>Topics</b>: it becomes a main folder.</li>
+</ul>
+<h3>The right-click menu</h3>
+<div class="tb"><table>
+<tr><th>Right-click a bookmark to…</th><th>Right-click a folder to…</th></tr>
+<tr><td>Open it in your browser<br>Add to / Remove from Favorites<br>Save a copy offline<br>Check if this link works<br>Remind me… / Done<br>Tags and note…<br>Rename…<br>Delete</td>
+<td>Make a new folder inside it<br>Rename… / Delete…<br>Share as… (web page, PDF, spreadsheet)<br>Save copies of all offline<br>Check links in this folder<br>Lock now / Change password… / Remove lock…</td></tr>
+</table></div>
+<img class="shot" loading="lazy" src="img/guide/m-n-05-bookmark-menu.png">
+<h3>Undo</h3>
+<p>Made a mistake? Click the curved arrow at the top, or press <span class="key">Cmd+Z</span>. You can go back up to 50 steps: moves, deletes, renames, new folders, locks, Re-scan and more.</p>
+
+<h2 id="m10">10. Your own rules</h2>
+<div class="tb"><table>
+<tr><th>Rule</th><th>What it does</th><th>How to make it</th></tr>
+<tr><td>Always put this website here</td><td>Every bookmark from that website goes to that folder, now and in future imports.</td><td>Move a few bookmarks from one website into a folder. In the blue bar, click <b>Always put (website) here</b>. Example: gardenexample.com always goes to "Garden Club".</td></tr>
+<tr><td>Your hand moves</td><td>A bookmark you moved yourself is never moved again.</td><td>Nothing to do. It's automatic.</td></tr>
+<tr><td>Folders named after a website</td><td>A folder like "Wikipedia" keeps only Wikipedia bookmarks. Others are sorted elsewhere.</td><td>Automatic.</td></tr>
+<tr><td>Adult websites</td><td>Go to the private, locked Restricted folder.</td><td>Automatic.</td></tr>
+</table></div>
+<p>Your rules always win over Backmarks' own sorting.</p>
+
+<h2 id="m11">11. Finding a bookmark: Search and Quick find</h2>
+<h3>Search</h3>
+<ol>
+  <li>Click the search box at the top.</li>
+  <li>Type any word you remember: part of the name, the website, a tag or a note. Several words in any order work too, for example <i>pie apple</i>.</li>
+  <li>Bookmarks show first, then the websites you visited (history).</li>
+  <li>Click a result to open it in your browser. You can also tick results and drag them to a folder, or delete them.</li>
+</ol>
+<p>To clear the search, click the small x at the right of the search box.</p>
+<h3>Quick find, from any app</h3>
+<p>Working in another app and need a bookmark fast? Press <span class="key">Cmd+Shift+B</span>. A small search window pops up. Type a few letters, use the up and down arrow keys to choose, press <span class="key">Enter</span> to open it. <span class="key">Esc</span> closes it. Inside Backmarks you can also press <span class="key">Cmd+K</span>.</p>
+<img class="shot" loading="lazy" src="img/guide/m-12-quick-find.png">
+<div class="note">Bookmarks in a private (locked) folder never show up in search while that folder is locked.</div>
+
+<h2 id="m12">12. The pages in the left list</h2>
+<div class="tb"><table>
+<tr><th>Page</th><th>What you find there</th></tr>
+<tr><td>All bookmarks</td><td>Every bookmark, newest first. Click the <b>Added</b> heading to see the oldest first. (Duplicates, dead links and private folders aren't shown here.)</td></tr>
+<tr><td>Your Story</td><td>Fun charts about your bookmarks and browsing (<a href="#m17">chapter 17</a>).</td></tr>
+<tr><td>Bookmark health</td><td>A score for your collection and what to fix (<a href="#m13">chapter 13</a>).</td></tr>
+<tr><td>Suggestions</td><td>The learning sorter (<a href="#m7">chapter 7</a>).</td></tr>
+<tr><td>On This Day</td><td>Bookmarks you saved on today's date in earlier years.</td></tr>
+<tr><td>Reminders</td><td>Bookmarks you asked to be reminded about. A yellow light means one is due.</td></tr>
+<tr><td>Favorites</td><td>The bookmarks you marked as favorites.</td></tr>
+<tr><td>Needs review</td><td>Bookmarks Backmarks couldn't sort yet. Has the Re-scan button.</td></tr>
+<tr><td>Dead folder</td><td>Links whose websites are gone (<a href="#m15">chapter 15</a>).</td></tr>
+<tr><td>History</td><td>Every website you visited, day by day (<a href="#m16">chapter 16</a>).</td></tr>
+<tr><td>Searches</td><td>What you searched for on Google, Bing or DuckDuckGo, most searched first.</td></tr>
+<tr><td>Visit often</td><td>Websites you visit a lot but never bookmarked, with an <b>Add bookmark</b> button.</td></tr>
+<tr><td>Not visited in 1 year</td><td>Old bookmarks you haven't opened in a year. (It needs a full year of history first.)</td></tr>
+<tr><td>Dupes</td><td>Extra copies (<a href="#m14">chapter 14</a>).</td></tr>
+<tr><td>Tags</td><td>One row for each tag you've used.</td></tr>
+<tr><td>Reading List</td><td>Safari's Reading List, if you use it. It's in the Topics list.</td></tr>
+</table></div>
+
+<h2 id="m13">13. Bookmark health</h2>
+<p>One score for your whole collection: how many bookmarks have nothing to fix. Each problem has its own button: <b>Re-scan</b> for Needs review, <b>Review dupes</b>, <b>See dead links</b>, and <b>Review</b> for bookmarks you haven't opened in a year.</p>
+<img class="shot" loading="lazy" src="img/guide/m-05-bookmark-health.png">
+
+<h2 id="m14">14. Duplicates (Dupes)</h2>
+<p>A duplicate is a second copy of the same bookmark: same name and same website address. Many people have thousands without knowing it.</p>
+<h3>What Backmarks does with them</h3>
+<p>One copy stays in its folder. The extra copies go to <b>Dupes</b>, sorted into one folder per website.</p>
+<p><i>Example:</i> you saved a spaghetti recipe from allrecipes.com twice in Cooking › Recipes. One copy stays in Cooking › Recipes. The other goes to Dupes › allrecipes.</p>
+<p><b>Which copy stays?</b> The one in a folder you made, or on the Bookmarks bar. If there are several, the newest one stays.</p>
+<h3>What you can do</h3>
+<ul>
+  <li><b>Delete them:</b> open Dupes, tick the ones you don't need (or tick the heading box for all), and press <b>Delete</b>. Undo brings them back.</li>
+  <li><b>Keep one after all:</b> drag it into any folder. It becomes a normal bookmark again.</li>
+  <li><b>Re-check:</b> looks for duplicates again from scratch and tells you what changed.</li>
+  <li><b>Don't want duplicates at all?</b> Settings › untick <b>Import duplicates</b>. Future imports then leave them out.</li>
+</ul>
+<p>Duplicates are never sent back to your browser.</p>
+<img class="shot" loading="lazy" src="img/guide/m-09-dupes.png">
+
+<h2 id="m15">15. Dead links and the Dead folder</h2>
+<p>Over the years, websites close and pages disappear. Backmarks can find those "dead" links for you.</p>
+<h3>Check all your links</h3>
+<ol>
+  <li>Click <b>Dead folder</b> in the left list.</li>
+  <li>Click <b>Check links</b>. Backmarks asks first, because it has to visit each website once (this needs internet).</li>
+  <li>It counts as it goes. You can click <b>Stop</b> at any time and keep what was found.</li>
+</ol>
+<p>A link is called dead only when the website is gone or the page says "not found". Slow websites count as working, so a good link is never thrown out by mistake. For your privacy, banking, health, email and license websites, and anything in a private folder, are never checked by this button.</p>
+<h3>Check just a few</h3>
+<ul>
+  <li><b>One link:</b> right-click it › <b>Check if this link works</b>. The answer shows at the bottom: works, dead, or couldn't tell.</li>
+  <li><b>Several:</b> tick them, right-click one › <b>Check if these links work</b>.</li>
+  <li><b>A whole folder:</b> right-click it in the left list › <b>Check links in this folder</b>.</li>
+</ul>
+<h3>Clean up</h3>
+<p>Dead links move to the <b>Dead folder</b> (right under Needs review). Open it, tick the box at the top to select them all, and press <b>Delete</b>. Undo brings them back. Dead links are never sent back to your browser.</p>
+
+<h2 id="m16">16. History, Searches and Visit often</h2>
+<ul>
+  <li><b>History</b> shows every website you visited, day by day, from all your browsers. Each visit has a small label saying which browser. Click the browser buttons at the top to see just one browser.</li>
+  <li><b>Newest first / Oldest first</b> switches the order.</li>
+  <li><b>Folders | List:</b> Folders shows one tile per website with the number of visits. Click a tile to see that website's visits.</li>
+  <li><b>Click a visit</b> to open that page again.</li>
+  <li><b>Delete visits from Backmarks:</b> tick the visits (or the box next to a day to tick the whole day) and click <b>Delete from Backmarks</b>. Your browser's own history isn't touched, and deleted visits don't come back with the next import. Undo works.</li>
+  <li><b>Searches</b> shows what you searched for, most searched first. Click one to find related bookmarks.</li>
+  <li><b>Visit often</b> lists websites you go to a lot but never bookmarked. Click <b>Add bookmark</b> to save one.</li>
+</ul>
+<img class="shot" loading="lazy" src="img/guide/m-07-history.png">
+<img class="shot" loading="lazy" src="img/guide/m-n-03-searches.png">
+
+<h2 id="m17">17. Your Story and On This Day</h2>
+<p><b>Your Story</b> is a page of charts about you: how many bookmarks and websites you have, the websites you visit most, what you looked at this time last year, your favorite topics, what you search for, the hour and day you browse most, how many bookmarks you added each year, and your very first bookmarks. Click a website or a search to find it in Backmarks.</p>
+<p><b>On This Day</b> shows the bookmarks you saved on today's date in earlier years.</p>
+<img class="shot" loading="lazy" src="img/guide/m-06-your-story.png">
+
+<h2 id="m18">18. Favorites, tags, notes and reminders</h2>
+<ul>
+  <li><b>Favorites:</b> right-click a bookmark › <b>Add to Favorites</b>. A Favorites page appears in the left list.</li>
+  <li><b>Tags:</b> a tag is a label you choose, like "birthday" or "taxes". Right-click a bookmark › <b>Tags and note…</b>. Type tags separated by commas, for example <i>birthday, picnic</i>. Tick several bookmarks first to tag them all at once. Your tags appear in the left list, and search finds them.</li>
+  <li><b>Notes:</b> in the same box, write anything you want to remember about the bookmark. Search finds notes too.</li>
+  <li><b>Reminders:</b> right-click › <b>Remind me…</b> and pick tomorrow, in 3 days, next week, next month, or a date. The Reminders page lists them and shows a yellow light when one is due. Right-click › <b>Done</b> when you've dealt with it.</li>
+</ul>
+<img class="shot" loading="lazy" src="img/guide/m-11-reminders.png">
+
+<h2 id="m19">19. Private folders (passwords)</h2>
+<p>You can put a password on any folder, so its bookmarks stay hidden from anyone using your computer.</p>
+<ol>
+  <li>Right-click a folder › <b>Lock now</b>.</li>
+  <li>The first time, Backmarks asks you to choose a password. Type it twice.</li>
+</ol>
+<ul>
+  <li><b>Banking &amp; Money</b> and <b>Restricted</b> are locked from the start. The first time you open one, you choose its password.</li>
+  <li><b>To open a locked folder:</b> click it and type its password, or click <b>Use Touch ID or your Mac password</b>.</li>
+  <li><b>While a folder is locked</b>, its bookmarks don't show anywhere: not in All bookmarks, search, Quick find, History, Dupes, Your Story or the counts.</li>
+  <li><b>Once you open it</b>, it stays open until you right-click › <b>Lock now</b> or quit Backmarks.</li>
+  <li>Right-click › <b>Change password…</b> or <b>Remove lock…</b> (it asks for the current password first).</li>
+  <li>A lock follows its folder when you rename or move it.</li>
+</ul>
+<div class="warn"><b>Write your passwords down somewhere safe.</b> Backmarks only keeps a scrambled version, so it can't tell you a forgotten password. If you forget one, use <b>Use Touch ID or your Mac password</b> instead.<br>
+Locks only work inside Backmarks. When you send bookmarks to a browser, locked folders arrive there as normal folders.</div>
+<img class="shot" loading="lazy" src="img/guide/m-10-locked-folder.png">
+
+<h2 id="m20">20. Offline copies</h2>
+<p>Afraid a website might disappear? Right-click a bookmark (or several ticked ones, or a whole folder) › <b>Save a copy offline</b>. Backmarks saves the page's text on your Mac. Saved bookmarks show a 💾. Right-click › <b>Open saved copy</b> to read it, even without internet, or <b>Delete saved copy</b>. Pictures aren't saved, so copies stay small.</p>
+
+<h2 id="m21">21. Sharing a folder</h2>
+<p>Want to give someone your list of recipes or travel links? Right-click the folder › <b>Share as…</b> and choose:</p>
+<ul>
+  <li><b>Web page</b>: opens in any browser.</li>
+  <li><b>PDF</b>: to print or email, with clickable links.</li>
+  <li><b>Spreadsheet</b>: opens in Excel, Numbers or Google Sheets.</li>
+</ul>
+<p>The file is saved in your <b>Downloads</b> folder, and a Finder window shows it. Nothing is uploaded anywhere. You decide who gets it.</p>
+<img class="shot" loading="lazy" src="img/guide/m-14-share.png">
+
+<h2 id="m22">22. Sending your bookmarks back to your browser</h2>
+<div class="redbox">
+<p class="big">STOP: BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p>
+<p>Before you import into Backmarks or send anything back, save a copy of each browser's bookmarks <b>yourself</b>, using the browser's own <b>Export</b>. Backmarks also makes its own backups, but this copy is yours, made by the browser, and every browser can read it back. Keep it somewhere safe, for example on a USB stick.</p>
+<p class="mid">Chrome (also Brave, Opera, Vivaldi, Arc)</p>
+<ol><li>In Chrome press <span class="key">Cmd+Option+B</span>. The bookmarks page opens.</li><li>Click the three dots <b>⋮</b> at the top right <b>of the page</b> (not Chrome's own ⋮ above it).</li><li>Click <b>Export bookmarks</b>.</li><li>A save window opens. Choose a place, for example your Desktop, and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Bookmarks page, top right</div><span>Search bookmarks</span><span class="click">⋮  (click here)</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Sort by name</span><span>Add new bookmark</span><span>Add new folder</span><span>Import bookmarks</span><span class="click">Export bookmarks</span></div><div class="arrow">→</div><div class="mw"><div class="t">Save window</div><span>Save As: bookmarks_12_10_26.html</span><span>Where: Desktop</span><span class="click">Save</span></div></div>
+<p class="mid">Safari</p>
+<ol><li>In Safari click <b>File</b> in the menu bar at the top of the screen.</li><li>Click <b>Export Browsing Data to File…</b> and tick <b>Bookmarks</b> if Safari asks what to save. (Older Safari: <b>Export</b>, then <b>Bookmarks…</b>)</li><li>Choose a place and save the file.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Menu bar</div><span>Safari</span><span class="click">File</span><span>Edit</span><span>View</span></div><div class="arrow">→</div><div class="mw"><div class="t">File menu</div><span>New Window</span><span>Open File…</span><span class="click">Export Browsing Data to File…</span></div></div>
+<p class="mid">Firefox</p>
+<ol><li>Press <span class="key">Cmd+Shift+O</span>. The Library window opens.</li><li>Click <b>Import and Backup</b> (the arrows button at the top).</li><li>Click <b>Export Bookmarks to HTML…</b>, choose a place and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Library window, top</div><span>Organize</span><span class="click">Import and Backup ⇅</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Backup…</span><span>Restore ›</span><span>Import Bookmarks from HTML…</span><span class="click">Export Bookmarks to HTML…</span></div></div>
+<p class="mid">Edge</p>
+<ol><li>Press <span class="key">Cmd+Shift+O</span>. Favorites opens.</li><li>Click the three dots <b>⋯</b> at the top right of the Favorites page.</li><li>Click <b>Export favorites</b>, choose a place and click <b>Save</b>.</li></ol>
+<div class="shotset"><div class="mw"><div class="t">Favorites page, top right</div><span>Search favorites</span><span class="click">⋯  (click here)</span></div><div class="arrow">→</div><div class="mw"><div class="t">Menu</div><span>Import favorites</span><span class="click">Export favorites</span></div></div>
+<p class="mid">WAIT UNTIL THE FILE IS FINISHED</p>
+<p>With thousands of bookmarks, the file is <b>not</b> written in an instant. It can take a minute or more. Open the folder where you saved it, in a Finder window set to <b>View › as List</b>, and watch the <b>Size</b> column. While the size keeps changing, the file is still being written. Only when the size stays the same for about 10 seconds is the backup finished. Don't move, open or close anything before that.</p>
+<p class="small" style="font-size:9pt;color:#555">The menus above are drawn pictures, as of December 2026 (Chrome 158). Browsers move their menus now and then; look for the word "Export".</p>
+</div>
+
+<p>Once your bookmarks are organized the way you like, you can put them back into your browser. Your folders, smaller folders and the original dates all go along. Duplicates and dead links are left out. This needs the full version.</p>
+<h3>Step 1: choose the browser</h3>
+<ol>
+  <li>Click <b>Send to browsers</b> at the top right.</li>
+  <li>Tick the browser (or several) and click <b>Next</b>.</li>
+  <li><b>Merge or keep separate?</b> <b>Merge</b> sends your whole collection. <b>Keep separate</b> sends only the bookmarks that came from that browser.<br>If the browser has bookmarks Backmarks doesn't have yet, a warning tells you. Click Cancel and import that browser first, so nothing gets lost.<br>When Merge is the only choice and nothing would be left out, Backmarks skips this question.</li>
+</ol>
+<img class="shot" loading="lazy" src="img/guide/m-n-02-send-picker.png">
+<h3>Step 2: choose how they go back</h3>
+<p>Backmarks asks: <b>"How should your bookmarks go back into (browser)?"</b> Whatever you choose, it backs up the browser's bookmarks first.</p>
+<div class="tb"><table>
+<tr><th>Choice</th><th>What happens</th><th>Good for</th></tr>
+<tr><td><b>Put them in a Backmarks folder</b> (chosen for you)</td><td>Your organized bookmarks arrive in <b>one new folder called "Backmarks"</b>. Everything already in your browser stays exactly as it is.</td><td>Trying it out safely. Nothing is deleted.</td></tr>
+<tr><td><b>Add only what's missing</b></td><td>Only bookmarks your browser doesn't have yet are added, into a "Backmarks" folder. Nothing in the browser is changed or removed.</td><td>Topping up a browser you already keep tidy.</td></tr>
+<tr><td><b>Replace everything</b> (cleanest)</td><td>Your browser ends up with exactly what you organized in Backmarks, nothing else.</td><td>A clean start, the same everywhere.</td></tr>
+</table></div>
+<h3>For "Backmarks folder" and "Add only what's missing"</h3>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Before this step, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of this chapter</b>.</p></div>
+
+<p>Backmarks makes a file in your <b>Downloads</b> folder called "Backmarks for (browser)" and checks every name, website address and date in it. Then you import that file into your browser. The window shows the exact steps for your browser. In Chrome:</p>
+<ol>
+  <li>In Chrome, press <span class="key">Cmd+Option+B</span>. The Bookmark Manager opens.</li>
+  <li>Click the three dots <b>⋮</b> at the top right <b>of the page</b> (not Chrome’s own one above it).</li>
+  <li>Click <b>Import bookmarks</b> and choose the "Backmarks for Chrome" file.</li>
+</ol>
+<p>In Safari:</p>
+<ol>
+  <li>Click <b>File</b>, then <b>Import Browsing Data from File or Folder…</b></li>
+  <li>Click <b>Choose File or Folder…</b>, open <b>Downloads</b> and choose the "Backmarks for Safari" file.</li>
+  <li>When Safari says <b>Import Successful</b>, click <b>Done</b>. (Older Safari: <b>File</b>, <b>Import From</b>, <b>Bookmarks HTML File…</b>)</li>
+</ol>
+<p>Your bookmarks arrive in the "Backmarks" folder. You can drag that folder anywhere you like.</p>
+<h3>For "Replace everything" in Chrome</h3>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Before this step, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of this chapter</b>.</p></div>
+
+<p>Backmarks does almost everything for you. One window shows each step and ticks it off by itself.</p>
+<ol>
+  <li><b>Which Chrome profile?</b> If Chrome has several people (profiles), Backmarks asks which one gets the bookmarks. Click the circle next to the right one, then <b>Continue</b>. Every one of these windows has a <b>‹ Back</b> button to go one step back.</li>
+  <li><b>Why delete?</b> A blue box explains why Chrome's bookmarks are deleted first: Chrome keeps a copy in your Google account and on your other devices, so simply adding would give you every bookmark twice. It also tells you Backmarks will <b>close Chrome and open it again</b>, so save anything you're typing in Chrome. Click <b>Continue</b>, or <b>Cancel</b> to stop. Nothing has changed yet.</li>
+  <li><b>Step 1, Backup.</b> Backmarks saves that Chrome profile's bookmarks first. The backup is kept with your Backmarks backups.</li>
+  <li><b>Step 2, Delete (you do this one, it takes a few seconds).</b> Click <b>Open Chrome's bookmarks</b>. If Chrome is open, Backmarks closes it completely first, then opens it fresh on the right profile's bookmarks page. Then, in Chrome:
+    <ul>
+      <li>On the left, click <b>Bookmarks bar</b>.</li>
+      <li>Click any bookmark in the list on the right.</li>
+      <li>Press <span class="key">Cmd+A</span>, then <span class="key">Delete</span>.</li>
+      <li>Do the same for <b>Other bookmarks</b> (and <b>Mobile bookmarks</b> if you have it).</li>
+    </ul>
+    Then click <b>I've deleted them</b> in Backmarks. Deleting inside Chrome tells Google it's a real delete, so old bookmarks don't come back. Don't close Chrome yourself: Backmarks closes it, checks that it's really empty, and only then goes on. If anything is left, nothing is changed: Chrome opens again and Backmarks tells you how many are left.</li>
+  <li><b>Step 3, Backmarks puts your bookmarks in.</b> Backmarks waits a few seconds so Google registers the delete, closes Chrome completely (also any part of Chrome still running in the background), puts your organized bookmarks in, all inside one folder called <b>Imported</b> on the Bookmarks bar (drag anything out where you want it), and opens Chrome again 2 seconds later. You don't do anything.</li>
+  <li><b>Step 4, click "Save in Account".</b> Chrome shows your bookmarks under <b>Only on this device</b>, with a blue <b>Save in Account</b> button on its bookmarks page. Click it, then <b>Save</b>. Now they are in your Google account and reach your other devices by themselves. (Not signed in to Chrome? Then there's nothing to click: they stay on this Mac.) With a big library, Chrome's page can freeze for a minute or more after you click Save (it says <b>Page Unresponsive</b>). Click <b>Wait</b>, never Exit Page: Chrome is still saving. Backmarks shows how many have reached your account.</li>
+  <li><b>Step 5, Finished.</b> Backmarks checks that <i>every</i> organized bookmark arrived, by folder, name and website address, and counts how many original dates are exact.</li>
+</ol>
+<div class="note">A Google account holds at most 100,000 bookmarks. If you send more, Backmarks warns you first.</div>
+<h3>For "Replace everything" in Safari</h3>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Before this step, save a copy of Safari's bookmarks with its own <b>Export</b>. Pictures of where to click: <b>the red box at the start of this chapter</b>.</p></div>
+<p>A blue window asks: <b>Do you use iCloud, and want these bookmarks on your other devices?</b> Your answer decides what happens next.</p>
+<div class="tb"><table>
+<tr><th>Your answer</th><th>Choose it when</th><th>What you do</th></tr>
+<tr><td><b>Yes, all my devices</b></td><td>Safari shows the same bookmarks on your iPhone, iPad or other Macs.</td><td>Delete the old bookmarks, then import the new ones. Backmarks guides you. (Apple doesn't let an app do this part for you.)</td></tr>
+<tr><td><b>No, only this Mac</b></td><td>You have never used Safari with iCloud.</td><td>One click. Backmarks does everything.</td></tr>
+</table></div>
+<p>Not sure? Open <b>System Settings</b>, click your name, then <b>iCloud</b>, then <b>See All</b>. If <b>Safari</b> is on, choose Yes.</p>
+<p>Backmarks then becomes a small panel in the bottom right corner of your screen, so it isn't in your way. It shows one step at a time and goes on to the next by itself. <b>Cancel</b> stops, and the full window comes back.</p>
+<p class="mid">"Yes, all my devices"</p>
+<ol>
+  <li><b>Delete Safari's bookmarks.</b> Backmarks opens Safari's bookmarks page for you and counts how many are left. Deleting here also deletes on your other devices.
+    <ul>
+      <li>Click the arrow next to <b>Favorites</b>.</li>
+      <li>Click the first bookmark under it, hold <b>Shift</b>, click the last one, and press <b>Delete</b>.</li>
+      <li>Then, below Favorites, do the same from the first folder to the last.</li>
+      <li>Won't delete? The Favorites folder itself is selected. Safari never lets you delete that one. Leave it and Tab Group Favorites alone.</li>
+    </ul></li>
+  <li><b>Import your bookmarks.</b> Click Safari's window first, then follow the red boxes:
+    <div class="shotset"><div class="mw"><div class="t">Top of the screen</div><span>Safari</span><span class="click">File</span></div><div class="arrow">→</div><div class="mw"><div class="t">File menu</div><span class="click">Import Browsing Data from File or Folder…</span><span>Export Browsing Data to File…</span></div><div class="arrow">→</div><div class="mw"><div class="t">Import window</div><span class="click">Choose File or Folder…</span><span>Cancel</span></div><div class="arrow">→</div><div class="mw"><div class="t">Downloads</div><span class="click">Backmarks for Safari (date).html</span></div></div>
+    When Safari says <b>Import Successful</b>, click <b>Done</b>. Safari counts folders too, so its number can be a little higher. (Older Safari: <b>File</b>, <b>Import From</b>, <b>Bookmarks HTML File…</b>)</li>
+  <li><b>Sending to iCloud.</b> Backmarks counts them as they go up. It often takes less than a minute. If nothing has gone up after 3 minutes, the panel asks you to click <b>New Folder</b> in Safari and press <b>Return</b>: one change made by hand makes Safari start. You can delete that folder later.</li>
+</ol>
+<div class="note"><b>Not on your phone yet?</b> Once the panel says <b>Finished</b>, they are in iCloud. Apple decides when your other devices get them: minutes, sometimes longer. Closing Safari on the phone and opening it again can help.</div>
+<p class="mid">"No, only this Mac"</p>
+<ol>
+  <li>Finish anything you're typing in Safari, then click <b>Continue</b>. Don't delete anything yourself.</li>
+  <li><b>Backmarks does the rest:</b> it closes Safari, takes the old bookmarks out (your Reading List stays), puts the organized ones in <b>Favorites › Imported</b>, opens Safari again and counts them.</li>
+</ol>
+<div class="note">If Safari is using iCloud on this Mac, Backmarks tells you and offers <b>Use all my devices</b> instead. If Safari used iCloud before but is turned off now, you delete and import yourself, as in the Yes steps 1 and 2. That keeps your devices right if you turn iCloud on again.</div>
+<div class="note"><b>Same name twice?</b> Safari keeps only one bookmark of a name in each folder. So Backmarks numbers the others, like <b>Recipes (2)</b>. Safari may also ask about deleting the file you imported: either answer is fine.</div>
+<div class="note"><b>Want Safari's old bookmarks back?</b> Open <b>Settings</b>, find the right date under <b>Backups</b>, and click <b>Put back in Safari</b>. See <a href="#m23">chapter 23</a>.</div>
+<h3>For "Replace everything" in other browsers</h3>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Before this step, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of this chapter</b>.</p></div>
+
+<ol>
+  <li><b>Empty the browser's bookmarks</b> in its own bookmark manager. The window shows exactly how for your browser.</li>
+  <li><b>Import the Backmarks file</b> from your Downloads folder. The window shows the exact menu.</li>
+</ol>
+<p>Using Chrome or Edge on other devices too? An old phone that was offline can bring back old bookmarks. To prevent that, use the browser's <b>Reset sync</b> (in its sync settings) after emptying it.</p>
+<h3>Are the dates kept?</h3>
+<div class="tb"><table>
+<tr><th>Browser</th><th>Original dates</th></tr>
+<tr><td>Chrome</td><td>Kept (tested, both ways).</td></tr>
+<tr><td>Firefox</td><td>Kept (tested).</td></tr>
+<tr><td>Edge</td><td>The dates are in the file. Edge works like Chrome, but this hasn't been tested yet.</td></tr>
+<tr><td>Safari</td><td>Safari can't keep dates from a file and never shows dates. Backmarks remembers them, so they come back right the next time you import from Safari on this Mac.</td></tr>
+</table></div>
+<p>A bookmark with an Unknown date goes out dated January 1, 2000, so the browser doesn't think it's new.</p>
+
+<h2 id="m23">23. Backups: your safety net</h2>
+<div class="redbox"><p class="mid">BACK UP YOUR BROWSER'S BOOKMARKS FIRST!</p><p>Backmarks' own backups are good, but also keep your own copy, save a copy of the browser's bookmarks with its own <b>Export</b>, and wait until the file has stopped growing. Pictures of where to click: <b>the red box at the start of <a href="#m5">chapter 5</a></b>.</p></div>
+
+<ul>
+  <li><b>Automatic backups:</b> before every import and every send, Backmarks saves your whole Backmarks collection plus the browser's own bookmark files.</li>
+  <li>The <b>newest 5</b> are kept. See them in Settings › <b>Backups</b>, with the date, the reason and the size.</li>
+  <li><b>Restore in Backmarks:</b> puts that collection back in Backmarks. What you have now is backed up first, so you can change your mind. (It doesn't change your browser.)</li>
+  <li><b>Put back in Chrome:</b> gives Chrome the bookmarks it had on that date, in their old folders and with their original dates. What's in Chrome now is backed up first. You delete what's in Chrome now; Backmarks shows you how and does the rest, as in <a href="#m22">chapter 22</a>.</li>
+  <li><b>Put back in Safari:</b> gives Safari the bookmarks it had on that date. What's in Safari now is backed up first. Backmarks asks about iCloud and shows you the steps, as in <a href="#m22">chapter 22</a>. Your Backmarks collection and your Reading List don't change.</li>
+  <li><b>Delete:</b> the trash can icon removes one backup.</li>
+  <li><b>Create backup…:</b> saves everything as one small file in a place you choose, such as a USB stick. Good to do now and then.</li>
+  <li><b>Restore Backmarks from a file…:</b> opens such a file and puts that collection back.</li>
+  <li>Backmarks also saves your last change when you quit, and tells you if a save ever fails.</li>
+</ul>
+
+<h2 id="m24">24. Settings</h2>
+<p>Click the gear at the top right.</p>
+<div class="tb"><table>
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td>Appearance</td><td>Match your Mac, Light, or Dark.</td></tr>
+<tr><td>Check for updates automatically</td><td>On: Backmarks updates itself (<a href="#m3">chapter 3</a>). <b>Check now</b> checks right away.</td></tr>
+<tr><td>License</td><td>Shows who Backmarks is licensed to, or the free preview with <b>Buy</b> and <b>Enter serial</b>.</td></tr>
+<tr><td>Import duplicates</td><td>On: extra copies go to Dupes. Off: they're left out.</td></tr>
+<tr><td>Send empty folders to browsers</td><td>On (the start): Send to browsers also makes your empty folders in the browser. Off: only folders that hold bookmarks.</td></tr>
+<tr><td>Browsers</td><td>Merge or Separate, for each browser. Choosing Merge moves that browser's own folder into your collection.</td></tr>
+<tr><td>Backups</td><td>Your newest 5 backups, Create backup and Restore from a backup file (<a href="#m23">chapter 23</a>).</td></tr>
+<tr><td>Clear library…</td><td>Empties Backmarks to start over. A backup is made first. Your browsers, settings, passwords, rules and serial are kept.</td></tr>
+</table></div>
+<img class="shot" loading="lazy" src="img/guide/m-15-settings.png">
+
+<h2 id="m25">25. Free preview and the full version</h2>
+<ul>
+  <li><b>Free preview:</b> shows your newest 50 bookmarks, two whole folders made from your oldest bookmarks, your number of duplicates, and your newest 50 history visits. The bar at the top of every page says so. You can try everything this way.</li>
+  <li><b>Full version:</b> $19.95, paid once. No subscription. Click <b>Buy now · $19.95</b> at the top of any page.</li>
+  <li><b>After you buy</b>, your serial arrives by email. It's a long code starting with <b>BACKMARKS-</b>.</li>
+  <li><b>Unlock:</b> click <b>Enter serial</b> at the top (or in Settings › License), paste the serial, and click OK. Everything unlocks right away. No internet is needed for this.</li>
+  <li>Settings › License then says <b>Licensed to</b> and your name.</li>
+  <li>A Backwatch serial doesn't unlock Backmarks. Each app has its own.</li>
+</ul>
+
+<h2 id="m26">26. Privacy</h2>
+<ul>
+  <li>No account, no cloud, nothing uploaded. Your bookmarks, history, backups and settings stay in Backmarks' own folder on your Mac.</li>
+  <li>Backmarks goes on the internet only for: checking links (when you ask), saving offline copies (when you ask), and checking for updates (only the version number; you can turn it off).</li>
+  <li>Your browsers are only read when you import. They only change when you send bookmarks to them yourself.</li>
+  <li>The learning sorter, Your Story and all the counts are worked out on your Mac.</li>
+</ul>
+
+<h2 id="m27">27. Keyboard and mouse shortcuts</h2>
+<div class="tb"><table>
+<tr><th>Press or do</th><th>What happens</th></tr>
+<tr><td><span class="key">Cmd+Shift+B</span> (in any app)</td><td>Quick find</td></tr>
+<tr><td><span class="key">Cmd+K</span></td><td>Quick find inside Backmarks</td></tr>
+<tr><td><span class="key">Cmd+Z</span></td><td>Undo</td></tr>
+<tr><td>↑ ↓, Enter, Esc (in Quick find)</td><td>Choose, open, close</td></tr>
+<tr><td>Right-click, two-finger click, or Control+click</td><td>The menu for a bookmark or folder</td></tr>
+<tr><td>Drag onto a folder / onto its top edge / onto Topics</td><td>Inside / just above / main folder</td></tr>
+<tr><td>Click a bookmark or a visit</td><td>Opens it in your browser</td></tr>
+</table></div>
+
+<h2 id="m28">28. Problems and questions</h2>
+<h3>Safari doesn't import</h3>
+<p>Click the Apple menu  › <b>System Settings</b> › <b>Privacy &amp; Security</b> › <b>Full Disk Access</b>. Turn on <b>Backmarks</b>. Already on? Turn it off and on again (an update can cause this). Not in the list? Click <b>+</b>, choose Backmarks in Applications. Then close Backmarks and open it again.</p>
+<h3>It says there are no new bookmarks, but I want deleted ones back</h3>
+<p>Import that browser again and choose <b>Import fresh</b>.</p>
+<h3>A date says Unknown</h3>
+<p>The browser never had a date for that bookmark. This happens with Safari bookmarks that don't sync with iCloud.</p>
+<h3>Does it work without internet?</h3>
+<p>Yes. Importing, sorting, searching and sending all work offline. Only checking links, offline copies and updates need internet.</p>
+<h3>Old bookmarks came back in my browser after sending</h3>
+<p>Another device (an old phone or computer) synced them back. Use the browser's <b>Reset sync</b>, then send again with Replace everything.</p>
+<h3>Backmarks says Chrome didn't close</h3>
+<p>Switch to Chrome and press <span class="key">Cmd+Q</span>. If Chrome asks "Quit with tabs open?", click Quit. Then click the button in Backmarks again. Nothing was changed in the meantime.</p>
+<h3>My Chrome tabs didn't come back</h3>
+<p>In Chrome: History (<span class="key">Cmd+Y</span>) › Recently closed lists them. To keep them next time: Chrome Settings › On startup › Continue where you left off.</p>
+<h3>A bookmark is in the wrong folder</h3>
+<p>Drag it where it belongs. Backmarks remembers and won't move it again.</p>
+<h3>I can't find a bookmark I know I have</h3>
+<p>It may be in a private (locked) folder, in Dupes, or in the Dead folder. The line under the toolbar shows how many are in locked folders.</p>
+<h3>I forgot a folder's password</h3>
+<p>Click <b>Use Touch ID or your Mac password</b> on the locked folder instead.</p>
+<h3>Something went wrong after a change</h3>
+<p>Press <span class="key">Cmd+Z</span>. For bigger problems: Settings › Backups › Restore in Backmarks.</p>
+<h3>Quick find doesn't open from other apps</h3>
+<p>Another app may use <span class="key">Cmd+Shift+B</span>. <span class="key">Cmd+K</span> always works inside Backmarks.</p>
+
+
+</div></article></div>
+</main>
+<footer>
+<nav class="wrap social" aria-label="Backmarks on other sites">
+  <h2>Find Backmarks here too.</h2>
+  <div class="icons">
+    <a href="https://backmarks.substack.com/p/so-many-bookmarks-and-i-couldnt-find" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg></span>Substack</a>
+    <a href="https://medium.com/@support.backmarks/so-many-bookmarks-and-i-couldnt-find-jack-so-i-built-backmarks-for-windows-70c7819664a5" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"/></svg></span>Medium</a>
+    <a href="https://youtu.be/zOYflX9JTjc" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>YouTube</a>
+    <a href="https://www.facebook.com/reel/1665244554539400" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span>Facebook</a>
+    <a href="https://x.com/backmarks_app/status/2133411534097522826" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></span>X</a>
+    <a href="https://www.tiktok.com/@backmarks_app/video/7720118477297569055" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span>TikTok</a>
+    <a href="https://www.pinterest.com/backmarksapp/_created/" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg></span>Pinterest</a>
+    <a href="https://www.producthunt.com/products/backmarks" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.604 8.4h-3.405V12h3.405c.995 0 1.801-.806 1.801-1.801 0-.993-.805-1.799-1.801-1.799zM12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm1.604 14.4h-3.405V18H7.801V6h5.804c2.319 0 4.2 1.88 4.2 4.199 0 2.321-1.881 4.201-4.201 4.201z"/></svg></span>Product Hunt</a>
+    <a href="https://github.com/Backwatcher/backmarks-windows" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>GitHub</a>
+  </div>
+</nav>
+<div class="wrap foot">
+  <div><b>Private by design</b><p>No account. No cloud. Your bookmarks and history stay on your computer.</p><p class="legal">Pictures show made-up examples. Backwatch is an independent app, not affiliated with, endorsed by or sponsored by YouTube or Google.</p></div>
+  <div class="ln"><b>Questions?</b><a href="faq-backmarks.html">Backmarks FAQ</a><a href="faq-backwatch.html">Backwatch FAQ</a><a href="guide-backmarks.html">Backmarks user guide</a><a href="guide-backwatch.html">Backwatch user guide</a><a href="mailto:support.backmarks@gmail.com">support.backmarks@gmail.com</a><a href="mailto:support.backwatch@gmail.com">support.backwatch@gmail.com</a></div>
+</div></footer>
+<script src="page.js"></script>
+</body>
+</html>
