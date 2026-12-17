@@ -18,9 +18,10 @@
 (function(){var d=document.documentElement,t=null,o=null;try{t=localStorage.getItem('theme');o=localStorage.getItem('os')}catch(e){}
 d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?'mac':'windows')})();
 </script>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a3042"/><stop offset="1" stop-color="#12151d"/></linearGradient>
 <linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5aa0ff"/><stop offset="1" stop-color="#2472ee"/></linearGradient>
@@ -45,7 +46,7 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
   <a class="btn y sm" href="#prices">Try it free</a>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <div class="hero"><div class="wrap">
   <h1>So many bookmarks and I couldn't find jack!</h1>
   <div class="row">

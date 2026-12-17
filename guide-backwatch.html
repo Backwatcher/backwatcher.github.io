@@ -18,9 +18,10 @@
 (function(){var d=document.documentElement,t=null,o=null;try{t=localStorage.getItem('theme');o=localStorage.getItem('os')}catch(e){}
 d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?'mac':'windows')})();
 </script>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body class="page guide">
+<a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a3042"/><stop offset="1" stop-color="#12151d"/></linearGradient>
 <linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5aa0ff"/><stop offset="1" stop-color="#2472ee"/></linearGradient>
@@ -43,7 +44,7 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
   </button>
   <a class="btn y sm" href="./#prices">Try it free</a>
 </header>
-<main class="wrap">
+<main id="main" tabindex="-1" class="wrap">
   <div class="top">
     <nav class="both" aria-label="Choose the app"><a href="guide-backmarks.html"><svg class="logo"><use href="#marks"/></svg>Backmarks</a><a href="guide-backwatch.html" aria-current=page><svg class="logo"><use href="#watch"/></svg>Backwatch</a></nav>
     <h1>Backwatch user guide</h1>
