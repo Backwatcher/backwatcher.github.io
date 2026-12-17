@@ -21,7 +21,7 @@ let cur = 0;
 const paint = () => {
   const mac = R.dataset.os === 'mac', shot = $('#shot');
   shot.src = `img/${mac ? 'mac' : 'win'}-${T[cur][1]}.png`;
-  shot.alt = 'Backmarks: ' + T[cur][0];
+  shot.alt = `Backmarks for ${mac ? 'Mac' : 'Windows'}: ${T[cur][0]}`;
   $('#cap').textContent = mac ? T[cur][2].replace('Ctrl', 'Cmd') : T[cur][2];
   $$('#tabs button').forEach((b, i) => { b.setAttribute('aria-selected', i === cur); b.tabIndex = i === cur ? 0 : -1; });
   $$('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.os === R.dataset.os));
