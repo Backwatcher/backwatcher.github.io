@@ -189,27 +189,11 @@ body{font-size:16px}
 .nav{width:min(1060px,100% - 28px)}
 .nav a.on{background:rgba(127,140,165,.2)}
 
-/* Backreader sketch */
+/* BackReader */
 .br{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:center}
 .br .txt{display:grid;gap:22px}
+.br .win{aspect-ratio:16/10}
 .br h2{font-size:clamp(2rem,3.7vw,3rem)}
-.sketch{display:grid;grid-template:56px 1fr/27% 1fr;background:#12151c;aspect-ratio:16/10}
-.sketch ul{list-style:none;margin:0;padding:14px;display:grid;align-content:start;gap:6px}
-.sketch .bar{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:0 16px;color:#f3f5f9;border-bottom:1px solid rgba(255,255,255,.08)}
-.sketch .bar svg{width:26px;height:26px}
-.sketch .find{flex:1;max-width:300px;height:26px;border-radius:13px;background:#2a2f3a;margin-left:6%}
-.sketch .pill{width:76px;height:28px;border-radius:14px;background:#0a84ff;margin-left:auto}
-.sketch b{display:block;height:8px;border-radius:4px;background:#49505f}
-.sketch i{flex:none;border-radius:4px;background:#3d8bf0}
-.sketch .side{background:#171b24}
-.sketch .side li{display:flex;align-items:center;gap:10px;height:30px;padding:0 10px;border-radius:8px}
-.sketch .side i{width:17px;height:13px}
-.sketch .side .on{background:#0a64d6}.sketch .side .on b,.sketch .side .on i{background:#fff}
-.sketch .rows li{display:flex;align-items:center;gap:14px;padding:11px 8px;border-bottom:1px solid rgba(255,255,255,.07)}
-.sketch .rows i{width:26px;height:26px;border-radius:50%;background:#23406e}
-.sketch .rows span{flex:1;display:grid;gap:8px}
-.sketch .rows span b+b{height:6px;background:#333947}
-.sketch .rows em{width:52px;height:7px;border-radius:4px;background:#333947}
 
 /* FAQ and user guide pages */
 .page main{padding:128px 0 110px}
@@ -305,6 +289,5 @@ details.toc{position:static;max-height:none;border:1px solid var(--line);border-
 .nav .keep{padding:0 5px!important}
 .nav .btn{padding:0 12px;font-size:.88rem}
 .theme{width:36px}
-.sketch{grid-template-columns:34% 1fr}
 .pins i{min-width:17px;height:17px;font-size:.62rem;padding:0 3px}
 }

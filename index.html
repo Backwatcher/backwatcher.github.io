@@ -15,7 +15,7 @@
 (function(){var d=document.documentElement,t=null,o=null;try{t=localStorage.getItem('theme');o=localStorage.getItem('os')}catch(e){}
 d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?'mac':'windows')})();
 </script>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -23,7 +23,7 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
 <linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5aa0ff"/><stop offset="1" stop-color="#2472ee"/></linearGradient>
 <symbol id="marks" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><path d="M41 30h18v36l-9-8-9 8z" fill="#ffc928"/></symbol>
 <symbol id="watch" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><path d="M49 45v21L32 55.500z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M68 45v21L51 55.500z" fill="#ffc928" stroke="#ffc928" stroke-width="2" stroke-linejoin="round"/></symbol>
-<symbol id="reader" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/></symbol>
+<symbol id="reader" viewBox="0 0 100 100"><rect width="100" height="100" rx="23" fill="url(#gb)"/><path d="M18 72V27q0-5 5-5h17q3 0 4.500 2.500L47 28h30q5 0 5 5v39z" fill="#1e5bd0"/><rect x="16" y="35" width="68" height="41" rx="6" fill="url(#gf)"/><rect x="31" y="43" width="38" height="26" rx="4" fill="#ffc928"/><path d="M33 47l17 12 17-12" fill="none" stroke="#1e4fae" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
 </defs></svg>
 
@@ -184,14 +184,10 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
 <section id="backreader" class="snug"><div class="wrap br">
   <div class="txt">
     <svg class="logo" width="66" height="66"><use href="#reader"/></svg>
-    <h2>Backreader is next.</h2>
-    <p class="lead">The third app in the family. It's coming later, so there's nothing to download yet. This is a sketch of its main window.</p>
+    <h2>BackReader is next.</h2>
+    <p class="lead">It does for your email what Backmarks does for bookmarks: sorts it into folders, finds the duplicates, and lets you search it all. It's in development for Mac and Windows, so there's nothing to download yet.</p>
   </div>
-  <div class="win sketch" role="img" aria-label="A sketch of the Backreader main window: folders on the left, a list on the right">
-    <div class="bar"><svg class="logo"><use href="#reader"/></svg><strong>Backreader</strong><span class="find"></span><span class="pill"></span></div>
-    <ul class="side"><li class=on><i></i><b style="width:62%"></b></li><li><i></i><b style="width:48%"></b></li><li><i></i><b style="width:70%"></b></li><li><i></i><b style="width:40%"></b></li><li><i></i><b style="width:56%"></b></li><li><i></i><b style="width:66%"></b></li><li><i></i><b style="width:44%"></b></li><li><i></i><b style="width:58%"></b></li><li><i></i><b style="width:38%"></b></li></ul>
-    <ul class="rows"><li><i></i><span><b style="width:58%"></b><b style="width:32%"></b></span><em></em></li><li><i></i><span><b style="width:72%"></b><b style="width:40%"></b></span><em></em></li><li><i></i><span><b style="width:44%"></b><b style="width:24%"></b></span><em></em></li><li><i></i><span><b style="width:66%"></b><b style="width:36%"></b></span><em></em></li><li><i></i><span><b style="width:52%"></b><b style="width:29%"></b></span><em></em></li><li><i></i><span><b style="width:76%"></b><b style="width:42%"></b></span><em></em></li></ul>
-  </div>
+  <div class="win"><img loading="lazy" src="img/br-main.png" alt="BackReader in development: email folders on the left, a list of made-up emails, and one open email" width="1600" height="1000"></div>
 </div></section>
 
 <section id="prices"><div class="wrap">
