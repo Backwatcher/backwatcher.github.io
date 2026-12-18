@@ -19,6 +19,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 [data-os=windows] [data-for=mac],[data-os=mac] [data-for=windows]{display:none!important}
 section{padding:clamp(80px,11vw,150px) 0}
 section.snug{padding-top:0}
+#backmarks{padding-top:0}#video{padding-bottom:max(56px,calc(clamp(80px,11vw,150px) - 34px))}
 .head{display:grid;gap:20px;margin-bottom:48px;justify-items:start}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:13px;border:1px solid var(--line);font-weight:600;text-decoration:none;color:var(--ink);background:var(--gloss),var(--panel2);box-shadow:inset 0 1px 0 var(--edge);transition:transform .2s,filter .2s;white-space:nowrap}

@@ -25,7 +25,7 @@
 (function(){var d=document.documentElement,t=null,o=null;try{t=localStorage.getItem('theme');o=localStorage.getItem('os')}catch(e){}
 d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?'mac':'windows')})();
 </script>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -78,6 +78,12 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
   </div>
 </div></div>
 
+<section id="video" class="snug"><div class="wrap">
+  <div class="head"><h2>Watch it work.</h2></div>
+  <div class="vid" data-for="windows"><button data-yt="zOYflX9JTjc"><img src="img/win-all.png" alt="Backmarks for Windows demo video, 2 minutes"><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></span>Backmarks for Windows, 2 minutes</span></button></div>
+  <div class="vid" data-for="mac"><button data-yt="ceVkN22Rwdg"><img src="img/mac-all.png" alt="Backmarks for Mac demo video, 4 minutes"><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></span>Backmarks for Mac, 4 minutes</span></button></div>
+</div></section>
+
 <section id="backmarks"><div class="wrap">
   <div class="head">
     <h2>All your browsers. One bookmark manager.</h2>
@@ -104,12 +110,6 @@ d.dataset.theme=t==='light'?'light':'dark';d.dataset.os=o||(/Mac|iPhone|iPad/.te
     <div class="pic"><div class="win"><img loading="lazy" data-for="windows" src="img/win-send.png" alt="Choosing which browsers to send bookmarks to"><img loading="lazy" data-for="mac" src="img/mac-send.png" alt="Choosing which browsers to send bookmarks to"></div></div>
     <div class="say"><h3>Then send it all back.</h3><p class="soft">Your browser gets the folders you made. Put them in one Backmarks folder, add only what's missing, or replace everything. Your browser's bookmarks are backed up first.</p><div class="num"><b>Every date kept</b> when we tested it in Chrome</div></div>
   </div>
-</div></section>
-
-<section id="video" class="snug"><div class="wrap">
-  <div class="head"><h2>Watch it work.</h2></div>
-  <div class="vid" data-for="windows"><button data-yt="zOYflX9JTjc"><img loading="lazy" src="img/win-all.png" alt="Backmarks for Windows demo video, 2 minutes"><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></span>Backmarks for Windows, 2 minutes</span></button></div>
-  <div class="vid" data-for="mac"><button data-yt="ceVkN22Rwdg"><img loading="lazy" src="img/mac-all.png" alt="Backmarks for Mac demo video, 4 minutes"><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></span>Backmarks for Mac, 4 minutes</span></button></div>
 </div></section>
 
 <section id="features" class="snug"><div class="wrap">
