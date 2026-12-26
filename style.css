@@ -47,6 +47,7 @@ h1{font-size:clamp(2.75rem,6.6vw,5.6rem);max-width:15ch;line-height:1;letter-spa
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .fine{font-size:.94rem;color:var(--soft)}
 .hero .fine{margin-top:14px}
+.hero .row .fine{width:0;min-width:100%}
 
 .stage{position:relative;margin-top:60px;perspective:1900px}
 .win{position:relative;border-radius:17px;overflow:hidden;border:1px solid var(--line);background:#111318;box-shadow:var(--shadow),0 0 0 1px rgba(0,0,0,.35);aspect-ratio:16/9}
@@ -143,7 +144,8 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;font-size:.95rem;col
 .icons span{display:grid;place-items:center;width:64px;height:64px;border-radius:18px;color:var(--ink);border:1px solid var(--line);background:var(--gloss),var(--panel2);box-shadow:inset 0 1px 0 var(--edge),0 14px 26px -16px rgba(0,0,0,.6);transition:transform .2s,background .2s,color .2s}
 .icons svg{width:28px;height:28px}
 .icons a:hover{color:var(--ink)}
-.icons a:hover span{transform:translateY(-3px);color:#fff;background:linear-gradient(180deg,#1f78e6,#0863c7)}
+.icons a:hover span{transform:translateY(-3px)}
+.i-substack{color:#FF6719!important}.i-youtube{color:#FF0000!important}.i-facebook{color:#0866FF!important}.i-pinterest{color:#E60023!important}.i-producthunt{color:#DA552F!important}.i-reddit{color:#FF4500!important}.i-tiktok svg{filter:drop-shadow(-1.5px -1.5px 0 #25F4EE) drop-shadow(1.5px 1.5px 0 #FE2C55)}
 footer b{display:block;color:var(--ink);margin-bottom:6px}
 footer .ln{display:grid;gap:4px;justify-items:start;align-content:start}
 .legal{margin-top:16px;font-size:.86rem;max-width:52ch}
