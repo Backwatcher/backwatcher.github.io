@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin</title>
+<script>
+(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('theme')}catch(e){}d.dataset.theme=t==='light'?'light':'dark'})();
+</script>
+<link rel="stylesheet" href="style.css?v=7">
+<style>
+.adm{max-width:760px;margin:0 auto;padding:110px 22px 80px}
+.adm h1{font-size:clamp(2.2rem,5vw,3.4rem);max-width:none}
+.adm .box{border:1px solid var(--line,#2a3040);border-radius:18px;padding:22px 24px;margin-top:22px}
+.adm .box h2{font-size:1.25rem;margin-bottom:10px}
+.adm ul{margin:8px 0 0 1.1em;line-height:1.7}
+.adm .cta{margin-top:18px}
+.adm #me{font-weight:600}
+</style>
+</head>
+<body>
+<main class="adm">
+  <h1>Admin</h1>
+  <p class="lead">Visitor stats for backwatcher.github.io. The stats are behind your Umami sign-in (support.backmarks@gmail.com), so nobody else can see them.</p>
+
+  <div class="cta"><a class="btn y" href="https://cloud.umami.is/" target="_blank" rel="noopener">Open the visitor stats</a></div>
+
+  <div class="box">
+    <h2>Where to find each number</h2>
+    <ul>
+      <li><b>Visitors and page views, with graphs:</b> the website's main page. Pick the dates at the top (today, 7 days, 30 days, a year).</li>
+      <li><b>US states and other countries:</b> Locations. "Regions" shows the US states, "Countries" the rest, and there is a map.</li>
+      <li><b>How long people stayed:</b> "Visit duration" at the top of the main page.</li>
+      <li><b>Download and Buy clicks:</b> Events. Names start with <b>Download:</b> or <b>Buy:</b>, for example "Download: Backmarks Windows". Click one to see where on the site the button was (top, prices, FAQ).</li>
+      <li><b>What people looked at:</b> Events whose names start with <b>Seen:</b> (for example "Seen: Everything it does."), and <b>Video played</b>. The Pages list shows which pages they opened.</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Don't count your own visits</h2>
+    <p>Click this once on each computer and browser you use (Mac and PC). Your own visits then stay out of the numbers.</p>
+    <p id="me" style="margin-top:12px"></p>
+    <div class="cta"><button class="btn" id="tog"></button></div>
+  </div>
+</main>
+<script>
+(function(){
+  var me=document.getElementById('me'),b=document.getElementById('tog');
+  function on(){try{return localStorage.getItem('umami.disabled')==='1'}catch(e){return false}}
+  function paint(){me.textContent=on()?'This browser is NOT counted.':'This browser is counted right now.';b.textContent=on()?'Count this browser again':"Don't count this browser"}
+  b.onclick=function(){try{on()?localStorage.removeItem('umami.disabled'):localStorage.setItem('umami.disabled','1')}catch(e){}paint()};
+  paint();
+})();
+</script>
+</body>
+</html>
